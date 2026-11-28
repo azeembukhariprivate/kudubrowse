@@ -1,0 +1,601 @@
+Something went wrong:\n\n{0}	Etwas ist schiefgelaufen:\n\n{0}
+Google	Google
+Bing	Bing
+Brave Search	Brave Search
+Startpage	Startpage
+Azeem Bukhari	Azeem Bukhari
+less than a second	weniger als eine Sekunde
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+{0}.part	{0}.part
+Stopped when the browser was closed	Gestoppt, als der Browser geschlossen wurde
+{0}.new	{0}.new
+download	download
+{0} seconds left	noch {0} Sekunden
+1 minute left	noch 1 Minute
+{0} minutes left	noch {0} Minuten
+about 1 hour left	noch etwa 1 Stunde
+about {0} hours left	noch etwa {0} Stunden
+{0} bytes	{0} Bytes
+The connection closed early	Die Verbindung wurde zu früh beendet
+The connection kept dropping	Die Verbindung brach immer wieder ab
+The file didn't arrive whole	Die Datei kam nicht vollständig an
+Accept	Accept
+Referer	Referer
+Cookie	Cookie
+The site sent the download round in circles	Die Website hat den Download im Kreis geschickt
+The site sent the download somewhere it can't be fetched from	Die Website hat den Download an einen Ort geschickt, von dem er nicht geholt werden kann
+The site didn't allow it (you may need to sign in again)	Die Website hat es nicht erlaubt (vielleicht müssen Sie sich neu anmelden)
+The file isn't on the site any more	Die Datei ist nicht mehr auf der Website
+The site is busy; try again in a while	Die Website ist ausgelastet; versuchen Sie es später noch einmal
+The site had a problem ({0})	Die Website hatte ein Problem ({0})
+The site said no ({0})	Die Website hat abgelehnt ({0})
+Default	Standard
+Room {0}	Raum {0}
+muted	muted
+Theme	Design
+Off	Aus
+light	hell
+{0} web page	{0}-Webseite
+A private everyday web browser	Ein privater Webbrowser für jeden Tag
+Missing theme resource {0}	Missing theme resource {0}
+Light	Hell
+Styles	Styles
+Dark	Dunkel
+Application	Application
+EasyList (ads)	EasyList (ads)
+EasyPrivacy (trackers)	EasyPrivacy (trackers)
+EasyList Cookie List (cookie banners)	EasyList Cookie List (cookie banners)
+! Last modified:	! Last modified:
+Bookmarks bar	Lesezeichenleiste
+Other bookmarks	Weitere Lesezeichen
+{0}.damaged	{0}.damaged
+Chrome	Chrome
+User Data	User Data
+Local State	Local State
+Mobile bookmarks	Mobile Lesezeichen
+Folder	Ordner
+not an SQLite file	not an SQLite file
+bad page size	bad page size
+no table {0}	no table {0}
+row too big	row too big
+row cut short	row cut short
+This file doesn't have the columns of a passwords file (url, username, password).	Diese Datei hat nicht die Spalten einer Passwortdatei (url, username, password).
+not a web address	not a web address
+Rooms	Räume
+Keep separate logins apart, like your personal and work email, each in its own room with its own colour.	Halten Sie getrennte Anmeldungen auseinander, wie Ihre private und Ihre Arbeits-E-Mail, jede in ihrem eigenen Raum mit eigener Farbe.
+Menu › New tab in a room	Menü › Neuer Tab in einem Raum
+No account, nothing collected	Kein Konto, nichts wird gesammelt
+Nothing about you is sent anywhere. Your tabs, history and passwords stay on this PC.	Nichts über Sie wird irgendwohin gesendet. Ihre Tabs, der Verlauf und Ihre Passwörter bleiben auf diesem PC.
+Ads, trackers, cookie banners and pop-ups blocked	Werbung, Tracker, Cookie-Banner und Pop-ups blockiert
+Built in, nothing to add. The shield shows what was stopped, and lets a site off if it doesn't work right.	Eingebaut, nichts hinzuzufügen. Der Schild zeigt, was gestoppt wurde, und lässt eine Website durch, wenn sie nicht richtig funktioniert.
+The shield in the toolbar	Der Schild in der Symbolleiste
+Passwords filled only when you pick them	Passwörter werden nur eingefügt, wenn Sie sie wählen
+Saved logins go into a page only after you choose one from the browser's own list, so a page can't take them. Seeing a password asks Windows first.	Gespeicherte Anmeldungen kommen erst in eine Seite, wenn Sie eine aus der browsereigenen Liste wählen, daher kann eine Seite sie nicht abgreifen. Zum Ansehen eines Passworts fragt zuerst Windows.
+Menu › Passwords	Menü › Passwörter
+Leaked password check	Prüfung auf geleakte Passwörter
+Finds passwords that have turned up in known leaks. Only the first 5 characters of a scrambled copy are sent, never the password.	Findet Passwörter, die in bekannten Datenlecks aufgetaucht sind. Gesendet werden nur die ersten 5 Zeichen einer verschlüsselten Kopie, nie das Passwort.
+Passwords › Check for leaks	Passwörter › Auf Lecks prüfen
+Moving from Chrome	Umzug von Chrome
+Brings over your bookmarks and history, and your passwords from Chrome's saved passwords file.	Übernimmt Ihre Lesezeichen und den Verlauf sowie Ihre Passwörter aus der Passwortdatei von Chrome.
+Menu › Bring bookmarks and history from Chrome	Menü › Lesezeichen und Verlauf aus Chrome übernehmen
+Sleeping tabs	Schlafende Tabs
+Tabs you haven't looked at for 10 minutes rest and use less memory. They wake up when you click them.	Tabs, die Sie 10 Minuten nicht angesehen haben, ruhen und brauchen weniger Speicher. Sie wachen auf, wenn Sie sie anklicken.
+Bookmarks and the bookmarks bar	Lesezeichen und die Lesezeichenleiste
+Keep the pages you like one click away.	Halten Sie Ihre Lieblingsseiten einen Klick entfernt.
+Ctrl+D, Ctrl+Shift+O	Ctrl+D, Ctrl+Shift+O
+History	Verlauf
+Find a page you saw before; it's kept for 90 days.	Finden Sie eine Seite wieder, die Sie schon gesehen haben; sie wird 90 Tage aufbewahrt.
+Suggestions as you type	Vorschläge beim Tippen
+The address bar suggests pages from your bookmarks and history.	Die Adressleiste schlägt Seiten aus Ihren Lesezeichen und dem Verlauf vor.
+Two-step sign-in codes	Zweistufige Anmeldecodes
+Keep a site's sign-in key with its password: the 6-digit codes are made for you and offered in the site's code box.	Bewahren Sie den Anmeldeschlüssel einer Website bei ihrem Passwort auf: Die 6-stelligen Codes werden für Sie erzeugt und im Codefeld der Website angeboten.
+Dark pages	Dunkle Seiten
+Show websites in dark colours: sites with a dark look show it, and light pages are made dark, with pictures kept as they are.	Websites in dunklen Farben zeigen: Websites mit dunklem Aussehen zeigen es, und helle Seiten werden dunkel gemacht, Bilder bleiben, wie sie sind.
+Menu › Dark pages, or Settings	Menü › Dunkle Seiten, oder Einstellungen
+Video in a floating window	Video in einem schwebenden Fenster
+Keep watching a video in a small window that stays on top while you do other things. Close it to put the page back in its tab.	Schauen Sie ein Video in einem kleinen Fenster weiter, das im Vordergrund bleibt, während Sie anderes tun. Schließen Sie es, um die Seite in ihren Tab zurückzulegen.
+Menu › Video in a floating window	Menü › Video in einem schwebenden Fenster
+Find any tab	Jeden Tab finden
+Type a few words of a tab's title or address to find it among the tabs in every window, the ones you closed lately, your bookmarks and history.	Tippen Sie ein paar Wörter aus dem Titel oder der Adresse eines Tabs, um ihn unter den Tabs aller Fenster, den kürzlich geschlossenen, Ihren Lesezeichen und dem Verlauf zu finden.
+Tabs down the side	Tabs an der Seite
+List your tabs down the left of the window: their names have room, and the list scrolls when there are many.	Listen Sie Ihre Tabs links im Fenster auf: Ihre Namen haben Platz, und die Liste scrollt, wenn es viele sind.
+Menu › Tabs down the side	Menü › Tabs an der Seite
+Tab groups	Tabgruppen
+Put tabs in a named, coloured group, and fold the group away when you don't need it.	Fassen Sie Tabs in einer benannten, farbigen Gruppe zusammen und klappen Sie die Gruppe zu, wenn Sie sie nicht brauchen.
+Right-click a tab › Add to group	Rechtsklick auf einen Tab › Zur Gruppe hinzufügen
+Two pages side by side	Zwei Seiten nebeneinander
+Show two tabs next to each other, and drag the line between them.	Zwei Tabs nebeneinander zeigen und die Linie zwischen ihnen ziehen.
+Right-click a tab › Show side by side	Rechtsklick auf einen Tab › Nebeneinander zeigen
+Reading mode	Lesemodus
+Just the article, as clean text, with the size and colours you like.	Nur der Artikel, als sauberer Text, in der Größe und den Farben, die Sie mögen.
+Screenshot of the whole page	Bildschirmfoto der ganzen Seite
+Saves the whole page as a picture, not just the part on screen.	Speichert die ganze Seite als Bild, nicht nur den sichtbaren Teil.
+Save a page as PDF	Eine Seite als PDF speichern
+Keeps a page as a PDF file, with its links.	Bewahrt eine Seite als PDF-Datei auf, mit ihren Links.
+Menu › Save the page as PDF	Menü › Die Seite als PDF speichern
+Mute a tab	Einen Tab stummschalten
+A speaker shows on tabs playing sound: click it to mute that tab, or always mute a noisy site.	Auf Tabs, die Ton abspielen, erscheint ein Lautsprecher: Klicken Sie darauf, um den Tab stummzuschalten, oder schalten Sie eine laute Website immer stumm.
+Ctrl+M, or right-click a tab	Strg+M, oder Rechtsklick auf einen Tab
+Private windows	Private Fenster
+Nothing is kept: no history, and sites' cookies go when the window closes.	Nichts wird aufbewahrt: kein Verlauf, und die Cookies der Websites verschwinden, wenn das Fenster geschlossen wird.
+Download manager	Download-Manager
+Big files come faster in pieces at once; pause and carry on (even after closing the browser), try again, and sort files into folders by type.	Große Dateien kommen in Stücken gleichzeitig schneller; anhalten und weitermachen (auch nach dem Schließen des Browsers), erneut versuchen und Dateien nach Art in Ordner sortieren.
+Reopen closed tabs	Geschlossene Tabs wieder öffnen
+Bring back a tab you closed by mistake.	Holen Sie einen versehentlich geschlossenen Tab zurück.
+Your tabs come back	Ihre Tabs kommen zurück
+The tabs you had open are there next time, and load when you click them.	Die Tabs, die Sie offen hatten, sind beim nächsten Mal da und laden, wenn Sie sie anklicken.
+Zoom, print and full screen	Zoom, Drucken und Vollbild
+Make pages bigger or smaller, print them, or fill the screen.	Seiten größer oder kleiner machen, drucken oder den Bildschirm füllen.
+Ctrl+plus, Ctrl+P, F11	Strg+Plus, Strg+P, F11
+About {0}	Über {0}
+Version {0} · A private everyday web browser	Version {0} · Ein privater Webbrowser für jeden Tag
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Lizenz
+MIT · free and open source	MIT · frei und quelloffen
+View	Ansehen
+Source code	Quellcode
+Web engine	Web-Engine
+Microsoft Edge WebView2 {0} (kept up to date by Windows)	Microsoft Edge WebView2 {0} (von Windows aktuell gehalten)
+Microsoft Edge WebView2 isn't installed	Microsoft Edge WebView2 ist nicht installiert
+Third-party	Drittanbieter
+Third-party notices	Hinweise zu Drittanbietern
+Check now	Jetzt prüfen
+Download page	Download-Seite
+Updates itself: new versions are installed when you close {0}.	Aktualisiert sich selbst: Neue Versionen werden installiert, wenn Sie {0} schließen.
+This copy wasn't installed, so it isn't updated by itself.	Diese Kopie wurde nicht installiert, daher aktualisiert sie sich nicht selbst.
+Updating by itself is switched off in Settings.	Das Selbst-Aktualisieren ist in den Einstellungen ausgeschaltet.
+Updates	Updates
+{0} has no account and collects nothing about you. Your tabs, history and site data stay in your AppData folder.	{0} hat kein Konto und sammelt nichts über Sie. Ihre Tabs, der Verlauf und die Website-Daten bleiben in Ihrem AppData-Ordner.
+What makes it different	Was es anders macht
+Best everyday features	Die besten Funktionen für jeden Tag
+Close	Schließen
+Try it	Ausprobieren
+Try {0}	{0} ausprobieren
+New tab	Neuer Tab
+Close tab (Ctrl+W)	Tab schließen (Strg+W)
+Private	Privat
+username	username
+password	password
+theme	theme
+Unmute this tab (Ctrl+M)	Stummschaltung dieses Tabs aufheben (Strg+M)
+Mute this tab (Ctrl+M)	Diesen Tab stummschalten (Strg+M)
+Unmute tab	Stummschaltung aufheben
+Mute tab	Tab stummschalten
+Blocked	Blockiert
+(sleeping: wakes up when clicked)	(schläft: wacht beim Anklicken auf)
+Tab: {0}	Tab: {0}
+Error message shown: {0}	Error message shown: {0}
+All files	Alle Dateien
+Save	Speichern
+Cancel	Abbrechen
+The connection dropped	Die Verbindung ist abgebrochen
+The disk is full	Der Datenträger ist voll
+The folder can't be written to	In den Ordner kann nicht geschrieben werden
+Windows' virus scanner blocked it	Der Virenscanner von Windows hat es blockiert
+It stopped part way	Es hat mittendrin aufgehört
+Windows' virus scanner removed it	Der Virenscanner von Windows hat es entfernt
+Couldn't write the file: {0}	Die Datei konnte nicht geschrieben werden: {0}
+Couldn't reach the site	Die Website war nicht erreichbar
+Downloads	Downloads
+Save the download	Den Download speichern
+{0} file (*{1})|*{2}|	{0} file (*{1})|*{2}|
+{0}All files (*.*)	{0}All files (*.*)
+the engine: {0}	the engine: {0}
+faster downloads are off	faster downloads are off
+the engine: the site {0}	the engine: the site {0}
+has {0} bytes, not {1}	has {0} bytes, not {1}
+doesn't allow parts	doesn't allow parts
+the engine: asking the site failed: {0}: {1}	the engine: asking the site failed: {0}: {1}
+the browser itself	the browser itself
+"{0}" can run a program or change Windows.\n\nOnly open it if you trust the site it came from. Open it?	„{0}“ kann ein Programm ausführen oder Windows verändern.\n\nÖffnen Sie es nur, wenn Sie der Website vertrauen, von der es kommt. Öffnen?
+Downloads · {0}	Downloads · {0}
+Clear the list	Die Liste leeren
+Removes finished downloads from the list. The files stay where they are.	Entfernt fertige Downloads aus der Liste. Die Dateien bleiben, wo sie sind.
+Open the downloads folder	Den Download-Ordner öffnen
+Download settings	Download-Einstellungen
+Files you download appear here.	Dateien, die Sie herunterladen, erscheinen hier.
+Open	Öffnen
+Open the file	Die Datei öffnen
+Show in folder	Im Ordner zeigen
+Pause	Anhalten
+Pause; carry on later, even after closing the browser	Anhalten; später weitermachen, auch nach dem Schließen des Browsers
+Carry on	Weitermachen
+Carry on from where it stopped	Dort weitermachen, wo es aufgehört hat
+Try again	Noch einmal versuchen
+Try again, from where it stopped when the site allows it	Noch einmal versuchen, ab der Stelle, an der es aufhörte, wenn die Website es erlaubt
+{0} of {1}	{0} von {1}
+{0} · checking with Windows' virus scanner…	{0} · wird vom Virenscanner von Windows geprüft…
+{0} · finishing…	{0} · wird abgeschlossen…
+{0} pieces at once	{0} Stücke gleichzeitig
+Paused · {0}	Angehalten · {0}
+· moved or deleted	· verschoben oder gelöscht
+· can run programs	· kann Programme ausführen
+Cancelled	Abgebrochen
+Didn't finish: {0}	Nicht fertig geworden: {0}
+it stopped part way	es hat mittendrin aufgehört
+History and bookmarks · {0}	Verlauf und Lesezeichen · {0}
+Bookmarks	Lesezeichen
+Search history and bookmarks	Verlauf und Lesezeichen durchsuchen
+Clear all history	Ganzen Verlauf löschen
+Delete every page from the history?	Jede Seite aus dem Verlauf löschen?
+No bookmarks match.	Kein Lesezeichen passt.
+No bookmarks yet: use the star in the address bar.	Noch keine Lesezeichen: Nutzen Sie den Stern in der Adressleiste.
+{0} bookmarks	{0} Lesezeichen
+No pages match.	Keine Seite passt.
+No history yet.	Noch kein Verlauf.
+{0} pages (the newest 500; search to find others)	{0} Seiten (die neuesten 500; suchen Sie, um andere zu finden)
+{0} pages	{0} Seiten
+Today	Heute
+Yesterday	Gestern
+Delete	Löschen
+Open in a new tab	In neuem Tab öffnen
+Copy the address	Die Adresse kopieren
+History (the last 90 days)	Verlauf (die letzten 90 Tage)
+Bring from Chrome · {0}	Aus Chrome übernehmen · {0}
+Bring bookmarks and history from Chrome	Lesezeichen und Verlauf aus Chrome übernehmen
+Chrome isn't installed for your Windows account, or it has no bookmarks or history yet.	Chrome ist für Ihr Windows-Konto nicht installiert, oder es hat noch keine Lesezeichen oder keinen Verlauf.
+Chrome's own files are only read, never changed. Things you already have aren't added twice.	Die eigenen Dateien von Chrome werden nur gelesen, nie verändert. Was Sie schon haben, wird nicht doppelt hinzugefügt.
+Chrome profile	Chrome-Profil
+Passwords come in a separate step: Menu › Passwords › Bring passwords from Chrome.	Passwörter kommen in einem eigenen Schritt: Menü › Passwörter › Passwörter aus Chrome übernehmen.
+Bring them over	Übernehmen
+From Chrome	Aus Chrome
+1 bookmark added	1 Lesezeichen hinzugefügt
+{0} bookmarks added	{0} Lesezeichen hinzugefügt
+Couldn't read Chrome's bookmarks ({0})	Die Lesezeichen von Chrome konnten nicht gelesen werden ({0})
+1 page added to the history	1 Seite zum Verlauf hinzugefügt
+{0} pages added to the history	{0} Seiten zum Verlauf hinzugefügt
+Chrome's history is in use: close Chrome, then try again	Der Verlauf von Chrome ist in Gebrauch: Schließen Sie Chrome und versuchen Sie es noch einmal
+Couldn't read Chrome's history ({0})	Der Verlauf von Chrome konnte nicht gelesen werden ({0})
+Reading mode: just the article, as clean text (F9)	Lesemodus: nur der Artikel, als sauberer Text (F9)
+Group {0}	Gruppe {0}
+New tab (Ctrl+T)	Neuer Tab (Strg+T)
+Nothing from this window is kept: no history, and sites' cookies go when it closes.	Aus diesem Fenster wird nichts aufbewahrt: kein Verlauf, und die Cookies der Websites verschwinden beim Schließen.
+Show the tabs in {0}	Die Tabs in {0} zeigen
+Fold {0} away (click), or right-click for more	{0} zuklappen (Klick), oder Rechtsklick für mehr
+Tab group {0}	Tabgruppe {0}
+Rename group...	Gruppe umbenennen...
+Rename group	Gruppe umbenennen
+Name	Name
+Ungroup	Gruppierung aufheben
+Close the group's tabs	Die Tabs der Gruppe schließen
+Add to group	Zur Gruppe hinzufügen
+New group...	Neue Gruppe...
+New group	Neue Gruppe
+Name of the group	Name der Gruppe
+Remove from {0}	Aus {0} entfernen
+This page doesn't have an article to show as clean text.	Diese Seite hat keinen Artikel, der als sauberer Text gezeigt werden kann.
+Save a screenshot of the whole page	Ein Bildschirmfoto der ganzen Seite speichern
+{0}.png	{0}.png
+PNG picture (*.png)	PNG-Bild (*.png)
+Couldn't save the screenshot: {0}	Das Bildschirmfoto konnte nicht gespeichert werden: {0}
+Save the page as PDF	Die Seite als PDF speichern
+{0}.pdf	{0}.pdf
+PDF document (*.pdf)	PDF-Dokument (*.pdf)
+Couldn't save the page as PDF. Check the folder can be written to, and try again.	Die Seite konnte nicht als PDF gespeichert werden. Prüfen Sie, dass in den Ordner geschrieben werden kann, und versuchen Sie es noch einmal.
+page	Seite
+Bookmark this page (Ctrl+D)	Lesezeichen für diese Seite (Strg+D)
+Bookmarks you add with the star appear here.	Lesezeichen, die Sie mit dem Stern hinzufügen, erscheinen hier.
+Rename...	Umbenennen...
+Rename	Umbenennen
+(empty)	(leer)
+Edit this bookmark (Ctrl+D)	Dieses Lesezeichen bearbeiten (Strg+D)
+Remove	Entfernen
+Done	Fertig
+Bookmark added	Lesezeichen hinzugefügt
+{0}  —  {1} search	{0}  —  Suche mit {1}
+Downloading… Click to see your downloads.	Wird heruntergeladen… Klicken, um Ihre Downloads zu sehen.
+{0} was updated to {1}	{0} wurde auf {1} aktualisiert
+Click to see what it can do.	Klicken, um zu sehen, was es kann.
+Never for this site	Nie für diese Website
+Not now	Jetzt nicht
+Update the saved password on {0}?	Das gespeicherte Passwort auf {0} aktualisieren?
+Save the password on {0}?	Das Passwort auf {0} speichern?
+Update the saved password for {0} on {1}?	Das gespeicherte Passwort für {0} auf {1} aktualisieren?
+Save the password for {0} on {1}?	Das Passwort für {0} auf {1} speichern?
+Update	Aktualisieren
+(no name)	(kein Name)
+login:{0}	login:{0}
+Use a strong password	Ein starkes Passwort verwenden
+Manage passwords	Passwörter verwalten
+Sign-in code for {0}	Anmeldecode für {0}
+{0} s left  ·  {1}	noch {0} s  ·  {1}
+Open a page with a video first.	Öffnen Sie zuerst eine Seite mit einem Video.
+There's no video on this page.	Auf dieser Seite gibt es kein Video.
+Bring it back	Zurückholen
+The video is playing in a floating window	Das Video läuft in einem schwebenden Fenster
+It stays on top of your other windows. Close it, or bring it back, to see this page here again.	Es bleibt vor Ihren anderen Fenstern. Schließen Sie es oder holen Sie es zurück, um diese Seite hier wieder zu sehen.
+Video · {0}	Video · {0}
+Back (Alt+Left)	Zurück (Alt+Links)
+Forward (Alt+Right)	Vorwärts (Alt+Rechts)
+Reload (F5)	Neu laden (F5)
+Menu	Menü
+Ads and trackers blocked on this page	Auf dieser Seite blockierte Werbung und Tracker
+Blocking on this site	Blockieren auf dieser Website
+Address and search bar	Adress- und Suchleiste
+Downloads (Ctrl+J)	Downloads (Strg+J)
+Search or type a web address	Suchen oder Webadresse eingeben
+Search with {0} or type a web address	Mit {0} suchen oder Webadresse eingeben
+Reload	Neu laden
+Duplicate	Duplizieren
+Move to room	In Raum verschieben
+Stop always muting {0}	{0} nicht mehr immer stummschalten
+Always mute {0}	{0} immer stummschalten
+Darken {0} again	{0} wieder abdunkeln
+Don't darken {0}	{0} nicht abdunkeln
+Stop showing side by side	Nicht mehr nebeneinander zeigen
+Show side by side with this tab	Neben diesem Tab zeigen
+Close tab	Tab schließen
+Close other tabs	Andere Tabs schließen
+Reopen closed tab	Geschlossenen Tab wieder öffnen
+Find a tab...	Einen Tab finden...
+Bring the video back	Das Video zurückholen
+Stop (Esc)	Stopp (Esc)
+The connection to this site is private (https)	Die Verbindung zu dieser Website ist privat (https)
+The connection to this site isn't private	Die Verbindung zu dieser Website ist nicht privat
+(private)	(privat)
+Blocking is switched off	Blockieren ist ausgeschaltet
+Blocking is off for this site	Blockieren ist für diese Website aus
+{0} blocked on this page	{0} auf dieser Seite blockiert
+Ads and trackers	Werbung und Tracker
+Blocking is switched off in Settings.	Blockieren ist in den Einstellungen ausgeschaltet.
+Nothing to block on this page.	Auf dieser Seite gibt es nichts zu blockieren.
+Nothing is blocked on {0}	Auf {0} wird nichts blockiert
+1 pop-up blocked	1 Pop-up blockiert
+{0} pop-ups blocked	{0} Pop-ups blockiert
+Block on {0}	Auf {0} blockieren
+Switch it off if the site doesn't work properly, or to support it with its ads. The page reloads.	Schalten Sie es aus, wenn die Website nicht richtig funktioniert oder um sie mit ihrer Werbung zu unterstützen. Die Seite wird neu geladen.
+Clear this site's cookies and data	Cookies und Daten dieser Website löschen
+Signs you out of {0} and forgets what it stored on this PC.	Meldet Sie bei {0} ab und vergisst, was die Website auf diesem PC gespeichert hat.
+Signs you out of {0} in this room and forgets what it stored on this PC.	Meldet Sie in diesem Raum bei {0} ab und vergisst, was die Website auf diesem PC gespeichert hat.
+Clear the cookies and data of {0}? You'll be signed out of it.	Die Cookies und Daten von {0} löschen? Sie werden dort abgemeldet.
+Blocking settings	Blockier-Einstellungen
+New window	Neues Fenster
+New private window	Neues privates Fenster
+New tab in a room	Neuer Tab in einem Raum
+New room...	Neuer Raum...
+New room	Neuer Raum
+Name of the room (for example Shopping, or a second email account)	Name des Raums (zum Beispiel Einkaufen, oder ein zweites E-Mail-Konto)
+Zoom ({0}%)	Zoom ({0} %)
+Bigger	Größer
+Smaller	Kleiner
+Normal size	Normale Größe
+Print...	Drucken...
+Screenshot of the whole page...	Bildschirmfoto der ganzen Seite...
+Save the page as PDF...	Die Seite als PDF speichern...
+Full screen	Vollbild
+Tabs along the top	Tabs oben
+Passwords	Passwörter
+Hide the bookmarks bar	Die Lesezeichenleiste ausblenden
+Show the bookmarks bar	Die Lesezeichenleiste zeigen
+Bring bookmarks and history from Chrome...	Lesezeichen und Verlauf aus Chrome übernehmen...
+Settings	Einstellungen
+Close window	Fenster schließen
+Settings · {0}	Einstellungen · {0}
+Appearance	Aussehen
+Same as Windows	Wie Windows
+Language	Sprache
+Show tabs down the side of the window	Tabs an der Seite des Fensters zeigen
+Easier with many tabs: their names have room, and the list scrolls.	Leichter bei vielen Tabs: Ihre Namen haben Platz, und die Liste scrollt.
+Pages	Seiten
+As the site shows them	Wie die Website sie zeigt
+Each site in its own colours	Jede Website in ihren eigenen Farben
+Dark when the site has a dark look	Dunkel, wenn die Website ein dunkles Aussehen hat
+Sites that have a dark look of their own show it	Websites mit eigenem dunklem Aussehen zeigen es
+Always dark	Immer dunkel
+Sites with a dark look show it, and light pages are made dark	Websites mit dunklem Aussehen zeigen es, und helle Seiten werden dunkel gemacht
+With "Always dark", pictures and videos keep their own colours, pages that are dark already are left as they are, and a site can be left light: right-click its tab › Don't darken.	Mit „Immer dunkel“ behalten Bilder und Videos ihre eigenen Farben, schon dunkle Seiten bleiben, wie sie sind, und eine Website kann hell bleiben: Rechtsklick auf ihren Tab › Nicht abdunkeln.
+Search	Suchen
+Words typed in the address bar are searched for with:	In die Adressleiste eingegebene Wörter werden gesucht mit:
+Block ads and trackers	Werbung und Tracker blockieren
+Hide cookie banners	Cookie-Banner ausblenden
+Block pop-ups that pages open by themselves	Pop-ups blockieren, die Seiten von selbst öffnen
+Uses the public EasyList, EasyPrivacy and EasyList Cookie List ({0} rules), fetched again every few days. {1}	Nutzt die öffentlichen Listen EasyList, EasyPrivacy und EasyList Cookie List ({0} Regeln), alle paar Tage neu geholt. {1}
+Using the copy that came with {0}.	Die mit {0} gelieferte Kopie wird genutzt.
+Last fetched {0}	Zuletzt geholt {0}
+Update the lists now	Die Listen jetzt aktualisieren
+Couldn't fetch the lists right now. The copy already here is still used.	Die Listen konnten gerade nicht geholt werden. Die schon vorhandene Kopie wird weiter genutzt.
+Allowed sites (nothing blocked there):	Erlaubte Websites (dort wird nichts blockiert):
+Block on {0} again	Auf {0} wieder blockieren
+Sound	Ton
+Sites always muted:	Immer stummgeschaltete Websites:
+Offer to save passwords when you sign in to sites	Beim Anmelden auf Websites anbieten, Passwörter zu speichern
+Saved passwords are locked to your Windows account. Showing or copying one asks for Windows Hello or your Windows password.	Gespeicherte Passwörter sind an Ihr Windows-Konto gebunden. Zum Anzeigen oder Kopieren wird Windows Hello oder Ihr Windows-Passwort abgefragt.
+Change...	Ändern...
+Where should downloads go?	Wohin sollen Downloads?
+Save to	Speichern in
+Ask where to save each file	Bei jeder Datei fragen, wo sie gespeichert wird
+Put files in folders by type	Dateien nach Art in Ordner legen
+Pictures, Music, Videos, Documents, Archives and Programs each get a folder inside the downloads folder.	Bilder, Musik, Videos, Dokumente, Archive und Programme bekommen je einen Ordner im Download-Ordner.
+Download big files faster	Große Dateien schneller herunterladen
+Files over 20 MB are fetched in up to six pieces at the same time, when the site allows it. They can also be paused and carried on later, even after closing the browser.	Dateien über 20 MB werden in bis zu sechs Stücken gleichzeitig geholt, wenn die Website es erlaubt. Sie lassen sich auch anhalten und später fortsetzen, sogar nach dem Schließen des Browsers.
+Default browser	Standardbrowser
+{0} is your default browser: links you click in other apps open here.	{0} ist Ihr Standardbrowser: Links, die Sie in anderen Apps anklicken, öffnen sich hier.
+Make {0} the browser that opens links from other apps. Windows asks you to choose it in its own settings.	Machen Sie {0} zum Browser, der Links aus anderen Apps öffnet. Windows bittet Sie, ihn in seinen eigenen Einstellungen zu wählen.
+Make it my default browser	Zu meinem Standardbrowser machen
+Starting	Beim Start
+Open the tabs from last time	Die Tabs vom letzten Mal öffnen
+They load when you first click them, so starting stays quick.	Sie laden, wenn Sie sie zum ersten Mal anklicken, daher bleibt der Start schnell.
+Put tabs to sleep when they haven't been looked at for 10 minutes	Tabs schlafen legen, wenn sie 10 Minuten nicht angesehen wurden
+Sleeping tabs use almost no processor and less memory; they wake up as soon as you click them. Tabs playing sound stay awake.	Schlafende Tabs brauchen fast keinen Prozessor und weniger Speicher; sie wachen auf, sobald Sie sie anklicken. Tabs, die Ton abspielen, bleiben wach.
+Each room keeps its own logins and site data, so you can be signed in to two accounts of the same site, or keep work and home apart. A coloured line on a tab shows its room.	Jeder Raum hat eigene Anmeldungen und Website-Daten, sodass Sie bei zwei Konten derselben Website angemeldet sein oder Arbeit und Privates trennen können. Eine farbige Linie auf einem Tab zeigt seinen Raum.
+(the usual room)	(der übliche Raum)
+Rename room	Raum umbenennen
+Close the tabs in "{0}" first.	Schließen Sie zuerst die Tabs in „{0}“.
+Remove the room "{0}"? Its logins to sites and site data are deleted.	Den Raum „{0}“ entfernen? Seine Anmeldungen bei Websites und die Website-Daten werden gelöscht.
+Add a room	Einen Raum hinzufügen
+Name of the room	Name des Raums
+Clear browsing data	Browserdaten löschen
+Deletes the history, and every room's cookies, logins to sites and saved site data. Bookmarks and saved passwords are kept.	Löscht den Verlauf und die Cookies, Anmeldungen bei Websites und gespeicherten Website-Daten aller Räume. Lesezeichen und gespeicherte Passwörter bleiben.
+Clear the history and all site data? You'll be signed out of every site.	Den Verlauf und alle Website-Daten löschen? Sie werden bei jeder Website abgemeldet.
+Browsing data cleared.	Browserdaten gelöscht.
+Update {0} by itself	{0} selbst aktualisieren
+Once a day it asks GitHub for a new version. A new one is downloaded quietly, checked, and installed when you close {0}; your tabs are there when you open it again. The engine that shows web pages is kept up to date by Windows.	Einmal am Tag fragt es GitHub nach einer neuen Version. Eine neue wird leise heruntergeladen, geprüft und installiert, wenn Sie {0} schließen; Ihre Tabs sind da, wenn Sie es wieder öffnen. Die Engine, die Webseiten anzeigt, hält Windows aktuell.
+Welcome · {0}	Willkommen · {0}
+Welcome to {0}	Willkommen bei {0}
+Three quick things to get started. All of them can be done later from the menu.	Drei kurze Dinge für den Anfang. Alle lassen sich später über das Menü erledigen.
+1. Moving from Chrome?	1. Umzug von Chrome?
+Your bookmarks and the pages you visited come across. Chrome's files are only read.	Ihre Lesezeichen und die besuchten Seiten kommen mit. Die Dateien von Chrome werden nur gelesen.
+2. Search with	2. Suchen mit
+Words you type in the address bar are searched for with:	Wörter, die Sie in die Adressleiste tippen, werden gesucht mit:
+3. Open links here	3. Links hier öffnen
+Windows asks you to pick {0} in its Default apps settings; this opens them.	Windows bittet Sie, {0} in seinen Einstellungen für Standard-Apps zu wählen; das öffnet sie.
+Start browsing	Lossurfen
+KUDUBROWSE saved passwords v1	KUDUBROWSE saved passwords v1
+{0}\n\nType your Windows password.	{0}\n\nGeben Sie Ihr Windows-Passwort ein.
+Passwords · {0}	Passwörter · {0}
+Search passwords	Passwörter durchsuchen
+Check for leaks	Auf Lecks prüfen
+Checks each password against a public list of passwords from known data leaks.\nOnly the first 5 characters of a scrambled code of each password are sent.	Prüft jedes Passwort gegen eine öffentliche Liste von Passwörtern aus bekannten Datenlecks.\nGesendet werden nur die ersten 5 Zeichen eines verschlüsselten Codes jedes Passworts.
+Bring passwords from Chrome...	Passwörter aus Chrome übernehmen...
+1 saved password	1 gespeichertes Passwort
+{0} saved passwords	{0} gespeicherte Passwörter
+{0} easy to guess	{0} leicht zu erraten
+{0} used on more than one site	{0} auf mehr als einer Website verwendet
+none found in known leaks	keines in bekannten Lecks gefunden
+{0} found in known leaks: change them	{0} in bekannten Lecks gefunden: Ändern Sie sie
+No saved passwords yet. When you sign in to a site, {0} offers to save the password.	Noch keine gespeicherten Passwörter. Wenn Sie sich auf einer Website anmelden, bietet {0} an, das Passwort zu speichern.
+Never saved for	Nie gespeichert für
+Offer to save again	Wieder anbieten zu speichern
+Show, copy or delete	Zeigen, kopieren oder löschen
+Show the password	Das Passwort zeigen
+Hide the password	Das Passwort ausblenden
+Show the password for {0}	Das Passwort für {0} zeigen
+Copy the password	Das Passwort kopieren
+Copy the password for {0}	Das Passwort für {0} kopieren
+Copy the name	Den Namen kopieren
+Add a sign-in code...	Einen Anmeldecode hinzufügen...
+Copy the sign-in code ({0})	Den Anmeldecode kopieren ({0})
+Copy the sign-in code for {0}	Den Anmeldecode für {0} kopieren
+Change the sign-in key...	Den Anmeldeschlüssel ändern...
+Remove the sign-in code	Den Anmeldecode entfernen
+Stop making sign-in codes for {0} on {1}? Keep another way to sign in (such as an authenticator app) before you do.	Keine Anmeldecodes mehr für {0} auf {1} erzeugen? Halten Sie vorher eine andere Anmeldemöglichkeit bereit (etwa eine Authenticator-App).
+Open the site	Die Website öffnen
+Delete the saved password for {0} on {1}?	Das gespeicherte Passwort für {0} auf {1} löschen?
+Add a sign-in code for {0}	Einen Anmeldecode für {0} hinzufügen
+Paste the setup key the site shows when you turn on two-step sign-in (often under "Can't scan the code?"), or an otpauth:// link. {0} then makes the 6-digit codes, as an authenticator app does, and offers them when the site asks.	Fügen Sie den Einrichtungsschlüssel ein, den die Website beim Einschalten der zweistufigen Anmeldung zeigt (oft unter „Code lässt sich nicht scannen?“), oder einen otpauth://-Link. {0} erzeugt dann die 6-stelligen Codes wie eine Authenticator-App und bietet sie an, wenn die Website danach fragt.
+That isn't a setup key. It's a row of letters and digits (A to Z and 2 to 7), often in groups of four.	Das ist kein Einrichtungsschlüssel. Er ist eine Reihe aus Buchstaben und Ziffern (A bis Z und 2 bis 7), oft in Vierergruppen.
+makes sign-in codes	erzeugt Anmeldecodes
+found in known leaks ({0} times)	in bekannten Lecks gefunden ({0}-mal)
+easy to guess	leicht zu erraten
+also used on another site	auch auf einer anderen Website verwendet
+Saved {0}	{0} gespeichert
+Checking...	Wird geprüft...
+Couldn't check right now. Check your internet connection and try again.	Konnte gerade nicht prüfen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.
+Bring passwords from Chrome · {0}	Passwörter aus Chrome übernehmen · {0}
+Bring passwords from Chrome	Passwörter aus Chrome übernehmen
+Chrome keeps its passwords locked to itself, so they come across in a file Chrome makes for you:	Chrome hält seine Passwörter für sich verschlossen, daher kommen sie über eine Datei, die Chrome für Sie erstellt:
+2. Click "Download file" next to "Export passwords", and save the file.	2. Klicken Sie neben „Passwörter exportieren“ auf „Datei herunterladen“ und speichern Sie die Datei.
+3. Come back here and click "Choose the file".	3. Kommen Sie hierher zurück und klicken Sie auf „Die Datei wählen“.
+Open Chrome's password settings	Die Passwort-Einstellungen von Chrome öffnen
+Edge, Firefox, Bitwarden and other password managers make similar files; they can be brought in the same way.	Edge, Firefox, Bitwarden und andere Passwortmanager erstellen ähnliche Dateien; sie lassen sich genauso übernehmen.
+Choose the file	Die Datei wählen
+The passwords file	Die Passwortdatei
+Passwords file (*.csv)	Passwortdatei (*.csv)
+Delete the file once its passwords are in {0}?\n\nIt holds every password as plain text, so it shouldn't stay on the PC.	Die Datei löschen, sobald ihre Passwörter in {0} sind?\n\nSie enthält jedes Passwort als Klartext und sollte daher nicht auf dem PC bleiben.
+1 password brought over.	1 Passwort übernommen.
+{0} passwords brought over.	{0} Passwörter übernommen.
+{0} were already saved, or aren't for websites.	{0} waren schon gespeichert oder sind nicht für Websites.
+The file was deleted.	Die Datei wurde gelöscht.
+The file couldn't be deleted: please delete it yourself.	Die Datei konnte nicht gelöscht werden: Bitte löschen Sie sie selbst.
+Couldn't read that file: {0}	Diese Datei konnte nicht gelesen werden: {0}
+{0} ran into a problem it couldn't get past, and has to close.	{0} ist auf ein Problem gestoßen, das es nicht lösen konnte, und muss sich schließen.
+No tab has those words.	Kein Tab enthält diese Wörter.
+Find a tab	Einen Tab finden
+Type a few words of a tab's title or address (bookmarks and history are searched too) · ↑↓ to choose · Enter to go there · Esc to close	Tippen Sie ein paar Wörter aus dem Titel oder der Adresse eines Tabs (Lesezeichen und Verlauf werden auch durchsucht) · ↑↓ zum Wählen · Eingabe, um hinzugehen · Esc zum Schließen
+Recently closed	Kürzlich geschlossen
+Open tabs	Offene Tabs
+in another window	in einem anderen Fenster
+this tab	dieser Tab
+playing sound	spielt Ton ab
+Range	Range
+Content-Range: bytes	Content-Range: bytes
+Connection: close	Connection: close
+{0} {1} will be installed when you close {2}.	{0} {1} wird installiert, wenn Sie {2} schließen.
+Looking for a new version…	Es wird nach einer neuen Version gesucht…
+You have the latest version.	Sie haben die neueste Version.
+{0} {1} is out. This copy wasn't installed, so it isn't updated by itself: get it from the download page.	{0} {1} ist erschienen. Diese Kopie wurde nicht installiert und aktualisiert sich daher nicht selbst: Holen Sie sie von der Download-Seite.
+Downloading {0} {1}…	{0} {1} wird heruntergeladen…
+{0} {1} is out, but its download didn't check out. It'll be tried again later.	{0} {1} ist erschienen, aber der Download hat die Prüfung nicht bestanden. Es wird später noch einmal versucht.
+Couldn't look for a new version (no internet?). It'll be tried again later.	Konnte nicht nach einer neuen Version suchen (kein Internet?). Es wird später noch einmal versucht.
+Only web pages can be kept to read later.	Nur Webseiten können zum späteren Lesen aufbewahrt werden.
+The page couldn't be saved.	Die Seite konnte nicht gespeichert werden.
+The page is too big to keep (over 100 MB).	Die Seite ist zu groß zum Aufbewahren (über 100 MB).
+Tab sets	Tab-Sets
+Put a window's tabs away under a name, like Work or Trip planning, and open them all again when you need them.	Legen Sie die Tabs eines Fensters unter einem Namen weg, etwa Arbeit oder Reiseplanung, und öffnen Sie sie alle wieder, wenn Sie sie brauchen.
+Menu › Tab sets	Menü › Tab-Sets
+Read later	Später lesen
+Keep a page on this PC, whole, to read later: it opens even without the internet.	Eine Seite vollständig auf diesem PC aufbewahren, um sie später zu lesen: Sie öffnet sich auch ohne Internet.
+Menu › Save for reading later	Menü › Zum späteren Lesen aufbewahren
+Secure connections	Sichere Verbindungen
+Pages open with a secure connection (https) when the site has one, and you're warned before a site that hasn't.	Seiten öffnen sich mit einer sicheren Verbindung (https), wenn die Website eine hat, und Sie werden vor einer Website ohne gewarnt.
+Settings › Secure connections	Einstellungen › Sichere Verbindungen
+Forget sites when closing	Websites beim Schließen vergessen
+The sites you choose, or every site, are forgotten when the browser closes: their cookies, and their history if you like.	Die Websites, die Sie wählen, oder alle Websites werden beim Schließen des Browsers vergessen: ihre Cookies und, wenn Sie möchten, ihr Verlauf.
+Right-click a tab, or Settings	Rechtsklick auf einen Tab, oder Einstellungen
+{0} can only be opened without a secure connection (https). What you see and send there, such as passwords, could be read or changed by others on the network.	{0} lässt sich nur ohne sichere Verbindung (https) öffnen. Was Sie dort sehen und senden, etwa Passwörter, könnten andere im Netzwerk lesen oder verändern.
+Don't warn me again for {0}	Für {0} nicht mehr warnen
+Go back	Zurück
+Open it anyway	Trotzdem öffnen
+This site doesn't offer a secure connection	Diese Website bietet keine sichere Verbindung
+Most sites have one; this one doesn't, or it isn't working right now. Sites on this PC and your own network are opened without this warning.	Die meisten Websites haben eine; diese nicht, oder sie funktioniert gerade nicht. Websites auf diesem PC und in Ihrem eigenen Netzwerk öffnen sich ohne diese Warnung.
+Not a secure connection	Keine sichere Verbindung
+History, bookmarks and read later · {0}	Verlauf, Lesezeichen und später lesen · {0}
+New	Neu
+Nothing kept yet. To keep a page, use the menu › Save for reading later; it opens here even without the internet.	Noch nichts aufbewahrt. Um eine Seite aufzubewahren, nutzen Sie Menü › Zum späteren Lesen aufbewahren; sie öffnet sich hier auch ohne Internet.
+1 page kept on this PC ({0})	1 Seite auf diesem PC aufbewahrt ({0})
+{0} pages kept on this PC ({1})	{0} Seiten auf diesem PC aufbewahrt ({1})
+{0} not read yet	{0} noch nicht gelesen
+Open the page online	Die Seite online öffnen
+Mark as not read	Als ungelesen markieren
+Mark as read	Als gelesen markieren
+This page is already kept to read later.	Diese Seite ist schon zum späteren Lesen aufbewahrt.
+Only a web page that's open can be kept to read later.	Nur eine geöffnete Webseite kann zum späteren Lesen aufbewahrt werden.
+Kept to read later	Zum späteren Lesen aufbewahrt
+The page couldn't be kept: {0}	Die Seite konnte nicht aufbewahrt werden: {0}
+There are no pages in this window to keep yet.	In diesem Fenster gibt es noch keine Seiten zum Aufbewahren.
+Name of the set	Name des Sets
+Put these tabs away (close them now)	Diese Tabs weglegen (jetzt schließen)
+Save tabs as a set	Tabs als Set speichern
+1 tab from this window is kept under a name, to open again later.	1 Tab aus diesem Fenster wird unter einem Namen aufbewahrt, um ihn später wieder zu öffnen.
+{0} tabs from this window are kept under a name, to open them all again later.	{0} Tabs aus diesem Fenster werden unter einem Namen aufbewahrt, um sie später alle wieder zu öffnen.
+Name (for example Work, or Trip planning)	Name (zum Beispiel Arbeit oder Reiseplanung)
+Saved the set "{0}"	Das Set „{0}“ wurde gespeichert
+Open it again from the menu › Tab sets.	Öffnen Sie es wieder über Menü › Tab-Sets.
+Save these tabs as a set...	Diese Tabs als Set speichern...
+{0} (1 tab)	{0} (1 Tab)
+{0} ({1} tabs)	{0} ({1} Tabs)
+All tab sets...	Alle Tab-Sets...
+Tab sets · {0}	Tab-Sets · {0}
+Save this window's tabs as a set...	Die Tabs dieses Fensters als Set speichern...
+Put a window's tabs away under a name, and open them all again when you need them.	Legen Sie die Tabs eines Fensters unter einem Namen weg und öffnen Sie sie alle wieder, wenn Sie sie brauchen.
+Open its tabs in this window	Seine Tabs in diesem Fenster öffnen
+Open its tabs in a new window	Seine Tabs in einem neuen Fenster öffnen
+Rename or delete	Umbenennen oder löschen
+Rename the set	Das Set umbenennen
+Delete the set "{0}"? Its tabs aren't open anywhere else.	Das Set „{0}“ löschen? Seine Tabs sind nirgendwo sonst geöffnet.
+No tab sets yet. Use "Save this window's tabs as a set", or the menu › Tab sets.	Noch keine Tab-Sets. Nutzen Sie „Die Tabs dieses Fensters als Set speichern“ oder Menü › Tab-Sets.
+1 set	1 Set
+{0} sets	{0} Gruppen
+Save for reading later	Zum späteren Lesen aufbewahren
+Stop forgetting {0} when closing	{0} beim Schließen nicht mehr vergessen
+Forget {0} when closing	{0} beim Schließen vergessen
+Read later ({0} new)	Später lesen ({0} neu)
+Use secure connections (https), and warn before opening a site without one	Sichere Verbindungen (https) nutzen und vor einer Website ohne warnen
+An http:// address is opened as https:// when the site has it. Sites on this PC and your own network are left as they are.	Eine http://-Adresse wird als https:// geöffnet, wenn die Website es hat. Websites auf diesem PC und in Ihrem eigenen Netzwerk bleiben, wie sie sind.
+Sites opened without a secure connection, without a warning:	Websites, die ohne sichere Verbindung und ohne Warnung geöffnet werden:
+Warn again for {0}	Für {0} wieder warnen
+When the browser closes	Wenn der Browser geschlossen wird
+Forget sites when the last window closes, in every room:	Websites vergessen, wenn das letzte Fenster geschlossen wird, in jedem Raum:
+Cookies and site data (signs you out of them)	Cookies und Website-Daten (meldet Sie dort ab)
+Forget nothing	Nichts vergessen
+Forget the sites in my list	Die Websites in meiner Liste vergessen
+Forget every site	Alle Websites vergessen
+Add a site...	Eine Website hinzufügen...
+Forget a site when closing	Eine Website beim Schließen vergessen
+The site's address (for example example.com)	Die Adresse der Website (zum Beispiel example.com)
+That doesn't look like a site's address.	Das sieht nicht wie die Adresse einer Website aus.
+The sites in my list:	Die Websites in meiner Liste:
+You can also right-click a tab › Forget the site when closing.	Sie können auch mit der rechten Maustaste auf einen Tab klicken › Die Website beim Schließen vergessen.
+Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	Lesezeichen, gespeicherte Passwörter, Tab-Sets und zum späteren Lesen aufbewahrte Seiten bleiben immer erhalten.

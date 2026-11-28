@@ -1,0 +1,601 @@
+Something went wrong:\n\n{0}	ஏதோ தவறு நடந்துவிட்டது:\n\n{0}
+Google	Google
+Bing	Bing
+Brave Search	Brave Search
+Startpage	Startpage
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+{0}.part	{0}.part
+Stopped when the browser was closed	உலாவி மூடப்பட்டபோது நிறுத்தப்பட்டது
+{0}.new	{0}.new
+download	download
+{0} seconds left	இன்னும் {0} வினாடிகள்
+1 minute left	இன்னும் 1 நிமிடம்
+{0} minutes left	இன்னும் {0} நிமிடங்கள்
+about 1 hour left	இன்னும் சுமார் 1 மணி நேரம்
+about {0} hours left	இன்னும் சுமார் {0} மணி நேரம்
+{0} bytes	{0} பைட்டுகள்
+The connection closed early	இணைப்பு முன்கூட்டியே மூடப்பட்டது
+The connection kept dropping	இணைப்பு அடிக்கடி துண்டிக்கப்பட்டது
+The file didn't arrive whole	கோப்பு முழுமையாக வந்து சேரவில்லை
+Accept	Accept
+Referer	Referer
+Cookie	Cookie
+The site sent the download round in circles	தளம் பதிவிறக்கத்தைச் சுற்றிச் சுற்றி அனுப்பியது
+The site sent the download somewhere it can't be fetched from	பெற முடியாத இடத்துக்குத் தளம் பதிவிறக்கத்தை அனுப்பியது
+The site didn't allow it (you may need to sign in again)	தளம் அனுமதிக்கவில்லை (நீங்கள் மீண்டும் உள்நுழைய வேண்டியிருக்கலாம்)
+The file isn't on the site any more	கோப்பு இனி தளத்தில் இல்லை
+The site is busy; try again in a while	தளம் நெரிசலாக உள்ளது; சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்
+The site had a problem ({0})	தளத்தில் ஒரு சிக்கல் ({0})
+The site said no ({0})	தளம் மறுத்தது ({0})
+Default	இயல்பு
+Room {0}	அறை {0}
+muted	muted
+Theme	தோற்றம்
+Off	நிறுத்தம்
+light	வெளிர்
+{0} web page	{0} வலைப்பக்கம்
+A private everyday web browser	தனியுரிமையான அன்றாட இணைய உலாவி
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+EasyList (ads)	EasyList (ads)
+EasyPrivacy (trackers)	EasyPrivacy (trackers)
+EasyList Cookie List (cookie banners)	EasyList Cookie List (cookie banners)
+! Last modified:	! Last modified:
+Bookmarks bar	புக்மார்க் பட்டை
+Other bookmarks	பிற புக்மார்க்குகள்
+{0}.damaged	{0}.damaged
+Chrome	Chrome
+User Data	User Data
+Local State	Local State
+Mobile bookmarks	கைபேசி புக்மார்க்குகள்
+Folder	கோப்புறை
+not an SQLite file	not an SQLite file
+bad page size	bad page size
+no table {0}	no table {0}
+row too big	row too big
+row cut short	row cut short
+This file doesn't have the columns of a passwords file (url, username, password).	இந்தக் கோப்பில் கடவுச்சொல் கோப்பின் நெடுவரிசைகள் (url, username, password) இல்லை.
+not a web address	not a web address
+Rooms	அறைகள்
+Keep separate logins apart, like your personal and work email, each in its own room with its own colour.	உங்கள் தனிப்பட்ட, அலுவலக மின்னஞ்சல் போன்ற வெவ்வேறு உள்நுழைவுகளைத் தனித்தனியாக வையுங்கள், ஒவ்வொன்றும் தன் சொந்த வண்ணத்துடன் தன் சொந்த அறையில்.
+Menu › New tab in a room	மெனு › ஒரு அறையில் புதிய தாவல்
+No account, nothing collected	கணக்கு இல்லை, எதுவும் சேகரிக்கப்படுவதில்லை
+Nothing about you is sent anywhere. Your tabs, history and passwords stay on this PC.	உங்களைப் பற்றி எதுவும் எங்கும் அனுப்பப்படுவதில்லை. உங்கள் தாவல்கள், வரலாறு, கடவுச்சொற்கள் இந்த PC-யிலேயே இருக்கும்.
+Ads, trackers, cookie banners and pop-ups blocked	விளம்பரங்கள், டிராக்கர்கள், குக்கி பதாகைகள், பாப்-அப்கள் தடுக்கப்படுகின்றன
+Built in, nothing to add. The shield shows what was stopped, and lets a site off if it doesn't work right.	உள்ளமைந்தது, எதையும் சேர்க்கத் தேவையில்லை. கேடயம் எது தடுக்கப்பட்டது என்று காட்டும், ஒரு தளம் சரியாக வேலை செய்யாவிட்டால் அதை விட்டுவிடும்.
+The shield in the toolbar	கருவிப்பட்டையில் உள்ள கேடயம்
+Passwords filled only when you pick them	நீங்கள் தேர்ந்தெடுக்கும்போது மட்டுமே கடவுச்சொற்கள் நிரப்பப்படும்
+Saved logins go into a page only after you choose one from the browser's own list, so a page can't take them. Seeing a password asks Windows first.	உலாவியின் சொந்தப் பட்டியலிலிருந்து நீங்கள் ஒன்றைத் தேர்ந்தெடுத்த பிறகே சேமித்த உள்நுழைவுகள் பக்கத்தில் செல்லும், எனவே ஒரு பக்கம் அவற்றை எடுக்க முடியாது. கடவுச்சொல்லைப் பார்க்க முதலில் Windows கேட்கும்.
+Menu › Passwords	மெனு › கடவுச்சொற்கள்
+Leaked password check	கசிந்த கடவுச்சொல் சோதனை
+Finds passwords that have turned up in known leaks. Only the first 5 characters of a scrambled copy are sent, never the password.	அறியப்பட்ட கசிவுகளில் வெளிவந்த கடவுச்சொற்களைக் கண்டுபிடிக்கும். குழப்பிய நகலின் முதல் 5 எழுத்துகள் மட்டுமே அனுப்பப்படும், கடவுச்சொல் ஒருபோதும் அல்ல.
+Passwords › Check for leaks	கடவுச்சொற்கள் › கசிவுகளைச் சரிபார்
+Moving from Chrome	Chrome-இலிருந்து மாறுதல்
+Brings over your bookmarks and history, and your passwords from Chrome's saved passwords file.	உங்கள் புக்மார்க்குகள், வரலாறு, Chrome சேமித்த கடவுச்சொல் கோப்பிலிருந்து உங்கள் கடவுச்சொற்கள் ஆகியவற்றைக் கொண்டுவரும்.
+Menu › Bring bookmarks and history from Chrome	மெனு › Chrome-இலிருந்து புக்மார்க்குகளையும் வரலாற்றையும் கொண்டுவா
+Sleeping tabs	உறங்கும் தாவல்கள்
+Tabs you haven't looked at for 10 minutes rest and use less memory. They wake up when you click them.	10 நிமிடங்களாக நீங்கள் பார்க்காத தாவல்கள் ஓய்வெடுத்துக் குறைந்த நினைவகத்தைப் பயன்படுத்தும். கிளிக் செய்யும்போது விழித்துக்கொள்ளும்.
+Bookmarks and the bookmarks bar	புக்மார்க்குகளும் புக்மார்க் பட்டையும்
+Keep the pages you like one click away.	நீங்கள் விரும்பும் பக்கங்களை ஒரு கிளிக் தூரத்தில் வையுங்கள்.
+Ctrl+D, Ctrl+Shift+O	Ctrl+D, Ctrl+Shift+O
+History	வரலாறு
+Find a page you saw before; it's kept for 90 days.	முன்பு பார்த்த பக்கத்தைக் கண்டுபிடியுங்கள்; அது 90 நாட்கள் வைக்கப்படும்.
+Suggestions as you type	தட்டச்சு செய்யும்போதே பரிந்துரைகள்
+The address bar suggests pages from your bookmarks and history.	முகவரிப் பட்டை உங்கள் புக்மார்க்குகள், வரலாற்றிலிருந்து பக்கங்களைப் பரிந்துரைக்கும்.
+Two-step sign-in codes	இரண்டு படி உள்நுழைவுக் குறியீடுகள்
+Keep a site's sign-in key with its password: the 6-digit codes are made for you and offered in the site's code box.	ஒரு தளத்தின் உள்நுழைவுச் சாவியை அதன் கடவுச்சொல்லுடன் வையுங்கள்: 6 இலக்கக் குறியீடுகள் உங்களுக்காக உருவாக்கப்பட்டுத் தளத்தின் குறியீட்டுப் பெட்டியில் வழங்கப்படும்.
+Dark pages	இருண்ட பக்கங்கள்
+Show websites in dark colours: sites with a dark look show it, and light pages are made dark, with pictures kept as they are.	இணையதளங்களை இருண்ட வண்ணங்களில் காட்டு: இருண்ட தோற்றமுள்ள தளங்கள் அதைக் காட்டும், வெளிர் பக்கங்கள் இருளாக்கப்படும், படங்கள் அப்படியே இருக்கும்.
+Menu › Dark pages, or Settings	மெனு › இருண்ட பக்கங்கள், அல்லது அமைப்புகள்
+Video in a floating window	மிதக்கும் சாளரத்தில் வீடியோ
+Keep watching a video in a small window that stays on top while you do other things. Close it to put the page back in its tab.	மற்ற வேலைகளைச் செய்யும்போது மேலேயே இருக்கும் சிறிய சாளரத்தில் வீடியோவைத் தொடர்ந்து பாருங்கள். பக்கத்தை அதன் தாவலுக்குத் திருப்ப அதை மூடுங்கள்.
+Menu › Video in a floating window	மெனு › மிதக்கும் சாளரத்தில் வீடியோ
+Find any tab	எந்தத் தாவலையும் கண்டுபிடி
+Type a few words of a tab's title or address to find it among the tabs in every window, the ones you closed lately, your bookmarks and history.	ஒவ்வொரு சாளரத்திலுள்ள தாவல்கள், சமீபத்தில் மூடியவை, உங்கள் புக்மார்க்குகள், வரலாறு ஆகியவற்றில் ஒரு தாவலைக் கண்டுபிடிக்க அதன் தலைப்பு அல்லது முகவரியின் சில சொற்களைத் தட்டச்சு செய்யுங்கள்.
+Tabs down the side	பக்கவாட்டில் தாவல்கள்
+List your tabs down the left of the window: their names have room, and the list scrolls when there are many.	உங்கள் தாவல்களைச் சாளரத்தின் இடப்புறம் பட்டியலிடுங்கள்: அவற்றின் பெயர்களுக்கு இடம் இருக்கும், நிறைய இருந்தால் பட்டியல் உருளும்.
+Menu › Tabs down the side	மெனு › பக்கவாட்டில் தாவல்கள்
+Tab groups	தாவல் குழுக்கள்
+Put tabs in a named, coloured group, and fold the group away when you don't need it.	தாவல்களைப் பெயரும் வண்ணமும் உள்ள குழுவில் வையுங்கள், தேவையில்லாதபோது குழுவை மடித்து வையுங்கள்.
+Right-click a tab › Add to group	ஒரு தாவலில் வலது கிளிக் › குழுவில் சேர்
+Two pages side by side	இரண்டு பக்கங்கள் அருகருகே
+Show two tabs next to each other, and drag the line between them.	இரண்டு தாவல்களை அருகருகே காட்டி, அவற்றுக்கு இடையேயான கோட்டை இழுக்கலாம்.
+Right-click a tab › Show side by side	ஒரு தாவலில் வலது கிளிக் › அருகருகே காட்டு
+Reading mode	படிக்கும் முறை
+Just the article, as clean text, with the size and colours you like.	கட்டுரை மட்டும், சுத்தமான உரையாக, நீங்கள் விரும்பும் அளவு மற்றும் வண்ணங்களில்.
+Screenshot of the whole page	முழுப் பக்கத்தின் திரைப்பிடிப்பு
+Saves the whole page as a picture, not just the part on screen.	திரையில் தெரியும் பகுதி மட்டுமல்லாமல், முழுப் பக்கத்தையும் படமாகச் சேமிக்கும்.
+Save a page as PDF	பக்கத்தை PDF ஆகச் சேமி
+Keeps a page as a PDF file, with its links.	ஒரு பக்கத்தை அதன் இணைப்புகளுடன் PDF கோப்பாக வைக்கும்.
+Menu › Save the page as PDF	மெனு › பக்கத்தை PDF ஆகச் சேமி
+Mute a tab	தாவலை ஒலியடக்கு
+A speaker shows on tabs playing sound: click it to mute that tab, or always mute a noisy site.	ஒலி இசைக்கும் தாவல்களில் ஒரு ஸ்பீக்கர் தெரியும்: அந்தத் தாவலை ஒலியடக்க அதைக் கிளிக் செய்யுங்கள், அல்லது சத்தமான தளத்தை எப்போதும் ஒலியடக்குங்கள்.
+Ctrl+M, or right-click a tab	Ctrl+M, அல்லது ஒரு தாவலில் வலது கிளிக்
+Private windows	தனிப்பட்ட சாளரங்கள்
+Nothing is kept: no history, and sites' cookies go when the window closes.	எதுவும் வைக்கப்படாது: வரலாறு இல்லை, சாளரம் மூடப்படும்போது தளங்களின் குக்கிகள் போய்விடும்.
+Download manager	பதிவிறக்க மேலாளர்
+Big files come faster in pieces at once; pause and carry on (even after closing the browser), try again, and sort files into folders by type.	பெரிய கோப்புகள் ஒரே நேரத்தில் துண்டுகளாக வேகமாக வரும்; இடைநிறுத்தித் தொடரலாம் (உலாவியை மூடிய பிறகும்), மீண்டும் முயற்சிக்கலாம், கோப்புகளை வகைப்படி கோப்புறைகளில் வரிசைப்படுத்தலாம்.
+Reopen closed tabs	மூடிய தாவல்களை மீண்டும் திற
+Bring back a tab you closed by mistake.	தவறுதலாக மூடிய தாவலைத் திரும்பக் கொண்டுவாருங்கள்.
+Your tabs come back	உங்கள் தாவல்கள் திரும்பி வரும்
+The tabs you had open are there next time, and load when you click them.	நீங்கள் திறந்து வைத்திருந்த தாவல்கள் அடுத்த முறையும் இருக்கும், கிளிக் செய்யும்போது ஏற்றப்படும்.
+Zoom, print and full screen	பெரிதாக்கல், அச்சிடுதல், முழுத் திரை
+Make pages bigger or smaller, print them, or fill the screen.	பக்கங்களைப் பெரிதாக்கு அல்லது சிறிதாக்கு, அச்சிடு, அல்லது திரையை நிரப்பு.
+Ctrl+plus, Ctrl+P, F11	Ctrl+plus, Ctrl+P, F11
+About {0}	{0} பற்றி
+Version {0} · A private everyday web browser	பதிப்பு {0} · தனியுரிமையான அன்றாட இணைய உலாவி
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+MIT · free and open source	MIT · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Web engine	இணைய இயந்திரம்
+Microsoft Edge WebView2 {0} (kept up to date by Windows)	Microsoft Edge WebView2 {0} (Windows புதுப்பித்து வைக்கிறது)
+Microsoft Edge WebView2 isn't installed	Microsoft Edge WebView2 நிறுவப்படவில்லை
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+Check now	இப்போது சரிபார்
+Download page	பதிவிறக்கப் பக்கம்
+Updates itself: new versions are installed when you close {0}.	தானாகப் புதுப்பிக்கும்: நீங்கள் {0}-ஐ மூடும்போது புதிய பதிப்புகள் நிறுவப்படும்.
+This copy wasn't installed, so it isn't updated by itself.	இந்த நகல் நிறுவப்படவில்லை, எனவே தானாகப் புதுப்பிக்காது.
+Updating by itself is switched off in Settings.	தானாகப் புதுப்பித்தல் அமைப்புகளில் அணைக்கப்பட்டுள்ளது.
+Updates	புதுப்பிப்புகள்
+{0} has no account and collects nothing about you. Your tabs, history and site data stay in your AppData folder.	{0}-க்குக் கணக்கு இல்லை, உங்களைப் பற்றி எதையும் சேகரிப்பதில்லை. உங்கள் தாவல்கள், வரலாறு, தளத் தரவு உங்கள் AppData கோப்புறையில் இருக்கும்.
+What makes it different	இதை வேறுபடுத்துவது
+Best everyday features	சிறந்த அன்றாட அம்சங்கள்
+Close	மூடு
+Try it	முயற்சி செய்
+Try {0}	{0}-ஐ முயற்சி செய்
+New tab	புதிய தாவல்
+Close tab (Ctrl+W)	தாவலை மூடு (Ctrl+W)
+Private	தனிப்பட்டது
+username	username
+password	password
+theme	theme
+Unmute this tab (Ctrl+M)	இந்தத் தாவலின் ஒலியை மீட்டெடு (Ctrl+M)
+Mute this tab (Ctrl+M)	இந்தத் தாவலை ஒலியடக்கு (Ctrl+M)
+Unmute tab	ஒலியை மீட்டெடு
+Mute tab	தாவலை ஒலியடக்கு
+Blocked	தடுக்கப்பட்டது
+(sleeping: wakes up when clicked)	(உறங்குகிறது: கிளிக் செய்தால் விழிக்கும்)
+Tab: {0}	தாவல்: {0}
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Save	சேமி
+Cancel	ரத்துசெய்
+The connection dropped	இணைப்பு துண்டிக்கப்பட்டது
+The disk is full	வட்டு நிரம்பியுள்ளது
+The folder can't be written to	கோப்புறையில் எழுத முடியாது
+Windows' virus scanner blocked it	Windows-இன் வைரஸ் ஸ்கேனர் அதைத் தடுத்தது
+It stopped part way	இடையில் நின்றுவிட்டது
+Windows' virus scanner removed it	Windows-இன் வைரஸ் ஸ்கேனர் அதை அகற்றியது
+Couldn't write the file: {0}	கோப்பை எழுத முடியவில்லை: {0}
+Couldn't reach the site	தளத்தை அணுக முடியவில்லை
+Downloads	பதிவிறக்கங்கள்
+Save the download	பதிவிறக்கத்தைச் சேமி
+{0} file (*{1})|*{2}|	{0} file (*{1})|*{2}|
+{0}All files (*.*)	{0}All files (*.*)
+the engine: {0}	the engine: {0}
+faster downloads are off	faster downloads are off
+the engine: the site {0}	the engine: the site {0}
+has {0} bytes, not {1}	has {0} bytes, not {1}
+doesn't allow parts	doesn't allow parts
+the engine: asking the site failed: {0}: {1}	the engine: asking the site failed: {0}: {1}
+the browser itself	the browser itself
+"{0}" can run a program or change Windows.\n\nOnly open it if you trust the site it came from. Open it?	"{0}" ஒரு நிரலை இயக்கலாம் அல்லது Windows-ஐ மாற்றலாம்.\n\nஅது வந்த தளத்தை நம்பினால் மட்டுமே திறக்கவும். திறக்கவா?
+Downloads · {0}	பதிவிறக்கங்கள் · {0}
+Clear the list	பட்டியலை அழி
+Removes finished downloads from the list. The files stay where they are.	முடிந்த பதிவிறக்கங்களைப் பட்டியலிலிருந்து அகற்றும். கோப்புகள் அப்படியே இருக்கும்.
+Open the downloads folder	பதிவிறக்கக் கோப்புறையைத் திற
+Download settings	பதிவிறக்க அமைப்புகள்
+Files you download appear here.	நீங்கள் பதிவிறக்கும் கோப்புகள் இங்கே தோன்றும்.
+Open	திற
+Open the file	கோப்பைத் திற
+Show in folder	கோப்புறையில் காட்டு
+Pause	இடைநிறுத்து
+Pause; carry on later, even after closing the browser	இடைநிறுத்து; பின்னர் தொடரலாம், உலாவியை மூடிய பிறகும்
+Carry on	தொடர்
+Carry on from where it stopped	நின்ற இடத்திலிருந்து தொடர்
+Try again	மீண்டும் முயற்சி செய்
+Try again, from where it stopped when the site allows it	தளம் அனுமதித்தால், நின்ற இடத்திலிருந்து மீண்டும் முயற்சி செய்
+{0} of {1}	{1}-இல் {0}
+{0} · checking with Windows' virus scanner…	{0} · Windows-இன் வைரஸ் ஸ்கேனரால் சரிபார்க்கப்படுகிறது…
+{0} · finishing…	{0} · முடிக்கப்படுகிறது…
+{0} pieces at once	ஒரே நேரத்தில் {0} துண்டுகள்
+Paused · {0}	இடைநிறுத்தப்பட்டது · {0}
+· moved or deleted	· நகர்த்தப்பட்டது அல்லது நீக்கப்பட்டது
+· can run programs	· நிரல்களை இயக்கலாம்
+Cancelled	ரத்துசெய்யப்பட்டது
+Didn't finish: {0}	முடியவில்லை: {0}
+it stopped part way	இடையில் நின்றுவிட்டது
+History and bookmarks · {0}	வரலாறும் புக்மார்க்குகளும் · {0}
+Bookmarks	புக்மார்க்குகள்
+Search history and bookmarks	வரலாற்றிலும் புக்மார்க்குகளிலும் தேடு
+Clear all history	முழு வரலாற்றையும் அழி
+Delete every page from the history?	வரலாற்றிலிருந்து ஒவ்வொரு பக்கத்தையும் நீக்கவா?
+No bookmarks match.	எந்தப் புக்மார்க்கும் பொருந்தவில்லை.
+No bookmarks yet: use the star in the address bar.	இன்னும் புக்மார்க்குகள் இல்லை: முகவரிப் பட்டையிலுள்ள நட்சத்திரத்தைப் பயன்படுத்துங்கள்.
+{0} bookmarks	{0} புக்மார்க்குகள்
+No pages match.	எந்தப் பக்கமும் பொருந்தவில்லை.
+No history yet.	இன்னும் வரலாறு இல்லை.
+{0} pages (the newest 500; search to find others)	{0} பக்கங்கள் (சமீபத்திய 500; மற்றவற்றைக் கண்டுபிடிக்கத் தேடுங்கள்)
+{0} pages	{0} பக்கங்கள்
+Today	இன்று
+Yesterday	நேற்று
+Delete	நீக்கு
+Open in a new tab	புதிய தாவலில் திற
+Copy the address	முகவரியை நகலெடு
+History (the last 90 days)	வரலாறு (கடந்த 90 நாட்கள்)
+Bring from Chrome · {0}	Chrome-இலிருந்து கொண்டுவா · {0}
+Bring bookmarks and history from Chrome	Chrome-இலிருந்து புக்மார்க்குகளையும் வரலாற்றையும் கொண்டுவா
+Chrome isn't installed for your Windows account, or it has no bookmarks or history yet.	உங்கள் Windows கணக்குக்கு Chrome நிறுவப்படவில்லை, அல்லது அதில் இன்னும் புக்மார்க்குகளோ வரலாறோ இல்லை.
+Chrome's own files are only read, never changed. Things you already have aren't added twice.	Chrome-இன் சொந்தக் கோப்புகள் படிக்க மட்டுமே செய்யப்படும், ஒருபோதும் மாற்றப்படாது. ஏற்கனவே உங்களிடம் உள்ளவை இருமுறை சேர்க்கப்படாது.
+Chrome profile	Chrome profile
+Passwords come in a separate step: Menu › Passwords › Bring passwords from Chrome.	கடவுச்சொற்கள் தனிப் படியில் வரும்: மெனு › கடவுச்சொற்கள் › Chrome-இலிருந்து கடவுச்சொற்களைக் கொண்டுவா.
+Bring them over	கொண்டுவா
+From Chrome	Chrome-இலிருந்து
+1 bookmark added	1 புக்மார்க் சேர்க்கப்பட்டது
+{0} bookmarks added	{0} புக்மார்க்குகள் சேர்க்கப்பட்டன
+Couldn't read Chrome's bookmarks ({0})	Chrome-இன் புக்மார்க்குகளைப் படிக்க முடியவில்லை ({0})
+1 page added to the history	வரலாற்றில் 1 பக்கம் சேர்க்கப்பட்டது
+{0} pages added to the history	வரலாற்றில் {0} பக்கங்கள் சேர்க்கப்பட்டன
+Chrome's history is in use: close Chrome, then try again	Chrome-இன் வரலாறு பயன்பாட்டில் உள்ளது: Chrome-ஐ மூடிவிட்டு மீண்டும் முயற்சிக்கவும்
+Couldn't read Chrome's history ({0})	Chrome-இன் வரலாற்றைப் படிக்க முடியவில்லை ({0})
+Reading mode: just the article, as clean text (F9)	படிக்கும் முறை: கட்டுரை மட்டும், சுத்தமான உரையாக (F9)
+Group {0}	குழு {0}
+New tab (Ctrl+T)	புதிய தாவல் (Ctrl+T)
+Nothing from this window is kept: no history, and sites' cookies go when it closes.	இந்தச் சாளரத்திலிருந்து எதுவும் வைக்கப்படாது: வரலாறு இல்லை, மூடும்போது தளங்களின் குக்கிகள் போய்விடும்.
+Show the tabs in {0}	{0}-இல் உள்ள தாவல்களைக் காட்டு
+Fold {0} away (click), or right-click for more	{0}-ஐ மடித்து வை (கிளிக்), அல்லது மேலும் வலது கிளிக்
+Tab group {0}	தாவல் குழு {0}
+Rename group...	குழுவின் பெயரை மாற்று...
+Rename group	குழுவின் பெயரை மாற்று
+Name	பெயர்
+Ungroup	குழுவைப் பிரி
+Close the group's tabs	குழுவின் தாவல்களை மூடு
+Add to group	குழுவில் சேர்
+New group...	புதிய குழு...
+New group	புதிய குழு
+Name of the group	குழுவின் பெயர்
+Remove from {0}	{0}-இலிருந்து அகற்று
+This page doesn't have an article to show as clean text.	சுத்தமான உரையாகக் காட்ட இந்தப் பக்கத்தில் கட்டுரை இல்லை.
+Save a screenshot of the whole page	முழுப் பக்கத்தின் திரைப்பிடிப்பைச் சேமி
+{0}.png	{0}.png
+PNG picture (*.png)	PNG படம் (*.png)
+Couldn't save the screenshot: {0}	திரைப்பிடிப்பைச் சேமிக்க முடியவில்லை: {0}
+Save the page as PDF	பக்கத்தை PDF ஆகச் சேமி
+{0}.pdf	{0}.pdf
+PDF document (*.pdf)	PDF ஆவணம் (*.pdf)
+Couldn't save the page as PDF. Check the folder can be written to, and try again.	பக்கத்தை PDF ஆகச் சேமிக்க முடியவில்லை. கோப்புறையில் எழுத முடிகிறதா என்று சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+page	பக்கம்
+Bookmark this page (Ctrl+D)	இந்தப் பக்கத்தைப் புக்மார்க் செய் (Ctrl+D)
+Bookmarks you add with the star appear here.	நட்சத்திரம் மூலம் நீங்கள் சேர்க்கும் புக்மார்க்குகள் இங்கே தோன்றும்.
+Rename...	பெயர் மாற்று...
+Rename	பெயர் மாற்று
+(empty)	(காலி)
+Edit this bookmark (Ctrl+D)	இந்தப் புக்மார்க்கைத் திருத்து (Ctrl+D)
+Remove	அகற்று
+Done	முடிந்தது
+Bookmark added	புக்மார்க் சேர்க்கப்பட்டது
+{0}  —  {1} search	{0}  —  {1} தேடல்
+Downloading… Click to see your downloads.	பதிவிறக்குகிறது… உங்கள் பதிவிறக்கங்களைப் பார்க்கக் கிளிக் செய்யவும்.
+{0} was updated to {1}	{0}, {1}-க்குப் புதுப்பிக்கப்பட்டது
+Click to see what it can do.	அது என்ன செய்யும் என்று பார்க்கக் கிளிக் செய்யவும்.
+Never for this site	இந்தத் தளத்துக்கு ஒருபோதும் வேண்டாம்
+Not now	இப்போது வேண்டாம்
+Update the saved password on {0}?	{0}-இல் சேமித்த கடவுச்சொல்லைப் புதுப்பிக்கவா?
+Save the password on {0}?	{0}-இல் கடவுச்சொல்லைச் சேமிக்கவா?
+Update the saved password for {0} on {1}?	{1}-இல் {0}-க்குச் சேமித்த கடவுச்சொல்லைப் புதுப்பிக்கவா?
+Save the password for {0} on {1}?	{1}-இல் {0}-க்கான கடவுச்சொல்லைச் சேமிக்கவா?
+Update	புதுப்பி
+(no name)	(பெயர் இல்லை)
+login:{0}	login:{0}
+Use a strong password	வலுவான கடவுச்சொல்லைப் பயன்படுத்து
+Manage passwords	கடவுச்சொற்களை நிர்வகி
+Sign-in code for {0}	{0}-க்கான உள்நுழைவுக் குறியீடு
+{0} s left  ·  {1}	இன்னும் {0} வி  ·  {1}
+Open a page with a video first.	முதலில் வீடியோ உள்ள ஒரு பக்கத்தைத் திறக்கவும்.
+There's no video on this page.	இந்தப் பக்கத்தில் வீடியோ இல்லை.
+Bring it back	திரும்பக் கொண்டுவா
+The video is playing in a floating window	வீடியோ மிதக்கும் சாளரத்தில் இயங்குகிறது
+It stays on top of your other windows. Close it, or bring it back, to see this page here again.	அது உங்கள் மற்ற சாளரங்களுக்கு மேலே இருக்கும். இந்தப் பக்கத்தை இங்கே மீண்டும் பார்க்க, அதை மூடுங்கள் அல்லது திரும்பக் கொண்டுவாருங்கள்.
+Video · {0}	வீடியோ · {0}
+Back (Alt+Left)	பின்செல் (Alt+Left)
+Forward (Alt+Right)	முன்செல் (Alt+Right)
+Reload (F5)	மீண்டும் ஏற்று (F5)
+Menu	மெனு
+Ads and trackers blocked on this page	இந்தப் பக்கத்தில் தடுக்கப்பட்ட விளம்பரங்களும் டிராக்கர்களும்
+Blocking on this site	இந்தத் தளத்தில் தடுத்தல்
+Address and search bar	முகவரி மற்றும் தேடல் பட்டை
+Downloads (Ctrl+J)	பதிவிறக்கங்கள் (Ctrl+J)
+Search or type a web address	தேடவும் அல்லது இணைய முகவரியைத் தட்டச்சு செய்யவும்
+Search with {0} or type a web address	{0} மூலம் தேடவும் அல்லது இணைய முகவரியைத் தட்டச்சு செய்யவும்
+Reload	மீண்டும் ஏற்று
+Duplicate	நகல் உருவாக்கு
+Move to room	அறைக்கு நகர்த்து
+Stop always muting {0}	{0}-ஐ எப்போதும் ஒலியடக்குவதை நிறுத்து
+Always mute {0}	{0}-ஐ எப்போதும் ஒலியடக்கு
+Darken {0} again	{0}-ஐ மீண்டும் இருளாக்கு
+Don't darken {0}	{0}-ஐ இருளாக்க வேண்டாம்
+Stop showing side by side	அருகருகே காட்டுவதை நிறுத்து
+Show side by side with this tab	இந்தத் தாவலுடன் அருகருகே காட்டு
+Close tab	தாவலை மூடு
+Close other tabs	மற்ற தாவல்களை மூடு
+Reopen closed tab	மூடிய தாவலை மீண்டும் திற
+Find a tab...	ஒரு தாவலைக் கண்டுபிடி...
+Bring the video back	வீடியோவைத் திரும்பக் கொண்டுவா
+Stop (Esc)	நிறுத்து (Esc)
+The connection to this site is private (https)	இந்தத் தளத்துக்கான இணைப்பு தனிப்பட்டது (https)
+The connection to this site isn't private	இந்தத் தளத்துக்கான இணைப்பு தனிப்பட்டது அல்ல
+(private)	(தனிப்பட்டது)
+Blocking is switched off	தடுத்தல் அணைக்கப்பட்டுள்ளது
+Blocking is off for this site	இந்தத் தளத்துக்குத் தடுத்தல் அணைக்கப்பட்டுள்ளது
+{0} blocked on this page	இந்தப் பக்கத்தில் {0} தடுக்கப்பட்டது
+Ads and trackers	விளம்பரங்களும் டிராக்கர்களும்
+Blocking is switched off in Settings.	தடுத்தல் அமைப்புகளில் அணைக்கப்பட்டுள்ளது.
+Nothing to block on this page.	இந்தப் பக்கத்தில் தடுக்க எதுவுமில்லை.
+Nothing is blocked on {0}	{0}-இல் எதுவும் தடுக்கப்படவில்லை
+1 pop-up blocked	1 பாப்-அப் தடுக்கப்பட்டது
+{0} pop-ups blocked	{0} பாப்-அப்கள் தடுக்கப்பட்டன
+Block on {0}	{0}-இல் தடு
+Switch it off if the site doesn't work properly, or to support it with its ads. The page reloads.	தளம் சரியாக வேலை செய்யாவிட்டால், அல்லது அதன் விளம்பரங்களால் அதை ஆதரிக்க விரும்பினால் இதை அணைக்கவும். பக்கம் மீண்டும் ஏற்றப்படும்.
+Clear this site's cookies and data	இந்தத் தளத்தின் குக்கிகளையும் தரவையும் அழி
+Signs you out of {0} and forgets what it stored on this PC.	{0}-இலிருந்து உங்களை வெளியேற்றி, அது இந்த PC-யில் சேமித்ததை மறந்துவிடும்.
+Signs you out of {0} in this room and forgets what it stored on this PC.	இந்த அறையில் {0}-இலிருந்து உங்களை வெளியேற்றி, அது இந்த PC-யில் சேமித்ததை மறந்துவிடும்.
+Clear the cookies and data of {0}? You'll be signed out of it.	{0}-இன் குக்கிகளையும் தரவையும் அழிக்கவா? நீங்கள் அதிலிருந்து வெளியேற்றப்படுவீர்கள்.
+Blocking settings	தடுப்பு அமைப்புகள்
+New window	புதிய சாளரம்
+New private window	புதிய தனிப்பட்ட சாளரம்
+New tab in a room	ஒரு அறையில் புதிய தாவல்
+New room...	புதிய அறை...
+New room	புதிய அறை
+Name of the room (for example Shopping, or a second email account)	அறையின் பெயர் (எடுத்துக்காட்டாக ஷாப்பிங், அல்லது இரண்டாவது மின்னஞ்சல் கணக்கு)
+Zoom ({0}%)	பெரிதாக்கல் ({0}%)
+Bigger	பெரிதாக
+Smaller	சிறிதாக
+Normal size	இயல்பு அளவு
+Print...	அச்சிடு...
+Screenshot of the whole page...	முழுப் பக்கத்தின் திரைப்பிடிப்பு...
+Save the page as PDF...	பக்கத்தை PDF ஆகச் சேமி...
+Full screen	முழுத் திரை
+Tabs along the top	மேலே தாவல்கள்
+Passwords	கடவுச்சொற்கள்
+Hide the bookmarks bar	புக்மார்க் பட்டையை மறை
+Show the bookmarks bar	புக்மார்க் பட்டையைக் காட்டு
+Bring bookmarks and history from Chrome...	Chrome-இலிருந்து புக்மார்க்குகளையும் வரலாற்றையும் கொண்டுவா...
+Settings	அமைப்புகள்
+Close window	சாளரத்தை மூடு
+Settings · {0}	அமைப்புகள் · {0}
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+Show tabs down the side of the window	சாளரத்தின் பக்கவாட்டில் தாவல்களைக் காட்டு
+Easier with many tabs: their names have room, and the list scrolls.	நிறைய தாவல்கள் இருக்கும்போது எளிது: அவற்றின் பெயர்களுக்கு இடம் இருக்கும், பட்டியல் உருளும்.
+Pages	பக்கங்கள்
+As the site shows them	தளம் காட்டுவது போலவே
+Each site in its own colours	ஒவ்வொரு தளமும் அதன் சொந்த வண்ணங்களில்
+Dark when the site has a dark look	தளத்துக்கு இருண்ட தோற்றம் இருந்தால் இருண்டது
+Sites that have a dark look of their own show it	சொந்த இருண்ட தோற்றம் உள்ள தளங்கள் அதைக் காட்டும்
+Always dark	எப்போதும் இருண்டது
+Sites with a dark look show it, and light pages are made dark	இருண்ட தோற்றம் உள்ள தளங்கள் அதைக் காட்டும், வெளிர் பக்கங்கள் இருளாக்கப்படும்
+With "Always dark", pictures and videos keep their own colours, pages that are dark already are left as they are, and a site can be left light: right-click its tab › Don't darken.	"எப்போதும் இருண்டது" உடன், படங்களும் வீடியோக்களும் அவற்றின் சொந்த வண்ணங்களை வைத்திருக்கும், ஏற்கனவே இருண்ட பக்கங்கள் அப்படியே இருக்கும், ஒரு தளத்தை வெளிராகவே விடலாம்: அதன் தாவலில் வலது கிளிக் › இருளாக்க வேண்டாம்.
+Search	தேடு
+Words typed in the address bar are searched for with:	முகவரிப் பட்டையில் தட்டச்சு செய்யும் சொற்கள் இதன் மூலம் தேடப்படும்:
+Block ads and trackers	விளம்பரங்களையும் டிராக்கர்களையும் தடு
+Hide cookie banners	குக்கி பதாகைகளை மறை
+Block pop-ups that pages open by themselves	பக்கங்கள் தாமாகத் திறக்கும் பாப்-அப்களைத் தடு
+Uses the public EasyList, EasyPrivacy and EasyList Cookie List ({0} rules), fetched again every few days. {1}	பொது EasyList, EasyPrivacy, EasyList Cookie List ஆகியவற்றைப் பயன்படுத்துகிறது ({0} விதிகள்), சில நாட்களுக்கு ஒருமுறை மீண்டும் பெறப்படும். {1}
+Using the copy that came with {0}.	{0}-உடன் வந்த நகல் பயன்படுத்தப்படுகிறது.
+Last fetched {0}	கடைசியாகப் பெற்றது {0}
+Update the lists now	பட்டியல்களை இப்போது புதுப்பி
+Couldn't fetch the lists right now. The copy already here is still used.	இப்போது பட்டியல்களைப் பெற முடியவில்லை. ஏற்கனவே உள்ள நகல் தொடர்ந்து பயன்படுத்தப்படும்.
+Allowed sites (nothing blocked there):	அனுமதிக்கப்பட்ட தளங்கள் (அங்கே எதுவும் தடுக்கப்படாது):
+Block on {0} again	{0}-இல் மீண்டும் தடு
+Sound	ஒலி
+Sites always muted:	எப்போதும் ஒலியடக்கப்பட்ட தளங்கள்:
+Offer to save passwords when you sign in to sites	தளங்களில் உள்நுழையும்போது கடவுச்சொற்களைச் சேமிக்க முன்வா
+Saved passwords are locked to your Windows account. Showing or copying one asks for Windows Hello or your Windows password.	சேமித்த கடவுச்சொற்கள் உங்கள் Windows கணக்குடன் பூட்டப்பட்டுள்ளன. ஒன்றைக் காட்ட அல்லது நகலெடுக்க Windows Hello அல்லது உங்கள் Windows கடவுச்சொல் கேட்கப்படும்.
+Change...	மாற்று...
+Where should downloads go?	பதிவிறக்கங்கள் எங்கே செல்ல வேண்டும்?
+Save to	இங்கே சேமி
+Ask where to save each file	ஒவ்வொரு கோப்பையும் எங்கே சேமிப்பது என்று கேள்
+Put files in folders by type	கோப்புகளை வகைப்படி கோப்புறைகளில் வை
+Pictures, Music, Videos, Documents, Archives and Programs each get a folder inside the downloads folder.	படங்கள், இசை, வீடியோக்கள், ஆவணங்கள், காப்பகங்கள், நிரல்கள் ஒவ்வொன்றுக்கும் பதிவிறக்கக் கோப்புறைக்குள் ஒரு கோப்புறை கிடைக்கும்.
+Download big files faster	பெரிய கோப்புகளை வேகமாகப் பதிவிறக்கு
+Files over 20 MB are fetched in up to six pieces at the same time, when the site allows it. They can also be paused and carried on later, even after closing the browser.	தளம் அனுமதித்தால், 20 MB-க்கு மேலுள்ள கோப்புகள் ஒரே நேரத்தில் ஆறு துண்டுகள் வரை பெறப்படும். அவற்றை இடைநிறுத்திப் பின்னர் தொடரலாம், உலாவியை மூடிய பிறகும்.
+Default browser	இயல்பு உலாவி
+{0} is your default browser: links you click in other apps open here.	{0} உங்கள் இயல்பு உலாவி: மற்ற பயன்பாடுகளில் நீங்கள் கிளிக் செய்யும் இணைப்புகள் இங்கே திறக்கும்.
+Make {0} the browser that opens links from other apps. Windows asks you to choose it in its own settings.	மற்ற பயன்பாடுகளின் இணைப்புகளைத் திறக்கும் உலாவியாக {0}-ஐ ஆக்குங்கள். Windows அதன் சொந்த அமைப்புகளில் தேர்ந்தெடுக்கச் சொல்லும்.
+Make it my default browser	என் இயல்பு உலாவியாக்கு
+Starting	தொடங்கும்போது
+Open the tabs from last time	கடந்த முறையின் தாவல்களைத் திற
+They load when you first click them, so starting stays quick.	முதல் முறை கிளிக் செய்யும்போது அவை ஏற்றப்படும், எனவே தொடக்கம் விரைவாக இருக்கும்.
+Put tabs to sleep when they haven't been looked at for 10 minutes	10 நிமிடங்களாகப் பார்க்காத தாவல்களை உறங்க வை
+Sleeping tabs use almost no processor and less memory; they wake up as soon as you click them. Tabs playing sound stay awake.	உறங்கும் தாவல்கள் கிட்டத்தட்டச் செயலியைப் பயன்படுத்தாது, குறைந்த நினைவகத்தைப் பயன்படுத்தும்; கிளிக் செய்தவுடன் விழிக்கும். ஒலி இசைக்கும் தாவல்கள் விழித்தே இருக்கும்.
+Each room keeps its own logins and site data, so you can be signed in to two accounts of the same site, or keep work and home apart. A coloured line on a tab shows its room.	ஒவ்வொரு அறையும் தன் சொந்த உள்நுழைவுகளையும் தளத் தரவையும் வைத்திருக்கும், எனவே ஒரே தளத்தின் இரண்டு கணக்குகளில் உள்நுழைந்திருக்கலாம், அல்லது அலுவலகத்தையும் வீட்டையும் தனியாக வைக்கலாம். ஒரு தாவலிலுள்ள வண்ணக் கோடு அதன் அறையைக் காட்டும்.
+(the usual room)	(வழக்கமான அறை)
+Rename room	அறையின் பெயரை மாற்று
+Close the tabs in "{0}" first.	முதலில் "{0}"-இல் உள்ள தாவல்களை மூடவும்.
+Remove the room "{0}"? Its logins to sites and site data are deleted.	"{0}" அறையை அகற்றவா? அதன் தள உள்நுழைவுகளும் தளத் தரவும் நீக்கப்படும்.
+Add a room	ஒரு அறையைச் சேர்
+Name of the room	அறையின் பெயர்
+Clear browsing data	உலாவல் தரவை அழி
+Deletes the history, and every room's cookies, logins to sites and saved site data. Bookmarks and saved passwords are kept.	வரலாற்றையும், ஒவ்வொரு அறையின் குக்கிகள், தள உள்நுழைவுகள், சேமித்த தளத் தரவையும் நீக்கும். புக்மார்க்குகளும் சேமித்த கடவுச்சொற்களும் வைக்கப்படும்.
+Clear the history and all site data? You'll be signed out of every site.	வரலாற்றையும் அனைத்துத் தளத் தரவையும் அழிக்கவா? நீங்கள் ஒவ்வொரு தளத்திலிருந்தும் வெளியேற்றப்படுவீர்கள்.
+Browsing data cleared.	உலாவல் தரவு அழிக்கப்பட்டது.
+Update {0} by itself	{0}-ஐத் தானாகப் புதுப்பி
+Once a day it asks GitHub for a new version. A new one is downloaded quietly, checked, and installed when you close {0}; your tabs are there when you open it again. The engine that shows web pages is kept up to date by Windows.	நாளுக்கு ஒருமுறை புதிய பதிப்புக்காக GitHub-இடம் கேட்கும். புதியது அமைதியாகப் பதிவிறக்கப்பட்டு, சரிபார்க்கப்பட்டு, நீங்கள் {0}-ஐ மூடும்போது நிறுவப்படும்; மீண்டும் திறக்கும்போது உங்கள் தாவல்கள் இருக்கும். வலைப்பக்கங்களைக் காட்டும் இயந்திரத்தை Windows புதுப்பித்து வைக்கும்.
+Welcome · {0}	வரவேற்கிறோம் · {0}
+Welcome to {0}	{0}-க்கு வரவேற்கிறோம்
+Three quick things to get started. All of them can be done later from the menu.	தொடங்க மூன்று விரைவான விஷயங்கள். அனைத்தையும் பின்னர் மெனுவிலிருந்து செய்யலாம்.
+1. Moving from Chrome?	1. Chrome-இலிருந்து மாறுகிறீர்களா?
+Your bookmarks and the pages you visited come across. Chrome's files are only read.	உங்கள் புக்மார்க்குகளும் நீங்கள் பார்த்த பக்கங்களும் வந்து சேரும். Chrome-இன் கோப்புகள் படிக்க மட்டுமே செய்யப்படும்.
+2. Search with	2. இதன் மூலம் தேடு
+Words you type in the address bar are searched for with:	முகவரிப் பட்டையில் நீங்கள் தட்டச்சு செய்யும் சொற்கள் இதன் மூலம் தேடப்படும்:
+3. Open links here	3. இணைப்புகளை இங்கே திற
+Windows asks you to pick {0} in its Default apps settings; this opens them.	Windows அதன் Default apps அமைப்புகளில் {0}-ஐத் தேர்ந்தெடுக்கச் சொல்லும்; இது அவற்றைத் திறக்கும்.
+Start browsing	உலாவத் தொடங்கு
+KUDUBROWSE saved passwords v1	KUDUBROWSE saved passwords v1
+{0}\n\nType your Windows password.	{0}\n\nஉங்கள் Windows கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.
+Passwords · {0}	கடவுச்சொற்கள் · {0}
+Search passwords	கடவுச்சொற்களில் தேடு
+Check for leaks	கசிவுகளைச் சரிபார்
+Checks each password against a public list of passwords from known data leaks.\nOnly the first 5 characters of a scrambled code of each password are sent.	அறியப்பட்ட தரவுக் கசிவுகளின் கடவுச்சொற்களின் பொதுப் பட்டியலுடன் ஒவ்வொரு கடவுச்சொல்லையும் சரிபார்க்கும்.\nஒவ்வொரு கடவுச்சொல்லின் குழப்பிய குறியீட்டின் முதல் 5 எழுத்துகள் மட்டுமே அனுப்பப்படும்.
+Bring passwords from Chrome...	Chrome-இலிருந்து கடவுச்சொற்களைக் கொண்டுவா...
+1 saved password	1 சேமித்த கடவுச்சொல்
+{0} saved passwords	{0} சேமித்த கடவுச்சொற்கள்
+{0} easy to guess	{0} எளிதில் ஊகிக்கக்கூடியவை
+{0} used on more than one site	{0} ஒன்றுக்கு மேற்பட்ட தளங்களில் பயன்படுத்தப்பட்டவை
+none found in known leaks	அறியப்பட்ட கசிவுகளில் எதுவும் கிடைக்கவில்லை
+{0} found in known leaks: change them	{0} அறியப்பட்ட கசிவுகளில் கிடைத்தன: அவற்றை மாற்றுங்கள்
+No saved passwords yet. When you sign in to a site, {0} offers to save the password.	இன்னும் சேமித்த கடவுச்சொற்கள் இல்லை. நீங்கள் ஒரு தளத்தில் உள்நுழையும்போது, {0} கடவுச்சொல்லைச் சேமிக்க முன்வரும்.
+Never saved for	ஒருபோதும் சேமிக்கப்படாதவை
+Offer to save again	மீண்டும் சேமிக்க முன்வா
+Show, copy or delete	காட்டு, நகலெடு அல்லது நீக்கு
+Show the password	கடவுச்சொல்லைக் காட்டு
+Hide the password	கடவுச்சொல்லை மறை
+Show the password for {0}	{0}-க்கான கடவுச்சொல்லைக் காட்டு
+Copy the password	கடவுச்சொல்லை நகலெடு
+Copy the password for {0}	{0}-க்கான கடவுச்சொல்லை நகலெடு
+Copy the name	பெயரை நகலெடு
+Add a sign-in code...	உள்நுழைவுக் குறியீட்டைச் சேர்...
+Copy the sign-in code ({0})	உள்நுழைவுக் குறியீட்டை நகலெடு ({0})
+Copy the sign-in code for {0}	{0}-க்கான உள்நுழைவுக் குறியீட்டை நகலெடு
+Change the sign-in key...	உள்நுழைவுச் சாவியை மாற்று...
+Remove the sign-in code	உள்நுழைவுக் குறியீட்டை அகற்று
+Stop making sign-in codes for {0} on {1}? Keep another way to sign in (such as an authenticator app) before you do.	{1}-இல் {0}-க்கு உள்நுழைவுக் குறியீடுகளை உருவாக்குவதை நிறுத்தவா? அதற்கு முன் உள்நுழைய வேறு வழியை (authenticator பயன்பாடு போல) வைத்திருங்கள்.
+Open the site	தளத்தைத் திற
+Delete the saved password for {0} on {1}?	{1}-இல் {0}-க்குச் சேமித்த கடவுச்சொல்லை நீக்கவா?
+Add a sign-in code for {0}	{0}-க்கு உள்நுழைவுக் குறியீட்டைச் சேர்
+Paste the setup key the site shows when you turn on two-step sign-in (often under "Can't scan the code?"), or an otpauth:// link. {0} then makes the 6-digit codes, as an authenticator app does, and offers them when the site asks.	இரண்டு படி உள்நுழைவை இயக்கும்போது தளம் காட்டும் setup key-ஐ (பெரும்பாலும் "குறியீட்டை ஸ்கேன் செய்ய முடியவில்லையா?" கீழ்), அல்லது otpauth:// இணைப்பை ஒட்டவும். பின்னர் {0} ஒரு authenticator பயன்பாடு போல 6 இலக்கக் குறியீடுகளை உருவாக்கி, தளம் கேட்கும்போது வழங்கும்.
+That isn't a setup key. It's a row of letters and digits (A to Z and 2 to 7), often in groups of four.	அது setup key அல்ல. அது எழுத்துகளும் இலக்கங்களும் (A முதல் Z, 2 முதல் 7) கொண்ட வரிசை, பெரும்பாலும் நான்கு நான்காகக் குழுக்களாக.
+makes sign-in codes	உள்நுழைவுக் குறியீடுகளை உருவாக்கும்
+found in known leaks ({0} times)	அறியப்பட்ட கசிவுகளில் கிடைத்தது ({0} முறை)
+easy to guess	எளிதில் ஊகிக்கக்கூடியது
+also used on another site	வேறொரு தளத்திலும் பயன்படுத்தப்பட்டது
+Saved {0}	{0} சேமிக்கப்பட்டது
+Checking...	சரிபார்க்கிறது...
+Couldn't check right now. Check your internet connection and try again.	இப்போது சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+Bring passwords from Chrome · {0}	Chrome-இலிருந்து கடவுச்சொற்களைக் கொண்டுவா · {0}
+Bring passwords from Chrome	Chrome-இலிருந்து கடவுச்சொற்களைக் கொண்டுவா
+Chrome keeps its passwords locked to itself, so they come across in a file Chrome makes for you:	Chrome தன் கடவுச்சொற்களைத் தனக்கு மட்டும் பூட்டி வைக்கிறது, எனவே Chrome உங்களுக்காக உருவாக்கும் ஒரு கோப்பின் மூலம் அவை வந்து சேரும்:
+2. Click "Download file" next to "Export passwords", and save the file.	2. "Export passwords" அருகிலுள்ள "Download file"-ஐக் கிளிக் செய்து கோப்பைச் சேமிக்கவும்.
+3. Come back here and click "Choose the file".	3. இங்கே திரும்பி வந்து "கோப்பைத் தேர்ந்தெடு" என்பதைக் கிளிக் செய்யவும்.
+Open Chrome's password settings	Chrome-இன் கடவுச்சொல் அமைப்புகளைத் திற
+Edge, Firefox, Bitwarden and other password managers make similar files; they can be brought in the same way.	Edge, Firefox, Bitwarden மற்றும் பிற கடவுச்சொல் மேலாளர்களும் இதே போன்ற கோப்புகளை உருவாக்கும்; அவற்றையும் இதே வழியில் கொண்டுவரலாம்.
+Choose the file	கோப்பைத் தேர்ந்தெடு
+The passwords file	கடவுச்சொல் கோப்பு
+Passwords file (*.csv)	கடவுச்சொல் கோப்பு (*.csv)
+Delete the file once its passwords are in {0}?\n\nIt holds every password as plain text, so it shouldn't stay on the PC.	கோப்பின் கடவுச்சொற்கள் {0}-இல் சேர்ந்தவுடன் அதை நீக்கவா?\n\nஅது ஒவ்வொரு கடவுச்சொல்லையும் வெற்று உரையாக வைத்திருக்கிறது, எனவே PC-யில் இருக்கக் கூடாது.
+1 password brought over.	1 கடவுச்சொல் கொண்டுவரப்பட்டது.
+{0} passwords brought over.	{0} கடவுச்சொற்கள் கொண்டுவரப்பட்டன.
+{0} were already saved, or aren't for websites.	{0} ஏற்கனவே சேமிக்கப்பட்டிருந்தன, அல்லது இணையதளங்களுக்கானவை அல்ல.
+The file was deleted.	கோப்பு நீக்கப்பட்டது.
+The file couldn't be deleted: please delete it yourself.	கோப்பை நீக்க முடியவில்லை: தயவுசெய்து நீங்களே நீக்குங்கள்.
+Couldn't read that file: {0}	அந்தக் கோப்பைப் படிக்க முடியவில்லை: {0}
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+No tab has those words.	எந்தத் தாவலிலும் அந்தச் சொற்கள் இல்லை.
+Find a tab	ஒரு தாவலைக் கண்டுபிடி
+Type a few words of a tab's title or address (bookmarks and history are searched too) · ↑↓ to choose · Enter to go there · Esc to close	ஒரு தாவலின் தலைப்பு அல்லது முகவரியின் சில சொற்களைத் தட்டச்சு செய்யுங்கள் (புக்மார்க்குகளும் வரலாறும் தேடப்படும்) · தேர்ந்தெடுக்க ↑↓ · அங்கே செல்ல Enter · மூட Esc
+Recently closed	சமீபத்தில் மூடியவை
+Open tabs	திறந்த தாவல்கள்
+in another window	வேறொரு சாளரத்தில்
+this tab	இந்தத் தாவல்
+playing sound	ஒலி இசைக்கிறது
+Range	Range
+Content-Range: bytes	Content-Range: bytes
+Connection: close	Connection: close
+{0} {1} will be installed when you close {2}.	நீங்கள் {2}-ஐ மூடும்போது {0} {1} நிறுவப்படும்.
+Looking for a new version…	புதிய பதிப்பைத் தேடுகிறது…
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+{0} {1} is out. This copy wasn't installed, so it isn't updated by itself: get it from the download page.	{0} {1} வெளிவந்துள்ளது. இந்த நகல் நிறுவப்படவில்லை, எனவே தானாகப் புதுப்பிக்காது: பதிவிறக்கப் பக்கத்திலிருந்து பெறுங்கள்.
+Downloading {0} {1}…	{0} {1} பதிவிறக்கப்படுகிறது…
+{0} {1} is out, but its download didn't check out. It'll be tried again later.	{0} {1} வெளிவந்துள்ளது, ஆனால் அதன் பதிவிறக்கம் சரிபார்ப்பில் தேறவில்லை. பின்னர் மீண்டும் முயற்சிக்கப்படும்.
+Couldn't look for a new version (no internet?). It'll be tried again later.	புதிய பதிப்பைத் தேட முடியவில்லை (இணையம் இல்லையா?). பின்னர் மீண்டும் முயற்சிக்கப்படும்.
+Only web pages can be kept to read later.	வலைப்பக்கங்களை மட்டுமே பின்னர் படிக்க வைக்க முடியும்.
+The page couldn't be saved.	பக்கத்தைச் சேமிக்க முடியவில்லை.
+The page is too big to keep (over 100 MB).	பக்கம் வைக்க மிகப் பெரியது (100 MB-க்கு மேல்).
+Tab sets	தாவல் தொகுப்புகள்
+Put a window's tabs away under a name, like Work or Trip planning, and open them all again when you need them.	ஒரு சாளரத்தின் தாவல்களை "வேலை", "பயணத் திட்டம்" போன்ற ஒரு பெயரில் ஒதுக்கி வையுங்கள், தேவைப்படும்போது அனைத்தையும் மீண்டும் திறங்கள்.
+Menu › Tab sets	மெனு › தாவல் தொகுப்புகள்
+Read later	பின்னர் படிக்க
+Keep a page on this PC, whole, to read later: it opens even without the internet.	ஒரு பக்கத்தை முழுமையாக இந்த PC-யில் பின்னர் படிக்க வையுங்கள்: இணையம் இல்லாமலும் திறக்கும்.
+Menu › Save for reading later	மெனு › பின்னர் படிக்க வை
+Secure connections	பாதுகாப்பான இணைப்புகள்
+Pages open with a secure connection (https) when the site has one, and you're warned before a site that hasn't.	தளத்துக்குப் பாதுகாப்பான இணைப்பு (https) இருந்தால் பக்கங்கள் அதன் மூலம் திறக்கும்; இல்லாத தளத்தைத் திறக்கும் முன் உங்களுக்கு எச்சரிக்கை வரும்.
+Settings › Secure connections	அமைப்புகள் › பாதுகாப்பான இணைப்புகள்
+Forget sites when closing	மூடும்போது தளங்களை மறந்துவிடு
+The sites you choose, or every site, are forgotten when the browser closes: their cookies, and their history if you like.	உலாவி மூடும்போது நீங்கள் தேர்ந்தெடுக்கும் தளங்கள், அல்லது எல்லாத் தளங்களும் மறக்கப்படும்: அவற்றின் குக்கிகள், வேண்டுமானால் வரலாறும்.
+Right-click a tab, or Settings	ஒரு தாவலில் வலது கிளிக், அல்லது அமைப்புகள்
+{0} can only be opened without a secure connection (https). What you see and send there, such as passwords, could be read or changed by others on the network.	{0}-ஐப் பாதுகாப்பான இணைப்பு (https) இல்லாமல் மட்டுமே திறக்க முடியும். நீங்கள் அங்கே பார்ப்பதையும் அனுப்புவதையும், கடவுச்சொற்கள் போன்றவற்றை, நெட்வொர்க்கில் உள்ள மற்றவர்கள் படிக்கவோ மாற்றவோ முடியும்.
+Don't warn me again for {0}	{0}-க்கு இனி எச்சரிக்க வேண்டாம்
+Go back	பின்செல்
+Open it anyway	இருந்தாலும் திற
+This site doesn't offer a secure connection	இந்தத் தளம் பாதுகாப்பான இணைப்பை வழங்கவில்லை
+Most sites have one; this one doesn't, or it isn't working right now. Sites on this PC and your own network are opened without this warning.	பெரும்பாலான தளங்களில் இது உண்டு; இதில் இல்லை, அல்லது இப்போது வேலை செய்யவில்லை. இந்த PC மற்றும் உங்கள் சொந்த நெட்வொர்க்கிலுள்ள தளங்கள் இந்த எச்சரிக்கை இல்லாமல் திறக்கும்.
+Not a secure connection	பாதுகாப்பான இணைப்பு அல்ல
+History, bookmarks and read later · {0}	வரலாறு, புக்மார்க்குகள், பின்னர் படிக்க · {0}
+New	புதியது
+Nothing kept yet. To keep a page, use the menu › Save for reading later; it opens here even without the internet.	இன்னும் எதுவும் வைக்கப்படவில்லை. ஒரு பக்கத்தை வைக்க மெனு › பின்னர் படிக்க வை என்பதைப் பயன்படுத்துங்கள்; இணையம் இல்லாமலும் அது இங்கே திறக்கும்.
+1 page kept on this PC ({0})	இந்த PC-யில் 1 பக்கம் வைக்கப்பட்டுள்ளது ({0})
+{0} pages kept on this PC ({1})	இந்த PC-யில் {0} பக்கங்கள் வைக்கப்பட்டுள்ளன ({1})
+{0} not read yet	{0} இன்னும் படிக்கப்படவில்லை
+Open the page online	பக்கத்தை ஆன்லைனில் திற
+Mark as not read	படிக்கவில்லை எனக் குறி
+Mark as read	படித்தது எனக் குறி
+This page is already kept to read later.	இந்தப் பக்கம் ஏற்கனவே பின்னர் படிக்க வைக்கப்பட்டுள்ளது.
+Only a web page that's open can be kept to read later.	திறந்திருக்கும் வலைப்பக்கத்தை மட்டுமே பின்னர் படிக்க வைக்க முடியும்.
+Kept to read later	பின்னர் படிக்க வைக்கப்பட்டது
+The page couldn't be kept: {0}	பக்கத்தை வைக்க முடியவில்லை: {0}
+There are no pages in this window to keep yet.	இந்தச் சாளரத்தில் வைக்க இன்னும் பக்கங்கள் இல்லை.
+Name of the set	தொகுப்பின் பெயர்
+Put these tabs away (close them now)	இந்தத் தாவல்களை ஒதுக்கி வை (இப்போது மூடு)
+Save tabs as a set	தாவல்களைத் தொகுப்பாகச் சேமி
+1 tab from this window is kept under a name, to open again later.	இந்தச் சாளரத்தின் 1 தாவல் ஒரு பெயரில் வைக்கப்படும், பின்னர் மீண்டும் திறக்க.
+{0} tabs from this window are kept under a name, to open them all again later.	இந்தச் சாளரத்தின் {0} தாவல்கள் ஒரு பெயரில் வைக்கப்படும், பின்னர் அனைத்தையும் மீண்டும் திறக்க.
+Name (for example Work, or Trip planning)	பெயர் (எடுத்துக்காட்டாக வேலை, அல்லது பயணத் திட்டம்)
+Saved the set "{0}"	"{0}" தொகுப்பு சேமிக்கப்பட்டது
+Open it again from the menu › Tab sets.	மெனு › தாவல் தொகுப்புகள் வழியாக மீண்டும் திறக்கலாம்.
+Save these tabs as a set...	இந்தத் தாவல்களைத் தொகுப்பாகச் சேமி...
+{0} (1 tab)	{0} (1 தாவல்)
+{0} ({1} tabs)	{0} ({1} தாவல்கள்)
+All tab sets...	எல்லாத் தாவல் தொகுப்புகளும்...
+Tab sets · {0}	தாவல் தொகுப்புகள் · {0}
+Save this window's tabs as a set...	இந்தச் சாளரத்தின் தாவல்களைத் தொகுப்பாகச் சேமி...
+Put a window's tabs away under a name, and open them all again when you need them.	ஒரு சாளரத்தின் தாவல்களை ஒரு பெயரில் ஒதுக்கி வையுங்கள், தேவைப்படும்போது அனைத்தையும் மீண்டும் திறங்கள்.
+Open its tabs in this window	அதன் தாவல்களை இந்தச் சாளரத்தில் திற
+Open its tabs in a new window	அதன் தாவல்களைப் புதிய சாளரத்தில் திற
+Rename or delete	பெயர் மாற்று அல்லது நீக்கு
+Rename the set	தொகுப்பின் பெயரை மாற்று
+Delete the set "{0}"? Its tabs aren't open anywhere else.	"{0}" தொகுப்பை நீக்கவா? அதன் தாவல்கள் வேறு எங்கும் திறந்திருக்கவில்லை.
+No tab sets yet. Use "Save this window's tabs as a set", or the menu › Tab sets.	இன்னும் தாவல் தொகுப்புகள் இல்லை. "இந்தச் சாளரத்தின் தாவல்களைத் தொகுப்பாகச் சேமி" அல்லது மெனு › தாவல் தொகுப்புகள் பயன்படுத்துங்கள்.
+1 set	1 தொகுப்பு
+{0} sets	{0} தொகுப்புகள்
+Save for reading later	பின்னர் படிக்க வை
+Stop forgetting {0} when closing	மூடும்போது {0}-ஐ மறப்பதை நிறுத்து
+Forget {0} when closing	மூடும்போது {0}-ஐ மறந்துவிடு
+Read later ({0} new)	பின்னர் படிக்க ({0} புதியவை)
+Use secure connections (https), and warn before opening a site without one	பாதுகாப்பான இணைப்புகளை (https) பயன்படுத்து, அது இல்லாத தளத்தைத் திறக்கும் முன் எச்சரி
+An http:// address is opened as https:// when the site has it. Sites on this PC and your own network are left as they are.	தளத்தில் https:// இருந்தால் http:// முகவரி https:// ஆகத் திறக்கப்படும். இந்த PC மற்றும் உங்கள் சொந்த நெட்வொர்க்கிலுள்ள தளங்கள் அப்படியே விடப்படும்.
+Sites opened without a secure connection, without a warning:	பாதுகாப்பான இணைப்பு இல்லாமல், எச்சரிக்கை இல்லாமல் திறக்கப்படும் தளங்கள்:
+Warn again for {0}	{0}-க்கு மீண்டும் எச்சரி
+When the browser closes	உலாவி மூடும்போது
+Forget sites when the last window closes, in every room:	கடைசிச் சாளரம் மூடும்போது, ஒவ்வொரு அறையிலும், தளங்களை மறந்துவிடு:
+Cookies and site data (signs you out of them)	குக்கிகளும் தளத் தரவும் (அவற்றிலிருந்து உங்களை வெளியேற்றும்)
+Forget nothing	எதையும் மறக்க வேண்டாம்
+Forget the sites in my list	என் பட்டியலிலுள்ள தளங்களை மறந்துவிடு
+Forget every site	எல்லாத் தளங்களையும் மறந்துவிடு
+Add a site...	ஒரு தளத்தைச் சேர்...
+Forget a site when closing	மூடும்போது ஒரு தளத்தை மறந்துவிடு
+The site's address (for example example.com)	தளத்தின் முகவரி (எடுத்துக்காட்டாக example.com)
+That doesn't look like a site's address.	அது ஒரு தளத்தின் முகவரி போலத் தெரியவில்லை.
+The sites in my list:	என் பட்டியலிலுள்ள தளங்கள்:
+You can also right-click a tab › Forget the site when closing.	ஒரு தாவலில் வலது கிளிக் செய்து › மூடும்போது தளத்தை மறந்துவிடு என்பதையும் தேர்ந்தெடுக்கலாம்.
+Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	புக்மார்க்குகள், சேமித்த கடவுச்சொற்கள், தாவல் தொகுப்புகள், பின்னர் படிக்க வைத்த பக்கங்கள் எப்போதும் வைக்கப்படும்.

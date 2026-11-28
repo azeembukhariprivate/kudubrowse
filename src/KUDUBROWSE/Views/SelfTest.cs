@@ -1231,7 +1231,7 @@ namespace Kudubrowse.Views
                     await Task.CompletedTask;
                 });
                 await Step("Settings window", () => { ShowAndClose(new SettingsWindow(main)); return Task.CompletedTask; });
-            foreach (var (code, heading) in new[] { ("ml", "ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स"), ("ar", "الإعدادات") })
+            foreach (var (code, heading) in new[] { ("ml", "ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स"), ("ar", "الإعدادات"), ("ta", "அமைப்புகள்") })
                 await Step("In another language: " + code, () =>
                 {
                     LangUi.Use(code);

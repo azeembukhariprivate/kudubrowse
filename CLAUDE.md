@@ -105,6 +105,7 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    left alone), clear when closing (`Core/ForgetOnClose.cs`, `Views/Forgetting.cs`: when the last window closes, every
    room's cookies and site data and/or history for the listed sites or all, through hidden controllers; `ForgetPending`
    finishes it at the next start if closing was cut short). None of these in private windows.
+1.10: German and Tamil (the shared `Lang`, `de.txt` and `ta.txt`; Tamil is in the self-test's language steps).
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 
