@@ -599,3 +599,45 @@ That doesn't look like a site's address.	Das sieht nicht wie die Adresse einer W
 The sites in my list:	Die Websites in meiner Liste:
 You can also right-click a tab › Forget the site when closing.	Sie können auch mit der rechten Maustaste auf einen Tab klicken › Die Website beim Schließen vergessen.
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	Lesezeichen, gespeicherte Passwörter, Tab-Sets und zum späteren Lesen aufbewahrte Seiten bleiben immer erhalten.
+Camera	Kamera
+Microphone	Mikrofon
+Your location	Ihr Standort
+Notifications	Benachrichtigungen
+Reading what you copied	Lesen, was Sie kopiert haben
+Downloading several files at once	Mehrere Dateien auf einmal herunterladen
+Playing sound by itself	Von selbst Ton abspielen
+Files and folders on this PC	Dateien und Ordner auf diesem PC
+Fonts on this PC	Schriftarten auf diesem PC
+Windows on all your screens	Fenster auf allen Ihren Bildschirmen
+Music devices (MIDI)	Musikgeräte (MIDI)
+Motion and light sensors	Bewegungs- und Lichtsensoren
+Something else	Etwas anderes
+Allowed: {0}	Erlaubt: {0}
+Blocked: {0}	Blockiert: {0}
+What {0} may use	Was {0} verwenden darf
+Site permissions	Website-Berechtigungen
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	Was Websites verwenden dürfen, etwa Ihre Kamera, Ihr Mikrofon, Ihren Standort oder Benachrichtigungen, für jeden Raum einzeln. Ändern Sie eine Antwort, oder vergessen Sie sie, damit die Website wieder fragt.
+See what sites may use	Ansehen, was Websites verwenden dürfen
+Site permissions · {0}	Website-Berechtigungen · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	Was Websites verwenden dürfen, etwa Ihre Kamera, Ihr Mikrofon oder Ihren Standort. Eine Website fragt Sie zuerst; hier können Sie Ihre Antwort ändern, oder sie vergessen, damit die Website wieder fragt.
+Each room keeps its own answers	Jeder Raum hat seine eigenen Antworten
+Private windows forget their answers when they close.	Private Fenster vergessen ihre Antworten beim Schließen.
+Reading…	Wird gelesen…
+Only {0} is shown.	Nur {0} wird gezeigt.
+Show every site	Alle Websites zeigen
+Open a browser window to see the answers.	Öffnen Sie ein Browserfenster, um die Antworten zu sehen.
+The answers couldn't be read: {0}	Die Antworten konnten nicht gelesen werden: {0}
+No site has asked for anything in this room yet.	In diesem Raum hat noch keine Website nach etwas gefragt.
+{0} hasn't asked for anything in this room.	{0} hat in diesem Raum nach nichts gefragt.
+1 site	1 Website
+{0} sites	{0} Websites
+Not a secure connection (http)	Keine sichere Verbindung (http)
+Forget all	Alle vergessen
+Forget every answer for this site: it asks again next time	Alle Antworten für diese Website vergessen: Sie fragt beim nächsten Mal wieder
+Allowed	Erlaubt
+On: the site may use it. Off: it's blocked, and the site isn't asked again	Ein: Die Website darf es verwenden. Aus: Es ist blockiert, und die Website wird nicht wieder gefragt
+Forget	Vergessen
+Forget the answer: the site asks again next time	Die Antwort vergessen: Die Website fragt beim nächsten Mal wieder
+The answer couldn't be changed: {0}	Die Antwort konnte nicht geändert werden: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	Sehen Sie, was jede Website verwenden darf, etwa Ihre Kamera, Ihr Mikrofon oder Ihren Standort, und ändern oder vergessen Sie Ihre Antwort.
+Settings › Site permissions, or the shield	Einstellungen › Website-Berechtigungen, oder das Schild

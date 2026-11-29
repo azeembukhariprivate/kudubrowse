@@ -599,3 +599,45 @@ That doesn't look like a site's address.	அது ஒரு தளத்தி�
 The sites in my list:	என் பட்டியலிலுள்ள தளங்கள்:
 You can also right-click a tab › Forget the site when closing.	ஒரு தாவலில் வலது கிளிக் செய்து › மூடும்போது தளத்தை மறந்துவிடு என்பதையும் தேர்ந்தெடுக்கலாம்.
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	புக்மார்க்குகள், சேமித்த கடவுச்சொற்கள், தாவல் தொகுப்புகள், பின்னர் படிக்க வைத்த பக்கங்கள் எப்போதும் வைக்கப்படும்.
+Camera	கேமரா
+Microphone	மைக்ரோஃபோன்
+Your location	உங்கள் இருப்பிடம்
+Notifications	அறிவிப்புகள்
+Reading what you copied	நீங்கள் நகலெடுத்ததைப் படித்தல்
+Downloading several files at once	ஒரே நேரத்தில் பல கோப்புகளைப் பதிவிறக்குதல்
+Playing sound by itself	தானாக ஒலியை இயக்குதல்
+Files and folders on this PC	இந்த PC-யில் உள்ள கோப்புகளும் கோப்புறைகளும்
+Fonts on this PC	இந்த PC-யில் உள்ள எழுத்துருக்கள்
+Windows on all your screens	உங்கள் எல்லாத் திரைகளிலும் சாளரங்கள்
+Music devices (MIDI)	இசைக் கருவிகள் (MIDI)
+Motion and light sensors	அசைவு மற்றும் ஒளி சென்சார்கள்
+Something else	வேறு ஏதோ
+Allowed: {0}	அனுமதிக்கப்பட்டது: {0}
+Blocked: {0}	தடுக்கப்பட்டது: {0}
+What {0} may use	{0} எதைப் பயன்படுத்தலாம்
+Site permissions	தள அனுமதிகள்
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	உங்கள் கேமரா, மைக்ரோஃபோன், இருப்பிடம் அல்லது அறிவிப்புகள் போன்றவற்றைத் தளங்கள் பயன்படுத்தலாமா என்பது, ஒவ்வொரு அறைக்கும் தனியாக. ஒரு பதிலை மாற்றுங்கள், அல்லது தளம் மீண்டும் கேட்கும்படி அதை மறந்துவிடுங்கள்.
+See what sites may use	தளங்கள் எதைப் பயன்படுத்தலாம் எனப் பார்
+Site permissions · {0}	தள அனுமதிகள் · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	உங்கள் கேமரா, மைக்ரோஃபோன் அல்லது இருப்பிடம் போன்றவற்றைத் தளங்கள் பயன்படுத்தலாமா என்பது. ஒரு தளம் முதலில் உங்களிடம் கேட்கும்; இங்கே உங்கள் பதிலை மாற்றலாம், அல்லது தளம் மீண்டும் கேட்கும்படி அதை மறக்கலாம்.
+Each room keeps its own answers	ஒவ்வொரு அறையும் தன் பதில்களைத் தனியாக வைத்திருக்கும்
+Private windows forget their answers when they close.	தனிப்பட்ட சாளரங்கள் மூடும்போது அவற்றின் பதில்களை மறந்துவிடும்.
+Reading…	படிக்கிறது…
+Only {0} is shown.	{0} மட்டும் காட்டப்படுகிறது.
+Show every site	எல்லாத் தளங்களையும் காட்டு
+Open a browser window to see the answers.	பதில்களைப் பார்க்க ஒரு உலாவி சாளரத்தைத் திறக்கவும்.
+The answers couldn't be read: {0}	பதில்களைப் படிக்க முடியவில்லை: {0}
+No site has asked for anything in this room yet.	இந்த அறையில் இதுவரை எந்தத் தளமும் எதையும் கேட்கவில்லை.
+{0} hasn't asked for anything in this room.	{0} இந்த அறையில் எதையும் கேட்கவில்லை.
+1 site	1 தளம்
+{0} sites	{0} தளங்கள்
+Not a secure connection (http)	பாதுகாப்பான இணைப்பு அல்ல (http)
+Forget all	அனைத்தையும் மற
+Forget every answer for this site: it asks again next time	இந்தத் தளத்திற்கான எல்லாப் பதில்களையும் மற: அடுத்த முறை அது மீண்டும் கேட்கும்
+Allowed	அனுமதிக்கப்பட்டது
+On: the site may use it. Off: it's blocked, and the site isn't asked again	இயக்கம்: தளம் இதைப் பயன்படுத்தலாம். முடக்கம்: இது தடுக்கப்பட்டது, தளத்திடம் மீண்டும் கேட்கப்படாது
+Forget	மற
+Forget the answer: the site asks again next time	பதிலை மற: அடுத்த முறை தளம் மீண்டும் கேட்கும்
+The answer couldn't be changed: {0}	பதிலை மாற்ற முடியவில்லை: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	உங்கள் கேமரா, மைக்ரோஃபோன் அல்லது இருப்பிடம் போன்றவற்றை ஒவ்வொரு தளமும் பயன்படுத்தலாமா எனப் பார்த்து, உங்கள் பதிலை மாற்றுங்கள் அல்லது மறந்துவிடுங்கள்.
+Settings › Site permissions, or the shield	அமைப்புகள் › தள அனுமதிகள், அல்லது கேடயம்

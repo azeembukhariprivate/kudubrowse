@@ -599,3 +599,45 @@ That doesn't look like a site's address.	Eso no parece la dirección de un sitio
 The sites in my list:	Los sitios de mi lista:
 You can also right-click a tab › Forget the site when closing.	También puedes hacer clic derecho en una pestaña › Olvidar el sitio al cerrar.
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	Los marcadores, las contraseñas guardadas, los conjuntos de pestañas y las páginas guardadas para más tarde se conservan siempre.
+Camera	Cámara
+Microphone	Micrófono
+Your location	Tu ubicación
+Notifications	Notificaciones
+Reading what you copied	Leer lo que copiaste
+Downloading several files at once	Descargar varios archivos a la vez
+Playing sound by itself	Reproducir sonido por sí solo
+Files and folders on this PC	Archivos y carpetas de este PC
+Fonts on this PC	Fuentes de este PC
+Windows on all your screens	Ventanas en todas tus pantallas
+Music devices (MIDI)	Dispositivos musicales (MIDI)
+Motion and light sensors	Sensores de movimiento y luz
+Something else	Otra cosa
+Allowed: {0}	Permitido: {0}
+Blocked: {0}	Bloqueado: {0}
+What {0} may use	Qué puede usar {0}
+Site permissions	Permisos de sitios
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	Qué pueden usar los sitios, como tu cámara, micrófono, ubicación o notificaciones, sala por sala. Cambia una respuesta, u olvídala para que el sitio vuelva a preguntar.
+See what sites may use	Ver qué pueden usar los sitios
+Site permissions · {0}	Permisos de sitios · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	Qué pueden usar los sitios, como tu cámara, micrófono o ubicación. Un sitio te pregunta primero; aquí puedes cambiar tu respuesta, u olvidarla para que el sitio vuelva a preguntar.
+Each room keeps its own answers	Cada sala guarda sus propias respuestas
+Private windows forget their answers when they close.	Las ventanas privadas olvidan sus respuestas al cerrarse.
+Reading…	Leyendo…
+Only {0} is shown.	Solo se muestra {0}.
+Show every site	Mostrar todos los sitios
+Open a browser window to see the answers.	Abre una ventana del navegador para ver las respuestas.
+The answers couldn't be read: {0}	No se pudieron leer las respuestas: {0}
+No site has asked for anything in this room yet.	Ningún sitio ha pedido nada en esta sala todavía.
+{0} hasn't asked for anything in this room.	{0} no ha pedido nada en esta sala.
+1 site	1 sitio
+{0} sites	{0} sitios
+Not a secure connection (http)	No es una conexión segura (http)
+Forget all	Olvidar todo
+Forget every answer for this site: it asks again next time	Olvidar todas las respuestas de este sitio: volverá a preguntar la próxima vez
+Allowed	Permitido
+On: the site may use it. Off: it's blocked, and the site isn't asked again	Activado: el sitio puede usarlo. Desactivado: está bloqueado y no se vuelve a preguntar al sitio
+Forget	Olvidar
+Forget the answer: the site asks again next time	Olvidar la respuesta: el sitio volverá a preguntar la próxima vez
+The answer couldn't be changed: {0}	No se pudo cambiar la respuesta: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	Mira qué puede usar cada sitio, como tu cámara, micrófono o ubicación, y cambia u olvida tu respuesta.
+Settings › Site permissions, or the shield	Ajustes › Permisos de sitios, o el escudo

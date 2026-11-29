@@ -106,6 +106,11 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    room's cookies and site data and/or history for the listed sites or all, through hidden controllers; `ForgetPending`
    finishes it at the next start if closing was cut short). None of these in private windows.
 1.10: German and Tamil (the shared `Lang`, `de.txt` and `ta.txt`; Tamil is in the self-test's language steps).
+1.11: site permissions (`Core/SitePermissions.cs`: kinds in everyday words and order, sites shown without their scheme,
+   grouped by site, one site picked out with its other names (`Group(..., onlySite)`); `Views/SitePermissionsWindow.cs`:
+   room chips, each room's answers read from its hidden page's profile (`GetNonDefaultPermissionSettingsAsync`) and
+   changed or forgotten with `SetPermissionStateAsync` (Allow/Deny/Default); its rows are added after the window is shown,
+   so their texts call `Lang.T`). Opened from Settings and from the shield ("What {site} may use", not in private windows).
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 

@@ -87,6 +87,8 @@ namespace Kudubrowse.Views
                 m => LibraryWindow.ShowReadLater(m)),
             new Feature("IconLock", "Secure connections", "Pages open with a secure connection (https) when the site has one, and you're warned before a site that hasn't.", "Settings › Secure connections",
                 m => new SettingsWindow(m).ShowDialog()),
+            new Feature("IconShield", "Site permissions", "See what each site may use, such as your camera, microphone or location, and change or forget your answer.", "Settings › Site permissions, or the shield",
+                m => SitePermissionsWindow.Show(m)),
             new Feature("IconTrash", "Forget sites when closing", "The sites you choose, or every site, are forgotten when the browser closes: their cookies, and their history if you like.", "Right-click a tab, or Settings",
                 m => new SettingsWindow(m).ShowDialog()),
             new Feature("IconCompare", "Two pages side by side", "Show two tabs next to each other, and drag the line between them.", "Right-click a tab › Show side by side",

@@ -599,3 +599,45 @@ That doesn't look like a site's address.	यह किसी साइट का
 The sites in my list:	मेरी सूची की साइटें:
 You can also right-click a tab › Forget the site when closing.	आप किसी टैब पर राइट-क्लिक करके › बंद करते समय साइट भूल जाएँ भी चुन सकते हैं।
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	बुकमार्क, सहेजे गए पासवर्ड, टैब सेट और बाद में पढ़ने के लिए रखे पेज हमेशा रखे जाते हैं।
+Camera	कैमरा
+Microphone	माइक्रोफ़ोन
+Your location	आपकी जगह
+Notifications	सूचनाएँ
+Reading what you copied	आपका कॉपी किया हुआ पढ़ना
+Downloading several files at once	एक साथ कई फ़ाइलें डाउनलोड करना
+Playing sound by itself	अपने-आप आवाज़ चलाना
+Files and folders on this PC	इस पीसी की फ़ाइलें और फ़ोल्डर
+Fonts on this PC	इस पीसी के फ़ॉन्ट
+Windows on all your screens	आपकी सभी स्क्रीन पर विंडो
+Music devices (MIDI)	संगीत उपकरण (MIDI)
+Motion and light sensors	हलचल और रोशनी के सेंसर
+Something else	कुछ और
+Allowed: {0}	अनुमति है: {0}
+Blocked: {0}	रोका गया: {0}
+What {0} may use	{0} क्या इस्तेमाल कर सकती है
+Site permissions	साइट की अनुमतियाँ
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	साइटें क्या इस्तेमाल कर सकती हैं, जैसे आपका कैमरा, माइक्रोफ़ोन, जगह या सूचनाएँ, हर कमरे के लिए अलग। कोई जवाब बदलें, या उसे भूल जाएँ ताकि साइट फिर से पूछे।
+See what sites may use	देखें साइटें क्या इस्तेमाल कर सकती हैं
+Site permissions · {0}	साइट की अनुमतियाँ · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	साइटें क्या इस्तेमाल कर सकती हैं, जैसे आपका कैमरा, माइक्रोफ़ोन या जगह। साइट पहले आपसे पूछती है; यहाँ आप अपना जवाब बदल सकते हैं, या उसे भूल सकते हैं ताकि साइट फिर से पूछे।
+Each room keeps its own answers	हर कमरा अपने जवाब ख़ुद रखता है
+Private windows forget their answers when they close.	प्राइवेट विंडो बंद होने पर अपने जवाब भूल जाती हैं।
+Reading…	पढ़ा जा रहा है…
+Only {0} is shown.	केवल {0} दिखाई जा रही है।
+Show every site	हर साइट दिखाएँ
+Open a browser window to see the answers.	जवाब देखने के लिए एक ब्राउज़र विंडो खोलें।
+The answers couldn't be read: {0}	जवाब पढ़े नहीं जा सके: {0}
+No site has asked for anything in this room yet.	इस कमरे में अभी तक किसी साइट ने कुछ नहीं पूछा है।
+{0} hasn't asked for anything in this room.	{0} ने इस कमरे में कुछ नहीं पूछा है।
+1 site	1 साइट
+{0} sites	{0} साइटें
+Not a secure connection (http)	सुरक्षित कनेक्शन नहीं (http)
+Forget all	सब भूल जाएँ
+Forget every answer for this site: it asks again next time	इस साइट के सभी जवाब भूल जाएँ: अगली बार वह फिर से पूछेगी
+Allowed	अनुमति है
+On: the site may use it. Off: it's blocked, and the site isn't asked again	चालू: साइट इसे इस्तेमाल कर सकती है। बंद: यह रोका गया है, और साइट से फिर नहीं पूछा जाता
+Forget	भूल जाएँ
+Forget the answer: the site asks again next time	जवाब भूल जाएँ: अगली बार साइट फिर से पूछेगी
+The answer couldn't be changed: {0}	जवाब बदला नहीं जा सका: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	देखें कि हर साइट क्या इस्तेमाल कर सकती है, जैसे आपका कैमरा, माइक्रोफ़ोन या जगह, और अपना जवाब बदलें या भूल जाएँ।
+Settings › Site permissions, or the shield	सेटिंग्स › साइट की अनुमतियाँ, या शील्ड

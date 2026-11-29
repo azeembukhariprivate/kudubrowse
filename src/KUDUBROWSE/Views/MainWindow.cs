@@ -637,6 +637,15 @@ namespace Kudubrowse.Views
                     await t.ClearSiteData();
                 };
                 panel.Children.Add(clearSite);
+                if (!IsPrivate)
+                {
+                    var host = t.PageHost;
+                    var room = t.Room;
+                    var permissions = Ui.Link(Lang.T("What {0} may use", site), (s, e) => SitePermissionsWindow.Show(this, room, host));
+                    permissions.HorizontalAlignment = HorizontalAlignment.Left;
+                    permissions.Margin = new Thickness(0, 10, 0, 0);
+                    panel.Children.Add(permissions);
+                }
             }
             var popup = new System.Windows.Controls.Primitives.Popup
             {

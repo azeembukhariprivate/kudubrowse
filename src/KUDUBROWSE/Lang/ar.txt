@@ -599,3 +599,45 @@ That doesn't look like a site's address.	لا يبدو هذا عنوان موق�
 The sites in my list:	المواقع في قائمتي:
 You can also right-click a tab › Forget the site when closing.	يمكنك أيضًا النقر بزر الماوس الأيمن على علامة تبويب › نسيان الموقع عند الإغلاق.
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	تُحفظ دائمًا الإشارات المرجعية وكلمات المرور المحفوظة وحزم علامات التبويب والصفحات المحفوظة للقراءة لاحقًا.
+Camera	الكاميرا
+Microphone	الميكروفون
+Your location	موقعك
+Notifications	الإشعارات
+Reading what you copied	قراءة ما نسخته
+Downloading several files at once	تنزيل عدة ملفات معًا
+Playing sound by itself	تشغيل الصوت تلقائيًا
+Files and folders on this PC	الملفات والمجلدات على هذا الكمبيوتر
+Fonts on this PC	الخطوط على هذا الكمبيوتر
+Windows on all your screens	النوافذ على كل شاشاتك
+Music devices (MIDI)	أجهزة الموسيقى (MIDI)
+Motion and light sensors	مستشعرات الحركة والضوء
+Something else	شيء آخر
+Allowed: {0}	مسموح: {0}
+Blocked: {0}	محظور: {0}
+What {0} may use	ما يمكن أن يستخدمه {0}
+Site permissions	أذونات المواقع
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	ما يمكن للمواقع استخدامه، مثل الكاميرا أو الميكروفون أو موقعك أو الإشعارات، لكل غرفة على حدة. غيّر إجابة، أو انسَها ليسأل الموقع مرة أخرى.
+See what sites may use	عرض ما يمكن للمواقع استخدامه
+Site permissions · {0}	أذونات المواقع · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	ما يمكن للمواقع استخدامه، مثل الكاميرا أو الميكروفون أو موقعك. يسألك الموقع أولًا؛ وهنا يمكنك تغيير إجابتك، أو نسيانها ليسأل الموقع مرة أخرى.
+Each room keeps its own answers	كل غرفة تحتفظ بإجاباتها
+Private windows forget their answers when they close.	تنسى النوافذ الخاصة إجاباتها عند إغلاقها.
+Reading…	جارٍ القراءة…
+Only {0} is shown.	يُعرض {0} فقط.
+Show every site	عرض كل المواقع
+Open a browser window to see the answers.	افتح نافذة متصفح لرؤية الإجابات.
+The answers couldn't be read: {0}	تعذّرت قراءة الإجابات: {0}
+No site has asked for anything in this room yet.	لم يطلب أي موقع شيئًا في هذه الغرفة بعد.
+{0} hasn't asked for anything in this room.	لم يطلب {0} شيئًا في هذه الغرفة.
+1 site	موقع واحد
+{0} sites	{0} مواقع
+Not a secure connection (http)	ليس اتصالًا آمنًا (http)
+Forget all	نسيان الكل
+Forget every answer for this site: it asks again next time	نسيان كل الإجابات لهذا الموقع: سيسأل مرة أخرى في المرة القادمة
+Allowed	مسموح
+On: the site may use it. Off: it's blocked, and the site isn't asked again	تشغيل: يمكن للموقع استخدامه. إيقاف: محظور، ولا يُسأل الموقع مرة أخرى
+Forget	نسيان
+Forget the answer: the site asks again next time	نسيان الإجابة: سيسأل الموقع مرة أخرى في المرة القادمة
+The answer couldn't be changed: {0}	تعذّر تغيير الإجابة: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	اعرف ما يمكن لكل موقع استخدامه، مثل الكاميرا أو الميكروفون أو موقعك، وغيّر إجابتك أو انسَها.
+Settings › Site permissions, or the shield	الإعدادات › أذونات المواقع، أو الدرع

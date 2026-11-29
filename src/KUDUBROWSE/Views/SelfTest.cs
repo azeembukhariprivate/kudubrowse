@@ -1173,6 +1173,68 @@ namespace Kudubrowse.Views
                         foreach (var t in main.Tabs.Where(t => !had.Contains(t)).ToList()) main.CloseTab(t);
                     }
                 });
+                await Step("Site permissions: what a site may use, room by room; an answer changed, forgotten, and all of a site forgotten", async () =>
+                {
+                    using (var server = new TestServer())
+                    {
+                        var origin = new Uri(server.Url("page.html")).GetLeftPart(UriPartial.Authority);
+                        var site = SitePermissions.Site(origin);
+                        var personal = (await BrowserRooms.Hidden(Rooms.DefaultId))?.Profile;
+                        var work = (await BrowserRooms.Hidden("room-1"))?.Profile;
+                        Expect(personal != null && work != null, "the rooms' own pages");
+                        async Task<string> Kept(Microsoft.Web.WebView2.Core.CoreWebView2Profile profile) => string.Join(", ",
+                            (await profile.GetNonDefaultPermissionSettingsAsync())
+                            .Where(x => SitePermissions.Normal(x.PermissionOrigin) == SitePermissions.Normal(origin))
+                            .Select(x => x.PermissionKind + " " + x.PermissionState).OrderBy(x => x));
+                        async Task ForgetAll()
+                        {
+                            foreach (var profile in new[] { personal, work })
+                                foreach (var kind in new[] { Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Camera, Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Geolocation, Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Notifications })
+                                    await profile.SetPermissionStateAsync(kind, origin, Microsoft.Web.WebView2.Core.CoreWebView2PermissionState.Default);
+                        }
+                        SitePermissionsWindow w = null;
+                        try
+                        {
+                            await personal.SetPermissionStateAsync(Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Camera, origin, Microsoft.Web.WebView2.Core.CoreWebView2PermissionState.Allow);
+                            await personal.SetPermissionStateAsync(Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Geolocation, origin, Microsoft.Web.WebView2.Core.CoreWebView2PermissionState.Deny);
+                            await work.SetPermissionStateAsync(Microsoft.Web.WebView2.Core.CoreWebView2PermissionKind.Notifications, origin, Microsoft.Web.WebView2.Core.CoreWebView2PermissionState.Allow);
+                            Note("answers given: " + await Kept(personal) + " | " + await Kept(work));
+
+                            w = SitePermissionsWindow.Show(main, Rooms.DefaultId, "127.0.0.1");
+                            await w.Filling;
+                            Pump();
+                            SitePermissionGroup Shown() => w.Groups.FirstOrDefault(g => g.Site == site);
+                            var group = Shown();
+                            Expect(group != null, "the site is listed in Personal: " + string.Join(", ", w.Groups.Select(g => g.Site)));
+                            Expect(string.Join(", ", group.Permissions.Select(x => x.Kind + (x.Allowed ? " allowed" : " blocked"))) == "Camera allowed, Geolocation blocked",
+                                "its camera allowed and its location blocked: " + SitePermissions.Summary(group));
+                            Expect(group.NotSecure, "marked as not a secure connection");
+                            Screenshots.One(w, "Site permissions");
+
+                            await w.ShowRoom("room-1");
+                            group = Shown();
+                            Expect(group != null && group.Permissions.Count == 1 && group.Permissions[0].Kind == "Notifications" && group.Permissions[0].Allowed,
+                                "the Work room keeps its own answers: " + (group == null ? "none" : SitePermissions.Summary(group)));
+                            await w.ShowRoom(Rooms.DefaultId);
+
+                            await w.SetAllowed(Shown().Permissions.First(x => x.Kind == "Camera"), false);
+                            Expect(await Kept(personal) == "Camera Deny, Geolocation Deny", "the camera is blocked now: " + await Kept(personal));
+                            Expect(!Shown().Permissions.First(x => x.Kind == "Camera").Allowed, "and listed so");
+                            await w.Forget(Shown().Permissions.First(x => x.Kind == "Geolocation"));
+                            Expect(await Kept(personal) == "Camera Deny", "the location answer is forgotten: " + await Kept(personal));
+                            await w.ForgetSite(Shown());
+                            Expect(await Kept(personal) == string.Empty && Shown() == null, "every answer for the site is forgotten: " + await Kept(personal));
+                            Expect(await Kept(work) == "Notifications Allow", "the other room's answer stays");
+                            await w.ShowEverySite();
+                            Expect(w.Groups.All(g => g.Site != site), "with every site shown, it's not there either");
+                        }
+                        finally
+                        {
+                            w?.Close();
+                            await ForgetAll();
+                        }
+                    }
+                });
                 await Step("About KUDUBROWSE: who made it, updates, and everything it can do in one window", () =>
                 {
                     var f = new AboutWindow(main);

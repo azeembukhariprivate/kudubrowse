@@ -599,3 +599,45 @@ That doesn't look like a site's address.	അത് ഒരു സൈറ്റി�
 The sites in my list:	എന്റെ പട്ടികയിലെ സൈറ്റുകൾ:
 You can also right-click a tab › Forget the site when closing.	ഒരു ടാബിൽ റൈറ്റ്-ക്ലിക്ക് ചെയ്ത് › അടയ്ക്കുമ്പോൾ സൈറ്റ് മറക്കുക എന്നതും തിരഞ്ഞെടുക്കാം.
 Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.	ബുക്ക്മാർക്കുകൾ, സേവ് ചെയ്ത പാസ്‌വേഡുകൾ, ടാബ് സെറ്റുകൾ, പിന്നീട് വായിക്കാൻ സൂക്ഷിച്ച പേജുകൾ എന്നിവ എപ്പോഴും സൂക്ഷിക്കും.
+Camera	ക്യാമറ
+Microphone	മൈക്രോഫോൺ
+Your location	നിങ്ങളുടെ സ്ഥലം
+Notifications	അറിയിപ്പുകൾ
+Reading what you copied	നിങ്ങൾ പകർത്തിയത് വായിക്കൽ
+Downloading several files at once	ഒരേസമയം പല ഫയലുകൾ ഡൗൺലോഡ് ചെയ്യൽ
+Playing sound by itself	സ്വയം ശബ്ദം പ്ലേ ചെയ്യൽ
+Files and folders on this PC	ഈ PC-യിലെ ഫയലുകളും ഫോൾഡറുകളും
+Fonts on this PC	ഈ PC-യിലെ ഫോണ്ടുകൾ
+Windows on all your screens	നിങ്ങളുടെ എല്ലാ സ്ക്രീനുകളിലെയും വിൻഡോകൾ
+Music devices (MIDI)	സംഗീത ഉപകരണങ്ങൾ (MIDI)
+Motion and light sensors	ചലന, വെളിച്ച സെൻസറുകൾ
+Something else	മറ്റെന്തെങ്കിലും
+Allowed: {0}	അനുവദിച്ചത്: {0}
+Blocked: {0}	തടഞ്ഞത്: {0}
+What {0} may use	{0} എന്തെല്ലാം ഉപയോഗിക്കാം
+Site permissions	സൈറ്റ് അനുമതികൾ
+What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.	ക്യാമറ, മൈക്രോഫോൺ, സ്ഥലം, അറിയിപ്പുകൾ പോലുള്ളവ സൈറ്റുകൾക്ക് ഉപയോഗിക്കാമോ എന്ന്, ഓരോ മുറിക്കും. ഒരു മറുപടി മാറ്റുക, അല്ലെങ്കിൽ സൈറ്റ് വീണ്ടും ചോദിക്കാൻ അത് മറക്കുക.
+See what sites may use	സൈറ്റുകൾ എന്തെല്ലാം ഉപയോഗിക്കാം എന്ന് കാണുക
+Site permissions · {0}	സൈറ്റ് അനുമതികൾ · {0}
+What sites may use, such as your camera, microphone or location. A site asks you first; here you can change your answer, or forget it so the site asks again.	നിങ്ങളുടെ ക്യാമറ, മൈക്രോഫോൺ, സ്ഥലം പോലുള്ളവ സൈറ്റുകൾക്ക് ഉപയോഗിക്കാമോ എന്ന്. ഒരു സൈറ്റ് ആദ്യം നിങ്ങളോട് ചോദിക്കും; ഇവിടെ നിങ്ങളുടെ മറുപടി മാറ്റാം, അല്ലെങ്കിൽ സൈറ്റ് വീണ്ടും ചോദിക്കാൻ അത് മറക്കാം.
+Each room keeps its own answers	ഓരോ മുറിയും സ്വന്തം മറുപടികൾ സൂക്ഷിക്കുന്നു
+Private windows forget their answers when they close.	പ്രൈവറ്റ് വിൻഡോകൾ അടയ്ക്കുമ്പോൾ അവയുടെ മറുപടികൾ മറക്കും.
+Reading…	വായിക്കുന്നു…
+Only {0} is shown.	{0} മാത്രം കാണിക്കുന്നു.
+Show every site	എല്ലാ സൈറ്റുകളും കാണിക്കുക
+Open a browser window to see the answers.	മറുപടികൾ കാണാൻ ഒരു ബ്രൗസർ വിൻഡോ തുറക്കുക.
+The answers couldn't be read: {0}	മറുപടികൾ വായിക്കാനായില്ല: {0}
+No site has asked for anything in this room yet.	ഈ മുറിയിൽ ഇതുവരെ ഒരു സൈറ്റും ഒന്നും ചോദിച്ചിട്ടില്ല.
+{0} hasn't asked for anything in this room.	{0} ഈ മുറിയിൽ ഒന്നും ചോദിച്ചിട്ടില്ല.
+1 site	1 സൈറ്റ്
+{0} sites	{0} സൈറ്റുകൾ
+Not a secure connection (http)	സുരക്ഷിതമായ കണക്ഷനല്ല (http)
+Forget all	എല്ലാം മറക്കുക
+Forget every answer for this site: it asks again next time	ഈ സൈറ്റിനുള്ള എല്ലാ മറുപടികളും മറക്കുക: അടുത്ത തവണ അത് വീണ്ടും ചോദിക്കും
+Allowed	അനുവദിച്ചു
+On: the site may use it. Off: it's blocked, and the site isn't asked again	ഓൺ: സൈറ്റിന് ഉപയോഗിക്കാം. ഓഫ്: തടഞ്ഞിരിക്കുന്നു, സൈറ്റിനോട് വീണ്ടും ചോദിക്കില്ല
+Forget	മറക്കുക
+Forget the answer: the site asks again next time	മറുപടി മറക്കുക: അടുത്ത തവണ സൈറ്റ് വീണ്ടും ചോദിക്കും
+The answer couldn't be changed: {0}	മറുപടി മാറ്റാനായില്ല: {0}
+See what each site may use, such as your camera, microphone or location, and change or forget your answer.	ക്യാമറ, മൈക്രോഫോൺ, സ്ഥലം പോലുള്ളവ ഓരോ സൈറ്റിനും ഉപയോഗിക്കാമോ എന്ന് കാണുക, നിങ്ങളുടെ മറുപടി മാറ്റുകയോ മറക്കുകയോ ചെയ്യുക.
+Settings › Site permissions, or the shield	ക്രമീകരണങ്ങൾ › സൈറ്റ് അനുമതികൾ, അല്ലെങ്കിൽ ഷീൽഡ്

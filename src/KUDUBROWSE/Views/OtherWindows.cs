@@ -368,6 +368,14 @@ namespace Kudubrowse.Views
             root.Children.Add(Ui.Subtle("Bookmarks, saved passwords, tab sets and pages kept to read later are always kept.", 12).Margin(0, 8, 0, 0));
             UpdateForget();
 
+            root.Children.Add(Ui.Heading("Site permissions", 14).Margin(0, 16, 0, 4));
+            root.Children.Add(Ui.Subtle("What sites may use, such as your camera, microphone, location or notifications, room by room. Change an answer, or forget it so the site asks again.", 12.5));
+            var permissions = Ui.Small(Ui.Button("See what sites may use", "IconShield", "SecondaryButton"));
+            permissions.HorizontalAlignment = HorizontalAlignment.Left;
+            permissions.Margin = new Thickness(0, 8, 0, 0);
+            permissions.Click += (s, e) => SitePermissionsWindow.Show(this);
+            root.Children.Add(permissions);
+
             root.Children.Add(Ui.Heading("Clear browsing data", 14).Margin(0, 16, 0, 4));
             root.Children.Add(Ui.Subtle("Deletes the history, and every room's cookies, logins to sites and saved site data. Bookmarks and saved passwords are kept.", 12.5));
             var clearAll = Ui.Small(Ui.Button("Clear browsing data", "IconTrash"));
