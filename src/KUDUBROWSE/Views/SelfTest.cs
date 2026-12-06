@@ -1565,6 +1565,7 @@ namespace Kudubrowse.Views
                             var fromStore = ExtensionsUi.All.Find(storeId);
                             Note("store extension's engine id: " + fromStore.EngineId + (fromStore.EngineId == storeId ? " (the store's id)" : " (not the store's id)"));
                             var t2 = main.NewTab(server.Url("page.html"), true);
+                            await Wait(() => t2.Title == "Extension page" && !t2.IsLoading, 30, "the page again");
                             await WaitAsync(async () => await t2.View.CoreWebView2.ExecuteScriptAsync("document.documentElement.dataset.kuduStore || ''") == "\"yes\"", 30, "the store extension's mark");
                             var changed = (byte[])crx.Clone();
                             changed[changed.Length - 30] ^= 1;
