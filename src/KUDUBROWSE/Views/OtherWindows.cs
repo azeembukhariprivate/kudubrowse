@@ -188,6 +188,14 @@ namespace Kudubrowse.Views
             managePasswords.Click += (s, e) => PasswordsWindow.Show(Owner);
             root.Children.Add(managePasswords);
 
+            root.Children.Add(Ui.Heading("Extensions", 14).Margin(0, 16, 0, 4));
+            root.Children.Add(Ui.Subtle("Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.", 12.5));
+            var manageExtensions = Ui.Small(Ui.Button("Manage extensions", "IconPlus", "SecondaryButton"));
+            manageExtensions.HorizontalAlignment = HorizontalAlignment.Left;
+            manageExtensions.Margin = new Thickness(0, 8, 0, 0);
+            manageExtensions.Click += (s, e) => ExtensionsWindow.Show(Owner as MainWindow ?? MainWindow.ForBrowsing());
+            root.Children.Add(manageExtensions);
+
             root.Children.Add(Ui.Heading("Your other PCs", 14).Margin(0, 16, 0, 4));
             root.Children.Add(SyncSettings.Make(this));
 

@@ -715,3 +715,59 @@ Last synced {0}.	आख़िरी सिंक {0}।
 Sync now	अभी सिंक करें
 Stop syncing	सिंक बंद करें
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	इस पीसी पर सिंक बंद करें? इसके बुकमार्क और पासवर्ड रहेंगे, और आपके दूसरे पीसी के लिए फ़ोल्डर की कॉपी भी।
+This folder has no manifest.json, so it isn't an unpacked extension.	इस फ़ोल्डर में manifest.json नहीं है, इसलिए यह अनपैक किया हुआ एक्सटेंशन नहीं है।
+The extension's manifest.json can't be read.	एक्सटेंशन का manifest.json पढ़ा नहीं जा सकता।
+Only extensions made for manifest version 2 or 3 can be added.	सिर्फ़ मैनिफ़ेस्ट संस्करण 2 या 3 के लिए बने एक्सटेंशन जोड़े जा सकते हैं।
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	Chrome का अपना रूप बदलने वाली थीम KUDUBROWSE में इस्तेमाल नहीं हो सकतीं।
+Read and change everything on every site you visit	आपकी देखी हर साइट पर सब कुछ पढ़ना और बदलना
+Read and change what's on these sites: {0}	इन साइटों पर जो है उसे पढ़ना और बदलना: {0}
+Take full control of pages, as a developer tool does	डेवलपर टूल की तरह पेजों का पूरा नियंत्रण लेना
+Talk to programs installed on this PC	इस पीसी पर इंस्टॉल प्रोग्रामों से बात करना
+Send your browsing through another server	आपकी ब्राउज़िंग को किसी दूसरे सर्वर से भेजना
+Read and change sites' cookies, which keep you signed in	साइटों की कुकी पढ़ना और बदलना, जो आपको साइन इन रखती हैं
+Read and change your history	आपका इतिहास पढ़ना और बदलना
+See the addresses of the pages you open	आपके खोले पेजों के पते देखना
+See or block what pages load	पेज क्या लोड करते हैं, यह देखना या रोकना
+Read what you copy	आप जो कॉपी करते हैं उसे पढ़ना
+Manage your downloads	आपके डाउनलोड संभालना
+See and turn off your other extensions	आपके दूसरे एक्सटेंशन देखना और बंद करना
+Change privacy settings	निजता की सेटिंग्स बदलना
+Know where you are, when you allow it	आपकी अनुमति पर जानना कि आप कहाँ हैं
+Show notifications	सूचनाएँ दिखाना
+Nothing on the sites you visit: it only has its own pages	आपकी देखी साइटों पर कुछ नहीं: इसके सिर्फ़ अपने पेज हैं
+The download isn't a Chrome extension.	डाउनलोड की गई चीज़ Chrome एक्सटेंशन नहीं है।
+The extension comes in an older kind of package that can't be checked.	एक्सटेंशन पुराने तरह के पैकेज में है जिसे जाँचा नहीं जा सकता।
+The extension's signature doesn't match, so it wasn't added.	एक्सटेंशन का हस्ताक्षर मेल नहीं खाता, इसलिए इसे नहीं जोड़ा गया।
+Chrome extensions	Chrome एक्सटेंशन
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	Chrome Web Store से डार्क मोड या स्पेल चेकर जैसे एक्सटेंशन जोड़ें। जोड़ने से पहले बताया जाता है कि हर एक क्या कर सकता है।
+Menu › Extensions	मेन्यू › एक्सटेंशन
+It couldn't be started: {0}	इसे शुरू नहीं किया जा सका: {0}
+That folder is KUDUBROWSE's own copy of an extension.	वह फ़ोल्डर किसी एक्सटेंशन की KUDUBROWSE की अपनी कॉपी है।
+The extension's files couldn't be copied.	एक्सटेंशन की फ़ाइलें कॉपी नहीं हो सकीं।
+That isn't the address of an extension in the Chrome Web Store.	यह Chrome Web Store में किसी एक्सटेंशन का पता नहीं है।
+The extension couldn't be downloaded: {0}	एक्सटेंशन डाउनलोड नहीं हो सका: {0}
+The extension's files couldn't be unpacked.	एक्सटेंशन की फ़ाइलें अनपैक नहीं हो सकीं।
+Add an extension · {0}	एक्सटेंशन जोड़ें · {0}
+Add {0}?	{0} जोड़ें?
+Version {0}	संस्करण {0}
+It will be able to:	यह कर सकेगा:
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	एक्सटेंशन दूसरे लोग बनाते हैं। KUDUBROWSE कुछ इकट्ठा नहीं करता, पर एक्सटेंशन वह देख सकता है जिसकी उसे अनुमति है और उसे कहीं भी भेज सकता है, इसलिए सिर्फ़ भरोसेमंद ही जोड़ें।
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	यह Chrome Web Store से नहीं, इस पीसी के एक फ़ोल्डर से आया है, इसलिए किसी ने इसे जाँचा नहीं है।
+Add the extension	एक्सटेंशन जोड़ें
+Extensions · {0}	एक्सटेंशन · {0}
+Extensions	एक्सटेंशन
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Chrome Web Store के एक्सटेंशन पेजों में डार्क मोड, स्पेल चेकर या अनुवाद जैसी चीज़ें जोड़ते हैं। इन्हें दूसरे लोग बनाते हैं: सिर्फ़ भरोसेमंद ही जोड़ें।
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	इनके बटन यहाँ टूलबार पर नहीं दिखते: एक्सटेंशन का पॉप-अप और विकल्प एक टैब में खुलते हैं। ये निजी विंडो में नहीं चलते।
+Add from the Chrome Web Store...	Chrome Web Store से जोड़ें...
+Add from the Chrome Web Store	Chrome Web Store से जोड़ें
+The extension's address in the Chrome Web Store (open its page there and copy the address)	Chrome Web Store में एक्सटेंशन का पता (वहाँ उसका पेज खोलकर पता कॉपी करें)
+Add from a folder...	फ़ोल्डर से जोड़ें...
+Choose an unpacked extension's folder (the one with manifest.json in it)	अनपैक किए गए एक्सटेंशन का फ़ोल्डर चुनें (जिसमें manifest.json हो)
+No extensions yet.	अभी कोई एक्सटेंशन नहीं।
+From the Chrome Web Store	Chrome Web Store से
+From a folder	फ़ोल्डर से
+On	चालू
+Options	विकल्प
+Remove {0}? What it kept is removed too.	{0} हटाएँ? इसकी रखी चीज़ें भी हट जाएँगी।
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Chrome Web Store से डार्क मोड, स्पेल चेकर या अनुवाद जैसे एक्सटेंशन जोड़ें। इन्हें दूसरे लोग बनाते हैं: सिर्फ़ भरोसेमंद ही जोड़ें।
+Manage extensions	एक्सटेंशन संभालें

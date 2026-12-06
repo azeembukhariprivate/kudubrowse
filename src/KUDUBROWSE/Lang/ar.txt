@@ -715,3 +715,59 @@ Last synced {0}.	آخر مزامنة {0}.
 Sync now	المزامنة الآن
 Stop syncing	إيقاف المزامنة
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	إيقاف المزامنة على هذا الجهاز؟ تبقى إشاراته المرجعية وكلمات مروره، وتبقى أيضًا النسخة في المجلد لأجهزتك الأخرى.
+This folder has no manifest.json, so it isn't an unpacked extension.	لا يحتوي هذا المجلد على manifest.json، لذا فهو ليس إضافة غير مضغوطة.
+The extension's manifest.json can't be read.	لا يمكن قراءة ملف manifest.json الخاص بالإضافة.
+Only extensions made for manifest version 2 or 3 can be added.	لا يمكن إضافة سوى الإضافات المصنوعة للإصدار 2 أو 3 من الملف التعريفي.
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	لا يمكن استخدام السمات التي تغيّر مظهر Chrome نفسه في KUDUBROWSE.
+Read and change everything on every site you visit	قراءة وتغيير كل شيء في كل موقع تزوره
+Read and change what's on these sites: {0}	قراءة وتغيير ما في هذه المواقع: {0}
+Take full control of pages, as a developer tool does	التحكم الكامل في الصفحات كما تفعل أدوات المطورين
+Talk to programs installed on this PC	التحدث مع برامج مثبتة على هذا الجهاز
+Send your browsing through another server	إرسال تصفحك عبر خادم آخر
+Read and change sites' cookies, which keep you signed in	قراءة وتغيير ملفات تعريف الارتباط للمواقع، التي تبقيك مسجلًا الدخول
+Read and change your history	قراءة وتغيير سجلك
+See the addresses of the pages you open	رؤية عناوين الصفحات التي تفتحها
+See or block what pages load	رؤية أو حظر ما تحمّله الصفحات
+Read what you copy	قراءة ما تنسخه
+Manage your downloads	إدارة تنزيلاتك
+See and turn off your other extensions	رؤية إضافاتك الأخرى وإيقافها
+Change privacy settings	تغيير إعدادات الخصوصية
+Know where you are, when you allow it	معرفة مكانك عندما تسمح بذلك
+Show notifications	عرض الإشعارات
+Nothing on the sites you visit: it only has its own pages	لا شيء في المواقع التي تزورها: لها صفحاتها الخاصة فقط
+The download isn't a Chrome extension.	ما نُزّل ليس إضافة Chrome.
+The extension comes in an older kind of package that can't be checked.	تأتي الإضافة في نوع قديم من الحزم لا يمكن التحقق منه.
+The extension's signature doesn't match, so it wasn't added.	توقيع الإضافة غير مطابق، لذا لم تُضف.
+Chrome extensions	إضافات Chrome
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	أضف إضافات من Chrome Web Store، مثل الوضع الداكن أو المدقق الإملائي. يُقال لك ما يمكن لكل منها فعله قبل إضافتها.
+Menu › Extensions	القائمة › الإضافات
+It couldn't be started: {0}	تعذّر تشغيلها: {0}
+That folder is KUDUBROWSE's own copy of an extension.	هذا المجلد هو نسخة KUDUBROWSE الخاصة من إضافة.
+The extension's files couldn't be copied.	تعذّر نسخ ملفات الإضافة.
+That isn't the address of an extension in the Chrome Web Store.	هذا ليس عنوان إضافة في Chrome Web Store.
+The extension couldn't be downloaded: {0}	تعذّر تنزيل الإضافة: {0}
+The extension's files couldn't be unpacked.	تعذّر فك ضغط ملفات الإضافة.
+Add an extension · {0}	إضافة إضافة · {0}
+Add {0}?	إضافة {0}؟
+Version {0}	الإصدار {0}
+It will be able to:	ستتمكن من:
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	الإضافات يصنعها آخرون. KUDUBROWSE لا يجمع شيئًا، لكن الإضافة يمكنها رؤية ما يُسمح لها به وإرساله إلى حيث تشاء، فأضف فقط ما تثق به.
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	تأتي من مجلد على هذا الجهاز، لا من Chrome Web Store، لذا لم يتحقق منها أحد.
+Add the extension	إضافة الإضافة
+Extensions · {0}	الإضافات · {0}
+Extensions	الإضافات
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	تضيف الإضافات من Chrome Web Store أشياء إلى الصفحات، مثل الوضع الداكن أو المدقق الإملائي أو الترجمة. يصنعها آخرون: أضف فقط ما تثق به.
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	لا تظهر أزرارها هنا في شريط الأدوات: تُفتح نافذة الإضافة المنبثقة وخياراتها في علامة تبويب. لا تعمل في النوافذ الخاصة.
+Add from the Chrome Web Store...	إضافة من Chrome Web Store...
+Add from the Chrome Web Store	إضافة من Chrome Web Store
+The extension's address in the Chrome Web Store (open its page there and copy the address)	عنوان الإضافة في Chrome Web Store (افتح صفحتها هناك وانسخ العنوان)
+Add from a folder...	إضافة من مجلد...
+Choose an unpacked extension's folder (the one with manifest.json in it)	اختر مجلد إضافة غير مضغوطة (الذي يحتوي على manifest.json)
+No extensions yet.	لا توجد إضافات بعد.
+From the Chrome Web Store	من Chrome Web Store
+From a folder	من مجلد
+On	مفعّلة
+Options	الخيارات
+Remove {0}? What it kept is removed too.	إزالة {0}؟ ستُزال أيضًا الأشياء التي احتفظت بها.
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	أضف إضافات من Chrome Web Store، مثل الوضع الداكن أو المدقق الإملائي أو الترجمة. يصنعها آخرون: أضف فقط ما تثق به.
+Manage extensions	إدارة الإضافات

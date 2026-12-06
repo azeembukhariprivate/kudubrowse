@@ -785,6 +785,7 @@ namespace Kudubrowse.Views
             menu.Items.Add(Item("Passwords", () => PasswordsWindow.Show(this)));
             menu.Items.Add(Item("Downloads", () => DownloadsWindow.Show(this), "Ctrl+J"));
             if (!IsPrivate) menu.Items.Add(Item("Site apps", () => SiteAppsWindow.Show(this)));
+            if (!IsPrivate) menu.Items.Add(Item("Extensions", () => ExtensionsWindow.Show(this)));
             var barItem = Item(Settings.ShowBookmarksBar ? "Hide the bookmarks bar" : "Show the bookmarks bar", ToggleBookmarksBar, "Ctrl+Shift+B");
             menu.Items.Add(barItem);
             menu.Items.Add(Item("Bring bookmarks and history from Chrome...", () => new ImportWindow(this).ShowDialog()));

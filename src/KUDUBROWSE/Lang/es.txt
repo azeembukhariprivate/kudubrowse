@@ -715,3 +715,59 @@ Last synced {0}.	Última sincronización: {0}.
 Sync now	Sincronizar ahora
 Stop syncing	Dejar de sincronizar
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	¿Dejar de sincronizar en este PC? Sus marcadores y contraseñas se quedan, y también la copia de la carpeta para tus otros PC.
+This folder has no manifest.json, so it isn't an unpacked extension.	Esta carpeta no tiene manifest.json, así que no es una extensión desempaquetada.
+The extension's manifest.json can't be read.	No se puede leer el manifest.json de la extensión.
+Only extensions made for manifest version 2 or 3 can be added.	Solo se pueden añadir extensiones hechas para la versión 2 o 3 del manifiesto.
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	Los temas que cambian el aspecto de Chrome no se pueden usar en KUDUBROWSE.
+Read and change everything on every site you visit	Leer y cambiar todo en cada sitio que visitas
+Read and change what's on these sites: {0}	Leer y cambiar lo que hay en estos sitios: {0}
+Take full control of pages, as a developer tool does	Tomar el control total de las páginas, como hace una herramienta para desarrolladores
+Talk to programs installed on this PC	Hablar con programas instalados en este PC
+Send your browsing through another server	Enviar tu navegación a través de otro servidor
+Read and change sites' cookies, which keep you signed in	Leer y cambiar las cookies de los sitios, que mantienen tu sesión iniciada
+Read and change your history	Leer y cambiar tu historial
+See the addresses of the pages you open	Ver las direcciones de las páginas que abres
+See or block what pages load	Ver o bloquear lo que cargan las páginas
+Read what you copy	Leer lo que copias
+Manage your downloads	Gestionar tus descargas
+See and turn off your other extensions	Ver y desactivar tus otras extensiones
+Change privacy settings	Cambiar la configuración de privacidad
+Know where you are, when you allow it	Saber dónde estás, cuando lo permitas
+Show notifications	Mostrar notificaciones
+Nothing on the sites you visit: it only has its own pages	Nada en los sitios que visitas: solo tiene sus propias páginas
+The download isn't a Chrome extension.	La descarga no es una extensión de Chrome.
+The extension comes in an older kind of package that can't be checked.	La extensión viene en un tipo de paquete antiguo que no se puede comprobar.
+The extension's signature doesn't match, so it wasn't added.	La firma de la extensión no coincide, así que no se añadió.
+Chrome extensions	Extensiones de Chrome
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	Añade extensiones de Chrome Web Store, como modos oscuros o correctores ortográficos. Antes de añadir cada una se te dice qué puede hacer.
+Menu › Extensions	Menú › Extensiones
+It couldn't be started: {0}	No se pudo iniciar: {0}
+That folder is KUDUBROWSE's own copy of an extension.	Esa carpeta es la copia propia de KUDUBROWSE de una extensión.
+The extension's files couldn't be copied.	No se pudieron copiar los archivos de la extensión.
+That isn't the address of an extension in the Chrome Web Store.	Esa no es la dirección de una extensión de Chrome Web Store.
+The extension couldn't be downloaded: {0}	No se pudo descargar la extensión: {0}
+The extension's files couldn't be unpacked.	No se pudieron desempaquetar los archivos de la extensión.
+Add an extension · {0}	Añadir una extensión · {0}
+Add {0}?	¿Añadir {0}?
+Version {0}	Versión {0}
+It will be able to:	Podrá:
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	Las extensiones las hacen otros. KUDUBROWSE no recopila nada, pero una extensión puede ver lo que se le permite y enviarlo adonde quiera, así que añade solo las que te den confianza.
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	Viene de una carpeta de este PC, no de Chrome Web Store, así que nadie la ha revisado.
+Add the extension	Añadir la extensión
+Extensions · {0}	Extensiones · {0}
+Extensions	Extensiones
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Las extensiones de Chrome Web Store añaden cosas a las páginas, como modos oscuros, correctores ortográficos o traducción. Las hacen otros: añade solo las que te den confianza.
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	Sus botones no aparecen aquí en la barra de herramientas: la ventana emergente y las opciones de una extensión se abren en una pestaña. No funcionan en ventanas privadas.
+Add from the Chrome Web Store...	Añadir desde Chrome Web Store...
+Add from the Chrome Web Store	Añadir desde Chrome Web Store
+The extension's address in the Chrome Web Store (open its page there and copy the address)	La dirección de la extensión en Chrome Web Store (abre allí su página y copia la dirección)
+Add from a folder...	Añadir desde una carpeta...
+Choose an unpacked extension's folder (the one with manifest.json in it)	Elige la carpeta de una extensión desempaquetada (la que tiene manifest.json)
+No extensions yet.	Aún no hay extensiones.
+From the Chrome Web Store	De Chrome Web Store
+From a folder	De una carpeta
+On	Activada
+Options	Opciones
+Remove {0}? What it kept is removed too.	¿Quitar {0}? Lo que guardó también se quita.
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Añade extensiones de Chrome Web Store, como modos oscuros, correctores ortográficos o traducción. Las hacen otros: añade solo las que te den confianza.
+Manage extensions	Gestionar extensiones

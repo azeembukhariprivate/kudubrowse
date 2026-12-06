@@ -22,7 +22,8 @@ namespace Kudubrowse.Views
         /// <summary>The engine (started the first time it's asked for).</summary>
         public static Task<CoreWebView2Environment> Environment =>
             _environment ?? (_environment = CoreWebView2Environment.CreateAsync(null, ProfileFolder,
-                string.IsNullOrEmpty(ExtraArguments) ? null : new CoreWebView2EnvironmentOptions(ExtraArguments)));
+                // Chrome extensions can run (only those added in the Extensions window; none in private windows).
+                new CoreWebView2EnvironmentOptions(string.IsNullOrEmpty(ExtraArguments) ? null : ExtraArguments) { AreBrowserExtensionsEnabled = true }));
 
         /// <summary>The installed engine's version, or null when it isn't installed.</summary>
         public static string RuntimeVersion

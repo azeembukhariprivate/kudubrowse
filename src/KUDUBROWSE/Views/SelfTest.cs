@@ -1484,6 +1484,102 @@ namespace Kudubrowse.Views
                         (Settings.SyncFolder, Settings.SyncLast) = savedSync;
                     }
                 });
+                await Step("Chrome extensions: one from a folder runs on pages, its pop-up opens in a tab, turned off and on; a signed store package; removed", async () =>
+                {
+                    var source = Path.Combine(_temp, "an extension");
+                    Directory.CreateDirectory(source);
+                    File.WriteAllText(Path.Combine(source, "manifest.json"),
+                        "{\"manifest_version\": 3, \"name\": \"KUDU test extension\", \"version\": \"1.2\", \"description\": \"Marks pages.\"," +
+                        " \"content_scripts\": [{\"matches\": [\"http://127.0.0.1/*\"], \"js\": [\"mark.js\"]}], \"action\": {\"default_popup\": \"popup.html\"}}");
+                    File.WriteAllText(Path.Combine(source, "mark.js"), "document.documentElement.dataset.kuduExtension = 'on';");
+                    File.WriteAllText(Path.Combine(source, "popup.html"), "<!doctype html><title>Extension popup</title><p>Hello from the extension</p>");
+                    using (var server = new TestServer())
+                    {
+                        server.Add("page.html", "<!doctype html><title>Extension page</title><p>A page</p>");
+                        async Task<string> Mark(BrowserTab t) => await t.View.CoreWebView2.ExecuteScriptAsync("document.documentElement.dataset.kuduExtension || ''");
+
+                        var manifest = Core.ExtensionManifest.Read(source, out _);
+                        var ask = new ExtensionAskWindow(main, manifest, false);
+                        OffScreen(ask);
+                        ask.Show();
+                        Pump();
+                        Expect(LangTexts(ask).Any(t => t.Contains("127.0.0.1")), "the ask says which sites it can change");
+                        Screenshots.One(ask, "Add an extension");
+                        ask.Close();
+
+                        Expect(await ExtensionsUi.AddFolder(main, source, ask: false) == null, "added from a folder");
+                        var ext = ExtensionsUi.All.All.Single();
+                        Expect(ext.EngineId != null && ExtensionsUi.ProblemWith(ext) == null, "running in the engine: " + ExtensionsUi.ProblemWith(ext));
+                        Note("engine id: " + ext.EngineId);
+                        var tab = main.NewTab(server.Url("page.html"), true);
+                        await Wait(() => tab.Title == "Extension page" && !tab.IsLoading, 30, "the page");
+                        await WaitAsync(async () => await Mark(tab) == "\"on\"", 15, "the extension's mark on the page");
+
+                        var popup = main.NewTab(ExtensionsUi.PageUrl(ext, manifest.Popup), true);
+                        await Wait(() => popup.Title == "Extension popup", 20, "the extension's pop-up in a tab (" + popup.Title + ")");
+                        main.CloseTab(popup);
+
+                        var list = ExtensionsWindow.Show(main);
+                        Pump();
+                        Expect(list.Count == 1 && list.Switches[ext.Key].IsChecked == true, "listed, on");
+                        Screenshots.One(list, "Extensions");
+                        await ExtensionsUi.SetOn(ext, false);
+                        tab.Reload();
+                        await Wait(() => !tab.IsLoading, 20, "the page again");
+                        await Task.Delay(1500);
+                        Expect(await Mark(tab) == "\"\"", "turned off: no mark");
+                        await ExtensionsUi.SetOn(ext, true);
+                        tab.Reload();
+                        await WaitAsync(async () => await Mark(tab) == "\"on\"", 15, "the mark again, turned on");
+                        list.Close();
+
+                        LangUi.Use("ta");
+                        try
+                        {
+                            var ta = new ExtensionsWindow(main);
+                            OffScreen(ta);
+                            ta.Show();
+                            Pump();
+                            var texts = LangTexts(ta);
+                            Expect(!texts.Contains("Extensions") && !texts.Contains("Remove") && texts.Contains("KUDU test extension"), "in Tamil, the extension's name as it is: " + string.Join(" | ", texts.Take(8)));
+                            Screenshots.One(ta, "Extensions in ta");
+                            ta.Close();
+                        }
+                        finally
+                        {
+                            LangUi.Use("en");
+                        }
+
+                        // A store package, signed as the Chrome Web Store's are: checked, unpacked and run.
+                        using (var developer = new System.Security.Cryptography.RSACryptoServiceProvider(2048))
+                        {
+                            var crx = TestCrx(developer, "{\"manifest_version\": 3, \"name\": \"Store test extension\", \"version\": \"3.0\"," +
+                                " \"content_scripts\": [{\"matches\": [\"http://127.0.0.1/*\"], \"js\": [\"s.js\"]}]}",
+                                "document.documentElement.dataset.kuduStore = 'yes';", out var storeId);
+                            Expect(await ExtensionsUi.AddFromStore(main, "https://chromewebstore.google.com/detail/test/" + storeId, false, url =>
+                            {
+                                Expect(url.StartsWith("https://clients2.google.com/") && url.Contains(storeId), "asked from Google's update service");
+                                return Task.FromResult(crx);
+                            }) == null, "added from the store");
+                            var fromStore = ExtensionsUi.All.Find(storeId);
+                            Note("store extension's engine id: " + fromStore.EngineId + (fromStore.EngineId == storeId ? " (the store's id)" : " (not the store's id)"));
+                            var t2 = main.NewTab(server.Url("page.html"), true);
+                            await WaitAsync(async () => await t2.View.CoreWebView2.ExecuteScriptAsync("document.documentElement.dataset.kuduStore || ''") == "\"yes\"", 30, "the store extension's mark");
+                            var changed = (byte[])crx.Clone();
+                            changed[changed.Length - 30] ^= 1;
+                            var refused = await ExtensionsUi.AddFromStore(main, storeId, false, url => Task.FromResult(changed));
+                            Expect(refused != null && refused.Contains("signature") && ExtensionsUi.All.Find(storeId).Version == "3.0", "a changed package refused: " + refused);
+                            main.CloseTab(t2);
+                            await ExtensionsUi.Remove(fromStore);
+                        }
+
+                        var folder = ext.Folder;
+                        await ExtensionsUi.Remove(ext);
+                        var left = await (await BrowserRooms.Hidden(Rooms.DefaultId)).Profile.GetBrowserExtensionsAsync();
+                        Expect(ExtensionsUi.All.All.Count == 0 && left.Count == 0 && !Directory.Exists(folder), "removed from the list, the engine and the disk");
+                        main.CloseTab(tab);
+                    }
+                });
                 await Step("About KUDUBROWSE: who made it, updates, and everything it can do in one window", () =>
                 {
                     var f = new AboutWindow(main);
@@ -1718,6 +1814,59 @@ namespace Kudubrowse.Views
                 if (DateTime.UtcNow > until) throw new Exception("timed out waiting for " + what);
                 await Task.Delay(50);
             }
+        }
+
+        // ================================================================ a Chrome Web Store package, made here
+
+        private static byte[] DerLength(int n) =>
+            n < 0x80 ? new[] { (byte)n } : n < 0x100 ? new byte[] { 0x81, (byte)n } : new byte[] { 0x82, (byte)(n >> 8), (byte)n };
+
+        private static byte[] Der(byte tag, byte[] body) => new[] { tag }.Concat(DerLength(body.Length)).Concat(body).ToArray();
+
+        private static byte[] DerInteger(byte[] v) => Der(0x02, (v[0] & 0x80) != 0 ? new byte[] { 0 }.Concat(v).ToArray() : v);
+
+        private static byte[] ProtoField(int number, byte[] value)
+        {
+            var bytes = new List<byte>();
+            void Varint(ulong v)
+            {
+                do
+                {
+                    var b = (byte)(v & 0x7F);
+                    v >>= 7;
+                    bytes.Add(v != 0 ? (byte)(b | 0x80) : b);
+                } while (v != 0);
+            }
+            Varint((ulong)(number << 3 | 2));
+            Varint((ulong)value.Length);
+            bytes.AddRange(value);
+            return bytes.ToArray();
+        }
+
+        /// <summary>A CRX3 holding these files, signed by a developer key (whose id it gets).</summary>
+        private static byte[] TestCrx(System.Security.Cryptography.RSA developer, string manifest, string script, out string id)
+        {
+            var p = developer.ExportParameters(false);
+            var spki = Der(0x30, Der(0x30, new byte[] { 0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 0x01, 0x01, 0x01, 0x05, 0x00 })
+                .Concat(Der(0x03, new byte[] { 0 }.Concat(Der(0x30, DerInteger(p.Modulus).Concat(DerInteger(p.Exponent)).ToArray())).ToArray())).ToArray());
+            id = Core.Crx.IdOfKey(spki);
+            byte[] archive;
+            using (var ms = new MemoryStream())
+            {
+                using (var zip = new System.IO.Compression.ZipArchive(ms, System.IO.Compression.ZipArchiveMode.Create, true))
+                {
+                    using (var w = new StreamWriter(zip.CreateEntry("manifest.json").Open())) w.Write(manifest);
+                    using (var w = new StreamWriter(zip.CreateEntry("s.js").Open())) w.Write(script);
+                }
+                archive = ms.ToArray();
+            }
+            byte[] crxId;
+            using (var sha = System.Security.Cryptography.SHA256.Create()) crxId = sha.ComputeHash(spki).Take(16).ToArray();
+            var signedData = ProtoField(1, crxId);
+            var signed = Encoding.ASCII.GetBytes("CRX3 SignedData\0").Concat(BitConverter.GetBytes(signedData.Length)).Concat(signedData).Concat(archive).ToArray();
+            var signature = developer.SignData(signed, System.Security.Cryptography.HashAlgorithmName.SHA256, System.Security.Cryptography.RSASignaturePadding.Pkcs1);
+            var header = ProtoField(2, ProtoField(1, spki).Concat(ProtoField(2, signature)).ToArray()).Concat(ProtoField(10000, signedData)).ToArray();
+            return Encoding.ASCII.GetBytes("Cr24").Concat(BitConverter.GetBytes(3u)).Concat(BitConverter.GetBytes((uint)header.Length)).Concat(header).Concat(archive).ToArray();
         }
 
         /// <summary>Waits until an async condition is true.</summary>

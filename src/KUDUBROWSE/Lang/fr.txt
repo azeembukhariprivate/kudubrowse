@@ -715,3 +715,59 @@ Last synced {0}.	Dernière synchronisation : {0}.
 Sync now	Synchroniser maintenant
 Stop syncing	Arrêter la synchronisation
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	Arrêter la synchronisation sur ce PC ? Ses favoris et mots de passe restent, ainsi que la copie dans le dossier pour vos autres PC.
+This folder has no manifest.json, so it isn't an unpacked extension.	Ce dossier n'a pas de manifest.json : ce n'est donc pas une extension décompressée.
+The extension's manifest.json can't be read.	Le manifest.json de l'extension ne peut pas être lu.
+Only extensions made for manifest version 2 or 3 can be added.	Seules les extensions faites pour la version 2 ou 3 du manifeste peuvent être ajoutées.
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	Les thèmes qui changent l'apparence de Chrome ne peuvent pas être utilisés dans KUDUBROWSE.
+Read and change everything on every site you visit	Lire et modifier tout sur chaque site que vous visitez
+Read and change what's on these sites: {0}	Lire et modifier le contenu de ces sites : {0}
+Take full control of pages, as a developer tool does	Prendre le contrôle total des pages, comme un outil de développement
+Talk to programs installed on this PC	Communiquer avec des programmes installés sur ce PC
+Send your browsing through another server	Faire passer votre navigation par un autre serveur
+Read and change sites' cookies, which keep you signed in	Lire et modifier les cookies des sites, qui vous gardent connecté
+Read and change your history	Lire et modifier votre historique
+See the addresses of the pages you open	Voir les adresses des pages que vous ouvrez
+See or block what pages load	Voir ou bloquer ce que chargent les pages
+Read what you copy	Lire ce que vous copiez
+Manage your downloads	Gérer vos téléchargements
+See and turn off your other extensions	Voir et désactiver vos autres extensions
+Change privacy settings	Modifier les paramètres de confidentialité
+Know where you are, when you allow it	Savoir où vous êtes, quand vous l'autorisez
+Show notifications	Afficher des notifications
+Nothing on the sites you visit: it only has its own pages	Rien sur les sites que vous visitez : elle n'a que ses propres pages
+The download isn't a Chrome extension.	Le téléchargement n'est pas une extension Chrome.
+The extension comes in an older kind of package that can't be checked.	L'extension est dans un ancien type de paquet qui ne peut pas être vérifié.
+The extension's signature doesn't match, so it wasn't added.	La signature de l'extension ne correspond pas, elle n'a donc pas été ajoutée.
+Chrome extensions	Extensions Chrome
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	Ajoutez des extensions du Chrome Web Store, comme des modes sombres ou des correcteurs d'orthographe. On vous dit ce que chacune peut faire avant de l'ajouter.
+Menu › Extensions	Menu › Extensions
+It couldn't be started: {0}	Elle n'a pas pu démarrer : {0}
+That folder is KUDUBROWSE's own copy of an extension.	Ce dossier est la copie propre à KUDUBROWSE d'une extension.
+The extension's files couldn't be copied.	Les fichiers de l'extension n'ont pas pu être copiés.
+That isn't the address of an extension in the Chrome Web Store.	Ce n'est pas l'adresse d'une extension du Chrome Web Store.
+The extension couldn't be downloaded: {0}	L'extension n'a pas pu être téléchargée : {0}
+The extension's files couldn't be unpacked.	Les fichiers de l'extension n'ont pas pu être décompressés.
+Add an extension · {0}	Ajouter une extension · {0}
+Add {0}?	Ajouter {0} ?
+Version {0}	Version {0}
+It will be able to:	Elle pourra :
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	Les extensions sont faites par d'autres. KUDUBROWSE ne collecte rien, mais une extension peut voir ce qu'on lui permet et l'envoyer où elle veut : n'ajoutez que celles en qui vous avez confiance.
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	Elle vient d'un dossier de ce PC, pas du Chrome Web Store : personne ne l'a vérifiée.
+Add the extension	Ajouter l'extension
+Extensions · {0}	Extensions · {0}
+Extensions	Extensions
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Les extensions du Chrome Web Store ajoutent des choses aux pages, comme des modes sombres, des correcteurs d'orthographe ou la traduction. Elles sont faites par d'autres : n'ajoutez que celles en qui vous avez confiance.
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	Leurs boutons n'apparaissent pas ici dans la barre d'outils : la fenêtre et les options d'une extension s'ouvrent dans un onglet. Elles ne fonctionnent pas dans les fenêtres privées.
+Add from the Chrome Web Store...	Ajouter depuis le Chrome Web Store...
+Add from the Chrome Web Store	Ajouter depuis le Chrome Web Store
+The extension's address in the Chrome Web Store (open its page there and copy the address)	L'adresse de l'extension dans le Chrome Web Store (ouvrez sa page là-bas et copiez l'adresse)
+Add from a folder...	Ajouter depuis un dossier...
+Choose an unpacked extension's folder (the one with manifest.json in it)	Choisissez le dossier d'une extension décompressée (celui qui contient manifest.json)
+No extensions yet.	Pas encore d'extensions.
+From the Chrome Web Store	Du Chrome Web Store
+From a folder	D'un dossier
+On	Activée
+Options	Options
+Remove {0}? What it kept is removed too.	Retirer {0} ? Ce qu'elle a gardé est retiré aussi.
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Ajoutez des extensions du Chrome Web Store, comme des modes sombres, des correcteurs d'orthographe ou la traduction. Elles sont faites par d'autres : n'ajoutez que celles en qui vous avez confiance.
+Manage extensions	Gérer les extensions

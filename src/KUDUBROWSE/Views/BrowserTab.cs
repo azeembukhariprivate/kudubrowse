@@ -415,6 +415,9 @@ namespace Kudubrowse.Views
             }
             if (_closed) return;
             var core = view.CoreWebView2;
+            // The room's extensions are put in step before its first page loads (never in private windows).
+            await ExtensionsUi.Prepare(core, Room, IsPrivate);
+            if (_closed) return;
             core.Settings.IsStatusBarEnabled = true;
             core.Settings.AreDefaultContextMenusEnabled = true;
             core.DocumentTitleChanged += (s, e) =>

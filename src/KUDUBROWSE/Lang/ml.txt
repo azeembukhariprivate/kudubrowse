@@ -715,3 +715,59 @@ Last synced {0}.	അവസാനം സിങ്ക് ചെയ്തത് {0}
 Sync now	ഇപ്പോൾ സിങ്ക് ചെയ്യുക
 Stop syncing	സിങ്ക് നിർത്തുക
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	ഈ പിസിയിൽ സിങ്ക് നിർത്തണോ? ഇതിലെ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും നിലനിൽക്കും, നിങ്ങളുടെ മറ്റ് പിസികൾക്കായി ഫോൾഡറിലെ പകർപ്പും.
+This folder has no manifest.json, so it isn't an unpacked extension.	ഈ ഫോൾഡറിൽ manifest.json ഇല്ല, അതിനാൽ ഇത് അൺപാക്ക് ചെയ്ത ഒരു എക്സ്റ്റൻഷൻ അല്ല.
+The extension's manifest.json can't be read.	എക്സ്റ്റൻഷന്റെ manifest.json വായിക്കാനാകുന്നില്ല.
+Only extensions made for manifest version 2 or 3 can be added.	മാനിഫെസ്റ്റ് പതിപ്പ് 2 അല്ലെങ്കിൽ 3-നായി ഉണ്ടാക്കിയ എക്സ്റ്റൻഷനുകൾ മാത്രമേ ചേർക്കാനാകൂ.
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	Chrome-ന്റെ സ്വന്തം രൂപം മാറ്റുന്ന തീമുകൾ KUDUBROWSE-ൽ ഉപയോഗിക്കാനാകില്ല.
+Read and change everything on every site you visit	നിങ്ങൾ സന്ദർശിക്കുന്ന എല്ലാ സൈറ്റിലെയും എല്ലാം വായിക്കാനും മാറ്റാനും
+Read and change what's on these sites: {0}	ഈ സൈറ്റുകളിലുള്ളത് വായിക്കാനും മാറ്റാനും: {0}
+Take full control of pages, as a developer tool does	ഒരു ഡെവലപ്പർ ടൂൾ ചെയ്യുന്നതുപോലെ പേജുകളുടെ പൂർണ്ണ നിയന്ത്രണം എടുക്കാൻ
+Talk to programs installed on this PC	ഈ പിസിയിൽ ഇൻസ്റ്റാൾ ചെയ്ത പ്രോഗ്രാമുകളുമായി സംസാരിക്കാൻ
+Send your browsing through another server	നിങ്ങളുടെ ബ്രൗസിംഗ് മറ്റൊരു സെർവർ വഴി അയയ്ക്കാൻ
+Read and change sites' cookies, which keep you signed in	നിങ്ങളെ സൈൻ ഇൻ ചെയ്തുവെക്കുന്ന സൈറ്റുകളുടെ കുക്കികൾ വായിക്കാനും മാറ്റാനും
+Read and change your history	നിങ്ങളുടെ ചരിത്രം വായിക്കാനും മാറ്റാനും
+See the addresses of the pages you open	നിങ്ങൾ തുറക്കുന്ന പേജുകളുടെ വിലാസങ്ങൾ കാണാൻ
+See or block what pages load	പേജുകൾ എന്ത് ലോഡ് ചെയ്യുന്നു എന്ന് കാണാനോ തടയാനോ
+Read what you copy	നിങ്ങൾ പകർത്തുന്നത് വായിക്കാൻ
+Manage your downloads	നിങ്ങളുടെ ഡൗൺലോഡുകൾ കൈകാര്യം ചെയ്യാൻ
+See and turn off your other extensions	നിങ്ങളുടെ മറ്റ് എക്സ്റ്റൻഷനുകൾ കാണാനും ഓഫ് ചെയ്യാനും
+Change privacy settings	സ്വകാര്യതാ ക്രമീകരണങ്ങൾ മാറ്റാൻ
+Know where you are, when you allow it	നിങ്ങൾ അനുവദിക്കുമ്പോൾ നിങ്ങൾ എവിടെയാണെന്ന് അറിയാൻ
+Show notifications	അറിയിപ്പുകൾ കാണിക്കാൻ
+Nothing on the sites you visit: it only has its own pages	നിങ്ങൾ സന്ദർശിക്കുന്ന സൈറ്റുകളിൽ ഒന്നുമില്ല: ഇതിന് സ്വന്തം പേജുകൾ മാത്രം
+The download isn't a Chrome extension.	ഡൗൺലോഡ് ചെയ്തത് ഒരു Chrome എക്സ്റ്റൻഷൻ അല്ല.
+The extension comes in an older kind of package that can't be checked.	പരിശോധിക്കാനാകാത്ത പഴയ തരം പാക്കേജിലാണ് എക്സ്റ്റൻഷൻ വരുന്നത്.
+The extension's signature doesn't match, so it wasn't added.	എക്സ്റ്റൻഷന്റെ ഒപ്പ് ചേരുന്നില്ല, അതിനാൽ അത് ചേർത്തില്ല.
+Chrome extensions	Chrome എക്സ്റ്റൻഷനുകൾ
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	ഡാർക്ക് മോഡുകൾ അല്ലെങ്കിൽ സ്പെൽ ചെക്കറുകൾ പോലുള്ള എക്സ്റ്റൻഷനുകൾ Chrome Web Store-ൽ നിന്ന് ചേർക്കുക. ഓരോന്നും എന്ത് ചെയ്യുമെന്ന് ചേർക്കുന്നതിന് മുമ്പ് പറയും.
+Menu › Extensions	മെനു › എക്സ്റ്റൻഷനുകൾ
+It couldn't be started: {0}	ഇത് തുടങ്ങാനായില്ല: {0}
+That folder is KUDUBROWSE's own copy of an extension.	ആ ഫോൾഡർ ഒരു എക്സ്റ്റൻഷന്റെ KUDUBROWSE-ന്റെ സ്വന്തം പകർപ്പാണ്.
+The extension's files couldn't be copied.	എക്സ്റ്റൻഷന്റെ ഫയലുകൾ പകർത്താനായില്ല.
+That isn't the address of an extension in the Chrome Web Store.	അത് Chrome Web Store-ലെ ഒരു എക്സ്റ്റൻഷന്റെ വിലാസമല്ല.
+The extension couldn't be downloaded: {0}	എക്സ്റ്റൻഷൻ ഡൗൺലോഡ് ചെയ്യാനായില്ല: {0}
+The extension's files couldn't be unpacked.	എക്സ്റ്റൻഷന്റെ ഫയലുകൾ അൺപാക്ക് ചെയ്യാനായില്ല.
+Add an extension · {0}	ഒരു എക്സ്റ്റൻഷൻ ചേർക്കുക · {0}
+Add {0}?	{0} ചേർക്കണോ?
+Version {0}	പതിപ്പ് {0}
+It will be able to:	ഇതിന് ചെയ്യാനാകുന്നത്:
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	എക്സ്റ്റൻഷനുകൾ ഉണ്ടാക്കുന്നത് മറ്റുള്ളവരാണ്. KUDUBROWSE ഒന്നും ശേഖരിക്കുന്നില്ല, പക്ഷേ ഒരു എക്സ്റ്റൻഷന് അനുവദിച്ചത് കാണാനും അത് ഇഷ്ടമുള്ളിടത്തേക്ക് അയയ്ക്കാനും കഴിയും, അതിനാൽ വിശ്വസിക്കുന്നവ മാത്രം ചേർക്കുക.
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	ഇത് Chrome Web Store-ൽ നിന്നല്ല, ഈ പിസിയിലെ ഒരു ഫോൾഡറിൽ നിന്നാണ് വരുന്നത്, അതിനാൽ ആരും ഇത് പരിശോധിച്ചിട്ടില്ല.
+Add the extension	എക്സ്റ്റൻഷൻ ചേർക്കുക
+Extensions · {0}	എക്സ്റ്റൻഷനുകൾ · {0}
+Extensions	എക്സ്റ്റൻഷനുകൾ
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Chrome Web Store-ൽ നിന്നുള്ള എക്സ്റ്റൻഷനുകൾ പേജുകളിൽ ഡാർക്ക് മോഡുകൾ, സ്പെൽ ചെക്കറുകൾ, വിവർത്തനം പോലുള്ളവ ചേർക്കുന്നു. അവ ഉണ്ടാക്കുന്നത് മറ്റുള്ളവരാണ്: വിശ്വസിക്കുന്നവ മാത്രം ചേർക്കുക.
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	അവയുടെ ബട്ടണുകൾ ഇവിടെ ടൂൾബാറിൽ കാണിക്കില്ല: ഒരു എക്സ്റ്റൻഷന്റെ പോപ്പ്-അപ്പും ഓപ്ഷനുകളും ഒരു ടാബിൽ തുറക്കും. സ്വകാര്യ വിൻഡോകളിൽ അവ പ്രവർത്തിക്കില്ല.
+Add from the Chrome Web Store...	Chrome Web Store-ൽ നിന്ന് ചേർക്കുക...
+Add from the Chrome Web Store	Chrome Web Store-ൽ നിന്ന് ചേർക്കുക
+The extension's address in the Chrome Web Store (open its page there and copy the address)	Chrome Web Store-ലെ എക്സ്റ്റൻഷന്റെ വിലാസം (അവിടെ അതിന്റെ പേജ് തുറന്ന് വിലാസം പകർത്തുക)
+Add from a folder...	ഒരു ഫോൾഡറിൽ നിന്ന് ചേർക്കുക...
+Choose an unpacked extension's folder (the one with manifest.json in it)	അൺപാക്ക് ചെയ്ത ഒരു എക്സ്റ്റൻഷന്റെ ഫോൾഡർ തിരഞ്ഞെടുക്കുക (manifest.json ഉള്ളത്)
+No extensions yet.	ഇതുവരെ എക്സ്റ്റൻഷനുകൾ ഇല്ല.
+From the Chrome Web Store	Chrome Web Store-ൽ നിന്ന്
+From a folder	ഒരു ഫോൾഡറിൽ നിന്ന്
+On	ഓൺ
+Options	ഓപ്ഷനുകൾ
+Remove {0}? What it kept is removed too.	{0} നീക്കം ചെയ്യണോ? അത് സൂക്ഷിച്ചതും നീക്കം ചെയ്യും.
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Chrome Web Store-ൽ നിന്ന് ഡാർക്ക് മോഡുകൾ, സ്പെൽ ചെക്കറുകൾ, വിവർത്തനം പോലുള്ള എക്സ്റ്റൻഷനുകൾ ചേർക്കുക. അവ ഉണ്ടാക്കുന്നത് മറ്റുള്ളവരാണ്: വിശ്വസിക്കുന്നവ മാത്രം ചേർക്കുക.
+Manage extensions	എക്സ്റ്റൻഷനുകൾ കൈകാര്യം ചെയ്യുക

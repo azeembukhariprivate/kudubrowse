@@ -715,3 +715,59 @@ Last synced {0}.	கடைசியாக ஒத்திசைத்தது {
 Sync now	இப்போது ஒத்திசை
 Stop syncing	ஒத்திசைவை நிறுத்து
 Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	இந்தக் கணினியில் ஒத்திசைவை நிறுத்தவா? இதன் புக்மார்க்குகளும் கடவுச்சொற்களும் இருக்கும், உங்கள் மற்ற கணினிகளுக்காகக் கோப்புறையில் உள்ள நகலும் இருக்கும்.
+This folder has no manifest.json, so it isn't an unpacked extension.	இந்தக் கோப்புறையில் manifest.json இல்லை, எனவே இது பிரிக்கப்பட்ட நீட்டிப்பு அல்ல.
+The extension's manifest.json can't be read.	நீட்டிப்பின் manifest.json-ஐப் படிக்க முடியவில்லை.
+Only extensions made for manifest version 2 or 3 can be added.	மேனிஃபெஸ்ட் பதிப்பு 2 அல்லது 3-க்காக உருவாக்கப்பட்ட நீட்டிப்புகளை மட்டுமே சேர்க்க முடியும்.
+Themes that change Chrome's own look can't be used in KUDUBROWSE.	Chrome-இன் சொந்தத் தோற்றத்தை மாற்றும் தீம்களை KUDUBROWSE-இல் பயன்படுத்த முடியாது.
+Read and change everything on every site you visit	நீங்கள் பார்வையிடும் ஒவ்வொரு தளத்திலும் எல்லாவற்றையும் படித்து மாற்றுதல்
+Read and change what's on these sites: {0}	இந்தத் தளங்களில் உள்ளதைப் படித்து மாற்றுதல்: {0}
+Take full control of pages, as a developer tool does	டெவலப்பர் கருவி செய்வது போல் பக்கங்களை முழுமையாகக் கட்டுப்படுத்துதல்
+Talk to programs installed on this PC	இந்தக் கணினியில் நிறுவப்பட்ட நிரல்களுடன் பேசுதல்
+Send your browsing through another server	உங்கள் உலாவலை வேறொரு சேவையகம் வழியாக அனுப்புதல்
+Read and change sites' cookies, which keep you signed in	உங்களை உள்நுழைந்த நிலையில் வைக்கும் தளங்களின் குக்கீகளைப் படித்து மாற்றுதல்
+Read and change your history	உங்கள் வரலாற்றைப் படித்து மாற்றுதல்
+See the addresses of the pages you open	நீங்கள் திறக்கும் பக்கங்களின் முகவரிகளைப் பார்த்தல்
+See or block what pages load	பக்கங்கள் ஏற்றுவதைப் பார்த்தல் அல்லது தடுத்தல்
+Read what you copy	நீங்கள் நகலெடுப்பதைப் படித்தல்
+Manage your downloads	உங்கள் பதிவிறக்கங்களை நிர்வகித்தல்
+See and turn off your other extensions	உங்கள் மற்ற நீட்டிப்புகளைப் பார்த்து அணைத்தல்
+Change privacy settings	தனியுரிமை அமைப்புகளை மாற்றுதல்
+Know where you are, when you allow it	நீங்கள் அனுமதிக்கும்போது நீங்கள் எங்கே இருக்கிறீர்கள் என்று அறிதல்
+Show notifications	அறிவிப்புகளைக் காட்டுதல்
+Nothing on the sites you visit: it only has its own pages	நீங்கள் பார்வையிடும் தளங்களில் எதுவும் இல்லை: இதற்குச் சொந்தப் பக்கங்கள் மட்டுமே
+The download isn't a Chrome extension.	பதிவிறக்கியது ஒரு Chrome நீட்டிப்பு அல்ல.
+The extension comes in an older kind of package that can't be checked.	சரிபார்க்க முடியாத பழைய வகைத் தொகுப்பில் நீட்டிப்பு வருகிறது.
+The extension's signature doesn't match, so it wasn't added.	நீட்டிப்பின் கையொப்பம் பொருந்தவில்லை, அதனால் சேர்க்கப்படவில்லை.
+Chrome extensions	Chrome நீட்டிப்புகள்
+Add extensions from the Chrome Web Store, such as dark modes or spell checkers. You're told what each may do before it's added.	இருண்ட பயன்முறை அல்லது எழுத்துப்பிழை சரிபார்ப்பி போன்ற நீட்டிப்புகளை Chrome Web Store-இலிருந்து சேர்க்கவும். ஒவ்வொன்றும் என்ன செய்யக்கூடும் என்று சேர்க்கும் முன் சொல்லப்படும்.
+Menu › Extensions	பட்டி › நீட்டிப்புகள்
+It couldn't be started: {0}	இதைத் தொடங்க முடியவில்லை: {0}
+That folder is KUDUBROWSE's own copy of an extension.	அந்தக் கோப்புறை ஒரு நீட்டிப்பின் KUDUBROWSE-இன் சொந்த நகல்.
+The extension's files couldn't be copied.	நீட்டிப்பின் கோப்புகளை நகலெடுக்க முடியவில்லை.
+That isn't the address of an extension in the Chrome Web Store.	அது Chrome Web Store-இல் உள்ள ஒரு நீட்டிப்பின் முகவரி அல்ல.
+The extension couldn't be downloaded: {0}	நீட்டிப்பைப் பதிவிறக்க முடியவில்லை: {0}
+The extension's files couldn't be unpacked.	நீட்டிப்பின் கோப்புகளைப் பிரிக்க முடியவில்லை.
+Add an extension · {0}	ஒரு நீட்டிப்பைச் சேர் · {0}
+Add {0}?	{0}-ஐச் சேர்க்கவா?
+Version {0}	பதிப்பு {0}
+It will be able to:	இது செய்யக்கூடியவை:
+Extensions are made by others. KUDUBROWSE collects nothing, but an extension can see what it's allowed to and send it where it likes, so add only ones you trust.	நீட்டிப்புகளை மற்றவர்கள் உருவாக்குகிறார்கள். KUDUBROWSE எதையும் சேகரிப்பதில்லை, ஆனால் ஒரு நீட்டிப்பு அனுமதிக்கப்பட்டதைப் பார்த்து விரும்பிய இடத்திற்கு அனுப்பலாம், எனவே நம்பும்வற்றை மட்டும் சேர்க்கவும்.
+It comes from a folder on this PC, not from the Chrome Web Store, so nobody has checked it.	இது Chrome Web Store-இலிருந்து அல்ல, இந்தக் கணினியில் உள்ள ஒரு கோப்புறையிலிருந்து வருகிறது, எனவே யாரும் இதைச் சரிபார்க்கவில்லை.
+Add the extension	நீட்டிப்பைச் சேர்
+Extensions · {0}	நீட்டிப்புகள் · {0}
+Extensions	நீட்டிப்புகள்
+Extensions from the Chrome Web Store add things to pages, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	Chrome Web Store நீட்டிப்புகள் பக்கங்களில் இருண்ட பயன்முறை, எழுத்துப்பிழை சரிபார்ப்பு அல்லது மொழிபெயர்ப்பு போன்றவற்றைச் சேர்க்கின்றன. அவற்றை மற்றவர்கள் உருவாக்குகிறார்கள்: நம்பும்வற்றை மட்டும் சேர்க்கவும்.
+Their buttons don't show on the toolbar here: an extension's pop-up and options open in a tab. They don't run in private windows.	அவற்றின் பொத்தான்கள் இங்கே கருவிப்பட்டியில் தெரியாது: ஒரு நீட்டிப்பின் பாப்-அப்பும் விருப்பங்களும் ஒரு தாவலில் திறக்கும். தனிப்பட்ட சாளரங்களில் அவை இயங்காது.
+Add from the Chrome Web Store...	Chrome Web Store-இலிருந்து சேர்...
+Add from the Chrome Web Store	Chrome Web Store-இலிருந்து சேர்
+The extension's address in the Chrome Web Store (open its page there and copy the address)	Chrome Web Store-இல் நீட்டிப்பின் முகவரி (அங்கே அதன் பக்கத்தைத் திறந்து முகவரியை நகலெடுக்கவும்)
+Add from a folder...	ஒரு கோப்புறையிலிருந்து சேர்...
+Choose an unpacked extension's folder (the one with manifest.json in it)	பிரிக்கப்பட்ட நீட்டிப்பின் கோப்புறையைத் தேர்ந்தெடுக்கவும் (manifest.json உள்ளது)
+No extensions yet.	இன்னும் நீட்டிப்புகள் இல்லை.
+From the Chrome Web Store	Chrome Web Store-இலிருந்து
+From a folder	ஒரு கோப்புறையிலிருந்து
+On	இயக்கத்தில்
+Options	விருப்பங்கள்
+Remove {0}? What it kept is removed too.	{0}-ஐ நீக்கவா? அது வைத்திருந்தவையும் நீக்கப்படும்.
+Add extensions from the Chrome Web Store, such as dark modes, spell checkers or translation. They're made by others: add only ones you trust.	இருண்ட பயன்முறை, எழுத்துப்பிழை சரிபார்ப்பு அல்லது மொழிபெயர்ப்பு போன்ற நீட்டிப்புகளை Chrome Web Store-இலிருந்து சேர்க்கவும். அவற்றை மற்றவர்கள் உருவாக்குகிறார்கள்: நம்பும்வற்றை மட்டும் சேர்க்கவும்.
+Manage extensions	நீட்டிப்புகளை நிர்வகி

@@ -135,6 +135,15 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    last sync's data kept with DPAPI (sync-keys.dat, sync-last.dat), never the sync password; syncs at start, 15 s after
    a change, when the copy changes (FileSystemWatcher), every 5 minutes and at closing; a change made during a sync is
    merged by the next one. `SyncWindow` sets it up (asks Windows first); Settings › Your other PCs.
+1.15: Chrome extensions (`Core/Extensions.cs`: `ExtensionManifest` (names from `_locales`, pop-up and options pages,
+   what it may do in plain sentences, `Powers`); `Crx.Unpack` checks a CRX3 package: its id must be the one asked for
+   and come from the key that signed it (RSA SHA-256), CRX2 refused; `ExtensionFiles.Unzip` never writes outside its
+   folder; `AddKey` puts the store key into manifest.json so it keeps its id; `ExtensionList`: extensions.txt).
+   `Views/ExtensionsUi.cs`: the engine runs with `AreBrowserExtensionsEnabled`; each add is asked first
+   (`ExtensionAskWindow`) and copied into `Extensions\<key>-<8 hex>`; `Prepare` brings each room's profile in step once
+   per session (`InStep`: removes, adds, turns on/off); never in private windows. No toolbar buttons: pop-up and
+   options open as chrome-extension:// pages in a tab. Store downloads come from Google's update address only when the
+   person adds one. Menu › Extensions, Settings and About.
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 
