@@ -174,9 +174,9 @@ namespace Kudubrowse.Views
         /// <summary>Puts the tabs along the top or down the side, by the setting.</summary>
         private void ApplyTabsPlace()
         {
-            var side = Settings.TabsOnSide;
+            var side = Settings.TabsOnSide && !IsApp;
             _sideBar.Visibility = side && !_fullScreen ? Visibility.Visible : Visibility.Collapsed;
-            _chrome.RowDefinitions[0].Height = side || _fullScreen ? new GridLength(0) : GridLength.Auto;
+            _chrome.RowDefinitions[0].Height = side || _fullScreen || IsApp ? new GridLength(0) : GridLength.Auto;
             RebuildStrip();
         }
 

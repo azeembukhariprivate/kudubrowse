@@ -1296,6 +1296,101 @@ namespace Kudubrowse.Views
                         LangUi.Use("en");
                     }
                 });
+                await Step("Sites as apps: made from a page, its own window, taskbar button and shortcuts; new tabs go to the browser; removed", async () =>
+                {
+                    SiteAppsUi.StartMenuFolder = Path.Combine(_temp, "start-menu", SiteApps.StartMenuFolderName);
+                    SiteAppsUi.DesktopFolder = Path.Combine(_temp, "desktop");
+                    // The site's own icon: a red square.
+                    byte[] RedPng()
+                    {
+                        var pixels = Enumerable.Repeat(new byte[] { 0, 0, 255, 255 }, 32 * 32).SelectMany(b => b).ToArray();
+                        var encoder = new PngBitmapEncoder();
+                        encoder.Frames.Add(BitmapFrame.Create(BitmapSource.Create(32, 32, 96, 96, PixelFormats.Bgra32, null, pixels, 32 * 4)));
+                        using (var ms = new MemoryStream())
+                        {
+                            encoder.Save(ms);
+                            return ms.ToArray();
+                        }
+                    }
+                    using (var server = new TestServer())
+                    {
+                        server.Add("icon.png", new TestServer.Item { Body = RedPng(), Type = "image/png" });
+                        server.Add("chat.html", "<!doctype html><title>(2) Chats - Chatter</title><link rel='icon' href='/icon.png'><p>Chat</p>");
+                        var tab = main.NewTab(server.Url("chat.html"), true);
+                        await Wait(() => tab.Title.Contains("Chatter") && !tab.IsLoading && !string.IsNullOrEmpty(tab.View?.CoreWebView2?.FaviconUri), 30, "the page and its icon");
+                        var ask = SiteAppMakeWindow.Ask(main, tab);
+                        Pump();
+                        Expect(ask.NameBox.Text == "Chatter", "the name suggested from the title: " + ask.NameBox.Text);
+                        Screenshots.One(ask, "Make this site an app");
+                        ask.Desktop.IsChecked = true;
+                        var app = await ask.MakeIt(open: false);
+                        Expect(app != null && SiteAppsUi.All.Find(app.Id) == app, "made and listed");
+                        Note("shortcuts: " + string.Join(" | ", app.Shortcuts));
+                        Expect(app.Shortcuts.Count == 2 && app.Shortcuts.All(File.Exists) && app.Shortcuts[1].StartsWith(SiteAppsUi.DesktopFolder), "a shortcut in the Start menu and one on the desktop");
+                        var (args, taskbarId) = SiteAppShell.ReadShortcut(app.Shortcuts[0]);
+                        Expect(args == "--app " + app.Id && taskbarId == app.TaskbarId, "the shortcut starts the app, under its own taskbar id: " + args + " | " + taskbarId);
+                        var ico = File.ReadAllBytes(SiteAppsUi.IconPath(app));
+                        var sizes = IconFile.Sizes(ico);
+                        Expect(sizes != null && sizes.Contains(32) && sizes.Contains(256), "its picture in the sizes Windows uses: " + (sizes == null ? "none" : string.Join(",", sizes)));
+                        var frame = BitmapDecoder.Create(new MemoryStream(ico), BitmapCreateOptions.None, BitmapCacheOption.OnLoad).Frames.First(f => f.PixelWidth == 32);
+                        var centre = new byte[4];
+                        new FormatConvertedBitmap(frame, PixelFormats.Bgra32, null, 0).CopyPixels(new Int32Rect(16, 16, 1, 1), centre, 4, 0);
+                        Expect(centre[2] > 200 && centre[1] < 60 && centre[0] < 60, $"the site's own icon (red) in the picture: {centre[2]},{centre[1]},{centre[0]}");
+                        main.CloseTab(tab);
+
+                        var w = MainWindow.OpenApp(app);
+                        await Wait(() => w.Current != null && w.Current.Title.Contains("Chatter") && !w.Current.IsLoading, 30, "the app's page");
+                        Pump();
+                        Expect(w.IsApp && w.Tabs.Count == 1, "one page, no tabs");
+                        var windowId = SiteAppShell.WindowTaskbarId(new System.Windows.Interop.WindowInteropHelper(w).Handle);
+                        Expect(windowId == app.TaskbarId, "its own taskbar button: " + windowId);
+                        Expect(w.Title.Contains("Chatter"), "the page's title: " + w.Title);
+                        Expect(MainWindow.OpenApp(app) == w, "opening it again brings its window forward");
+                        var opened = w.NewTab(server.Url("chat.html?another"), true);
+                        Expect(w.Tabs.Count == 1 && main.Tabs.Contains(opened), "a new tab from the app opens in the browser window");
+                        main.CloseTab(opened);
+                        await Capture(w, "site app");
+                        w.Close();
+                        Pump();
+                        MainWindow.SaveAll();
+                        Expect(!File.ReadAllText(Session.DefaultFile).Contains("chat.html"), "the app's page isn't kept with the browser's tabs");
+                        Expect(app.Place != null, "where its window was, for next time");
+
+                        var list = SiteAppsWindow.Show(main);
+                        Pump();
+                        Expect(list.Count == 1, "listed");
+                        Screenshots.One(list, "Site apps");
+                        list.Close();
+                        LangUi.Use("ta");
+                        try
+                        {
+                            var ta = new SiteAppsWindow(main);
+                            OffScreen(ta);
+                            ta.Show();
+                            Pump();
+                            var texts = LangTexts(ta);
+                            Expect(!texts.Contains("Site apps") && !texts.Contains("Remove") && texts.Contains("Chatter"), "in Tamil, the app's name as it is: " + string.Join(" | ", texts.Take(8)));
+                            Screenshots.One(ta, "Site apps in ta");
+                            ta.Close();
+                        }
+                        finally
+                        {
+                            LangUi.Use("en");
+                        }
+
+                        // Uninstalling takes the shortcuts away (only those that still start an app) and keeps the list.
+                        var someoneElses = Path.Combine(SiteAppsUi.StartMenuFolder, "Someone else's.lnk");
+                        File.WriteAllText(someoneElses, "not one of ours");
+                        app.Shortcuts.Add(someoneElses);
+                        var shortcuts = app.Shortcuts.ToList();
+                        SiteAppsUi.RemoveShortcuts();
+                        Expect(!File.Exists(shortcuts[0]) && !File.Exists(shortcuts[1]) && File.Exists(someoneElses), "the app's shortcuts gone, another file left alone");
+                        Expect(SiteAppsUi.All.Find(app.Id) != null, "the list kept");
+                        File.Delete(someoneElses);
+                        SiteAppsUi.Remove(app);
+                        Expect(SiteAppsUi.All.All.Count == 0 && !File.Exists(SiteAppsUi.IconPath(app)) && !Directory.Exists(SiteAppsUi.StartMenuFolder), "removed with its picture, and the empty Start menu folder");
+                    }
+                });
                 await Step("About KUDUBROWSE: who made it, updates, and everything it can do in one window", () =>
                 {
                     var f = new AboutWindow(main);

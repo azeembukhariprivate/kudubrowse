@@ -116,6 +116,16 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    kept as SHA-256); `AddressFor`: http/https only; `IsLocalAddress`: the "same Wi-Fi" note. `Views/PhoneCodeWindow.cs`:
    the code drawn dark on white whatever the theme, copy the address, save it as a PNG (10 pixels a square); from the
    menu, the tab menu and About). Nothing is sent: the phone reads the address from the screen.
+1.13: sites as apps (`Core/SiteApps.cs`: apps.txt (id "app-N", name, address, room, shortcuts, where the window was),
+   `SuggestName` from the page's title, `FreeShortcutPath` never replaces a file; `Core/IconFile.cs`: .ico with PNG
+   pictures). `Views/SiteAppsWindow.cs`: `SiteAppsUi` (the picture from the page's favicon via `GetFaviconAsync`, else its
+   first letter; shortcuts in the Start menu's "KUDUBROWSE apps" folder and on the desktop; `--remove-apps` from the
+   uninstaller takes away only shortcuts that still start an app), `SiteAppMakeWindow`, `SiteAppsWindow`.
+   `Views/SiteAppShell.cs`: IShellLink and the taskbar id (AppUserModelID "KUDUBROWSE.App.app-N" with relaunch command,
+   name and picture) on the shortcut and the window. `Views/MainWindow.Apps.cs`: a `MainWindow` with `App` set (`--app id`,
+   also handed over to the running copy): no tab strip, a read-only address, its own menu; `NewTab` and pop-ups go to
+   `ForBrowsing()`; never in the saved tabs or closed tabs; `_sessionLoaded` keeps last time's tabs from being saved over
+   when the browser was started as an app (its first browser window brings them back).
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 

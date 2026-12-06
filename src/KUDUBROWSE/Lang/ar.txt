@@ -654,3 +654,25 @@ This page is on your own network: your phone can open it only when it's on the s
 Save the picture…	احفظ الصورة…
 Save the QR code	احفظ رمز QR
 The picture couldn't be saved: {0}	تعذّر حفظ الصورة: {0}
+Sites as apps	المواقع كتطبيقات
+Keep a site like WhatsApp or Gmail in a window of its own, with its own button on the taskbar and a shortcut in the Start menu.	احتفظ بموقع مثل WhatsApp أو Gmail في نافذة خاصة به، مع زره الخاص على شريط المهام واختصار في قائمة ابدأ.
+Menu › Make this site an app	القائمة › اجعل هذا الموقع تطبيقًا
+The page's address	عنوان الصفحة
+Open in the browser	افتح في المتصفح
+Site apps	تطبيقات المواقع
+Close {0}	أغلق {0}
+Make this site an app...	اجعل هذا الموقع تطبيقًا...
+Opens {0} in its own window	يفتح {0} في نافذة خاصة به
+Put it on the desktop too	ضعه على سطح المكتب أيضًا
+Make this site an app · {0}	اجعل هذا الموقع تطبيقًا · {0}
+Make this site an app	اجعل هذا الموقع تطبيقًا
+It opens in a window of its own, with its own button on the taskbar, and you'll find it in the Start menu.	يُفتح في نافذة خاصة به، مع زره الخاص على شريط المهام، وستجده في قائمة ابدأ.
+It uses your logins in the {0} room.	يستخدم تسجيلات دخولك في غرفة {0}.
+Make the app	أنشئ التطبيق
+Site apps · {0}	تطبيقات المواقع · {0}
+Sites in a window of their own, with their own button on the taskbar. Make one from the menu on any site.	مواقع في نوافذ خاصة بها، مع أزرارها الخاصة على شريط المهام. أنشئ واحدًا من القائمة في أي موقع.
+To keep an app on the taskbar, right-click its button there and choose Pin to taskbar.	لإبقاء تطبيق على شريط المهام، انقر بزر الماوس الأيمن على زره هناك واختر التثبيت على شريط المهام.
+No site apps yet. Open a site, then choose Menu › Make this site an app.	لا توجد تطبيقات مواقع بعد. افتح موقعًا، ثم اختر القائمة › اجعل هذا الموقع تطبيقًا.
+In the {0} room	في غرفة {0}
+Remove the app and its shortcuts (your logins on the site stay)	أزل التطبيق واختصاراته (تبقى تسجيلات دخولك في الموقع)
+Remove {0}? Its window and shortcuts go; your logins on the site stay.	إزالة {0}؟ ستختفي نافذته واختصاراته؛ وتبقى تسجيلات دخولك في الموقع.

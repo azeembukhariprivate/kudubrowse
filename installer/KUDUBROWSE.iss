@@ -2,7 +2,7 @@
 ; Installs for the current Windows user only, so installing never asks for administrator rights.
 
 #ifndef MyAppVersion
-  #define MyAppVersion "1.12.0"
+  #define MyAppVersion "1.13.0"
 #endif
 #ifndef SourceDir
   #define SourceDir "..\out\KUDUBROWSE"
@@ -55,6 +55,7 @@ Filename: "{app}\{#MyAppExe}"; Parameters: "--register"; Flags: runhidden waitun
 Filename: "{app}\{#MyAppExe}"; Description: "Open KUDUBROWSE now"; Flags: nowait postinstall skipifsilent
 
 [UninstallRun]
+Filename: "{app}\{#MyAppExe}"; Parameters: "--remove-apps"; Flags: runhidden waituntilterminated; RunOnceId: "KUDUBROWSERemoveApps"
 Filename: "{app}\{#MyAppExe}"; Parameters: "--unregister"; Flags: runhidden waituntilterminated; RunOnceId: "KUDUBROWSEUnregister"
 
 [Code]

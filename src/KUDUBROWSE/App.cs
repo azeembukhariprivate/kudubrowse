@@ -14,6 +14,8 @@ namespace Kudubrowse
         /// <summary>
         /// KUDUBROWSE.exe                    open (with the tabs from last time)
         /// KUDUBROWSE.exe address            open a web address or file in a new tab
+        /// KUDUBROWSE.exe --app app-1        open a site app (its shortcuts do this)
+        /// KUDUBROWSE.exe --remove-apps      remove the site apps' shortcuts (used when uninstalling)
         /// KUDUBROWSE.exe --register         tell Windows it's a web browser (used by the installer)
         /// KUDUBROWSE.exe --unregister       remove that (used when uninstalling)
         /// KUDUBROWSE.exe --self-test [--chrome folder]   automated checks for the build (with a made-up Chrome profile)
@@ -33,6 +35,11 @@ namespace Kudubrowse
                 ShellIntegration.Unregister();
                 return 0;
             }
+            if (Has("--remove-apps"))
+            {
+                SiteAppsUi.RemoveShortcuts();
+                return 0;
+            }
             if (Has("--self-test"))
             {
                 var i = Array.FindIndex(args, a => string.Equals(a, "--chrome", StringComparison.OrdinalIgnoreCase));
@@ -45,7 +52,7 @@ namespace Kudubrowse
                 AllowSetForegroundWindow(-1); // so the running copy may come to the front
                 if (SingleInstance.Send(one.PipeName, args.Length == 0 ? new[] { "--new-window" } : args)) return 0;
             }
-            using (one) return app.Run(args.FirstOrDefault(a => !a.StartsWith("--")), one);
+            using (one) return app.Run(App.AddressIn(args), SiteAppsUi.AppIdIn(args), one);
         }
 
         /// <summary>
@@ -57,8 +64,19 @@ namespace Kudubrowse
 
     public sealed class App : Application
     {
-        /// <summary>Starts the browser with this address (or the tabs from last time).</summary>
-        public int Run(string address, SingleInstance one)
+        /// <summary>The address a start was given (not the value after --app), or null.</summary>
+        public static string AddressIn(string[] args)
+        {
+            for (var i = 0; i < args.Length; i++)
+            {
+                if (string.Equals(args[i], "--app", StringComparison.OrdinalIgnoreCase)) i++;
+                else if (!args[i].StartsWith("--")) return args[i];
+            }
+            return null;
+        }
+
+        /// <summary>Starts the browser with this address (or the tabs from last time), or as one site app.</summary>
+        public int Run(string address, string appId, SingleInstance one)
         {
             Startup += async (s, e) =>
             {
@@ -66,15 +84,26 @@ namespace Kudubrowse
                 ShutdownMode = ShutdownMode.OnExplicitShutdown; // the browser closes when its last window does (MainWindow.Closed)
                 if (one.IsFirst) one.Listen(a => Dispatcher.BeginInvoke(new Action(() => OpenFromOutside(a))));
                 Blocker.Start();
-                var main = new MainWindow();
-                MainWindow = main;
-                main.Show();
                 // Clear when closing didn't finish last time (Windows was shutting down): finished now, before any page opens.
-                if (Settings.ForgetPending)
+                async System.Threading.Tasks.Task FinishForgetting()
                 {
+                    if (!Settings.ForgetPending) return;
                     try { await Forgetting.Run(); }
                     catch (Exception ex) when (ex is InvalidOperationException || ex is System.Runtime.InteropServices.COMException) { }
                 }
+                // Started from a site app's shortcut: just that app (the browser's tabs come back with its first window).
+                var siteApp = appId == null ? null : SiteAppsUi.All.Find(appId);
+                if (siteApp != null)
+                {
+                    await FinishForgetting();
+                    MainWindow = Views.MainWindow.OpenApp(siteApp);
+                    Updater.Start();
+                    return;
+                }
+                var main = new MainWindow();
+                MainWindow = main;
+                main.Show();
+                await FinishForgetting();
                 main.Start(address);
                 // Keep Windows' note of where the browser is up to date (it may have been moved), then say hello once.
                 _ = System.Threading.Tasks.Task.Run(() => ShellIntegration.Register());
@@ -95,13 +124,21 @@ namespace Kudubrowse
         /// <summary>An address (or a request for a window) handed over by a second start of the browser.</summary>
         public static void OpenFromOutside(string[] args)
         {
-            var address = args.FirstOrDefault(a => !a.StartsWith("--"));
-            var w = Views.MainWindow.LastActive;
+            var appId = SiteAppsUi.AppIdIn(args);
+            var siteApp = appId == null ? null : SiteAppsUi.All.Find(appId);
+            if (siteApp != null)
+            {
+                Views.MainWindow.OpenApp(siteApp);
+                return;
+            }
+            var address = AddressIn(args);
+            var w = Views.MainWindow.LastBrowser;
             if (w == null)
             {
+                // Only site apps are open: a browser window, with last time's tabs as at a usual start.
                 w = new Views.MainWindow();
                 w.Show();
-                if (address == null) w.NewTab(select: true);
+                w.Start(null, newTabIfEmpty: address == null);
             }
             else if (address == null) w.NewWindow();
             if (address != null)

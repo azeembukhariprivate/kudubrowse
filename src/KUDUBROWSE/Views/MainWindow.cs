@@ -66,8 +66,8 @@ namespace Kudubrowse.Views
         /// <summary>A private window: its tabs keep no history and their site data goes when the window closes.</summary>
         public bool IsPrivate { get; }
 
-        /// <summary>Makes a browser window (private when asked).</summary>
-        public MainWindow(bool isPrivate = false)
+        /// <summary>Makes a browser window (private when asked), or a site app's window.</summary>
+        public MainWindow(bool isPrivate = false, SiteApp app = null)
         {
             IsPrivate = isPrivate;
             Activated += (s, e) => _activatedAt = DateTime.UtcNow;
@@ -235,7 +235,7 @@ namespace Kudubrowse.Views
             Closing += (s, e) =>
             {
                 // The last window's tabs are kept for next time; tabs of an extra window that's closed are put in "closed tabs".
-                if (Open.Count > 1 && !IsPrivate)
+                if (Open.Count > 1 && !IsPrivate && !IsApp)
                     foreach (var t in _tabs) RecentlyClosed.Add(t.ToSaved());
                 Open.Remove(this);
                 if (Open.Count == 0)
@@ -243,7 +243,7 @@ namespace Kudubrowse.Views
                     BrowserLibrary.SaveAll();
                     Downloads.Closing();
                 }
-                SaveSession(includeClosing: !IsPrivate && !Open.Any(w => !w.IsPrivate) ? this : null);
+                SaveSession(includeClosing: !IsPrivate && !IsApp && !Open.Any(w => !w.IsPrivate && !w.IsApp) ? this : null);
                 _closingAddresses = _tabs.Select(t => t.Url).ToArray();
                 CloseFloating();
                 foreach (var t in _tabs) t.Close();
@@ -256,6 +256,7 @@ namespace Kudubrowse.Views
                 if (Forgetting.IsOn) await Forgetting.Run(_closingAddresses);
                 Application.Current.Shutdown();
             };
+            if (app != null) BecomeApp(app);
         }
 
         /// <summary>The tab shown.</summary>
@@ -277,9 +278,13 @@ namespace Kudubrowse.Views
             return b;
         }
 
-        /// <summary>Opens the window with the tabs from last time, and the address it was started with.</summary>
-        public void Start(string address)
+        /// <summary>
+        /// Opens the window with the tabs from last time, and the address it was started with (or a new tab, when there's
+        /// nothing else and that's wanted).
+        /// </summary>
+        public void Start(string address, bool newTabIfEmpty = true)
         {
+            _sessionLoaded = true;
             if (Settings.RestoreTabs)
             {
                 var (saved, selected) = Session.Load();
@@ -291,7 +296,7 @@ namespace Kudubrowse.Views
                 var url = AddressBar.Resolve(address, SearchEngines.Find(Settings.SearchEngine));
                 if (url != null) NewTab(url, true);
             }
-            if (_tabs.Count == 0) NewTab(select: true);
+            if (_tabs.Count == 0 && newTabIfEmpty) NewTab(select: true);
         }
 
         // ================================================================ tabs
@@ -299,6 +304,14 @@ namespace Kudubrowse.Views
         /// <summary>Opens a new tab (with an address, next to a tab, in a room).</summary>
         public BrowserTab NewTab(string url = null, bool select = true, BrowserTab after = null, string room = null)
         {
+            // A site app shows its one page: other tabs open in a browser window (links in the app's room).
+            if (IsApp && _tabs.Count > 0)
+            {
+                var browser = ForBrowsing();
+                var opened = browser.NewTab(url, select, null, url != null ? room ?? Current?.Room : room);
+                browser.Activate();
+                return opened;
+            }
             var tab = new BrowserTab(url, null, room ?? (after ?? Current)?.Room, IsPrivate) { Group = after?.Group };
             var index = after != null ? _tabs.IndexOf(after) + 1 : _tabs.Count;
             AddTab(tab, index, select);
@@ -372,7 +385,7 @@ namespace Kudubrowse.Views
         {
             var index = _tabs.IndexOf(tab);
             if (index < 0) return;
-            if (!IsPrivate && !_puttingAway) RecentlyClosed.Add(tab.ToSaved());
+            if (!IsPrivate && !IsApp && !_puttingAway) RecentlyClosed.Add(tab.ToSaved());
             CloseFloating(tab);
             _tabs.RemoveAt(index);
             if (tab == _splitPartner) _splitPartner = null;
@@ -430,7 +443,10 @@ namespace Kudubrowse.Views
             {
                 // Same room as the page that opened it (the engine needs that, and so do sign-in windows).
                 var tab = new BrowserTab(e.Uri, null, opener.Room, opener.IsPrivate) { Group = opener.Group };
-                AddTab(tab, _tabs.IndexOf(opener) + 1, true);
+                // From a site app, in a browser window (still connected to the app's page).
+                var host = IsApp ? ForBrowsing() : this;
+                host.AddTab(tab, host == this ? _tabs.IndexOf(opener) + 1 : host._tabs.Count, true);
+                if (host != this) host.Activate();
                 await tab.EnsureView();
                 e.NewWindow = tab.View.CoreWebView2;
                 e.Handled = true;
@@ -567,7 +583,7 @@ namespace Kudubrowse.Views
             _reload.ToolTip = t.IsLoading ? "Stop (Esc)" : "Reload (F5)";
             _addressIcon.SetResourceReference(Glyph.DataProperty, t.InsecureUrl != null ? "IconWarn" : AddressBar.IsSecure(t.Url) ? "IconLock" : "IconGlobe");
             _addressIcon.ToolTip = t.IsBlank ? null : AddressBar.IsSecure(t.Url) ? "The connection to this site is private (https)" : "The connection to this site isn't private";
-            Title = (t.IsBlank ? "New tab" : t.Title) + " - " + AppInfo.Name + (IsPrivate ? " (private)" : string.Empty);
+            Title = IsApp ? AppTitle(t) : (t.IsBlank ? "New tab" : t.Title) + " - " + AppInfo.Name + (IsPrivate ? " (private)" : string.Empty);
             if (t.View != null) _newTabPage.Visibility = Visibility.Collapsed;
             UpdateShield();
         }
@@ -693,6 +709,11 @@ namespace Kudubrowse.Views
         /// <summary>The menu.</summary>
         private void ShowMenu(Button anchor)
         {
+            if (IsApp)
+            {
+                ShowAppMenu(anchor);
+                return;
+            }
             var menu = new ContextMenu { PlacementTarget = anchor, Placement = System.Windows.Controls.Primitives.PlacementMode.Bottom };
             menu.Items.Add(Item("New tab", () => NewTab(select: true), "Ctrl+T"));
             menu.Items.Add(Item("New window", NewWindow, "Ctrl+N"));
@@ -742,6 +763,12 @@ namespace Kudubrowse.Views
             menu.Items.Add(phone);
             if (!IsPrivate)
             {
+                var makeApp = Item("Make this site an app...", () => SiteAppMakeWindow.Ask(this, Current));
+                makeApp.IsEnabled = Current != null && SiteApps.IsWebAddress(Current.Url) && Current.View != null;
+                menu.Items.Add(makeApp);
+            }
+            if (!IsPrivate)
+            {
                 var later = Item("Save for reading later", async () => await SaveForLater());
                 later.IsEnabled = Current != null && ReadLater.IsWebAddress(Current.Url) && Current.View != null;
                 menu.Items.Add(later);
@@ -755,6 +782,7 @@ namespace Kudubrowse.Views
             menu.Items.Add(Item(unread > 0 ? Lang.T("Read later ({0} new)", unread) : "Read later", () => LibraryWindow.ShowReadLater(this)));
             menu.Items.Add(Item("Passwords", () => PasswordsWindow.Show(this)));
             menu.Items.Add(Item("Downloads", () => DownloadsWindow.Show(this), "Ctrl+J"));
+            if (!IsPrivate) menu.Items.Add(Item("Site apps", () => SiteAppsWindow.Show(this)));
             var barItem = Item(Settings.ShowBookmarksBar ? "Hide the bookmarks bar" : "Show the bookmarks bar", ToggleBookmarksBar, "Ctrl+Shift+B");
             menu.Items.Add(barItem);
             menu.Items.Add(Item("Bring bookmarks and history from Chrome...", () => new ImportWindow(this).ShowDialog()));
@@ -771,7 +799,9 @@ namespace Kudubrowse.Views
         {
             var w = new MainWindow();
             w.Show();
-            w.NewTab(select: true);
+            // Started as a site app: the first browser window gets last time's tabs, as a usual start would.
+            if (!_sessionLoaded) w.Start(null);
+            else w.NewTab(select: true);
         }
 
         /// <summary>Opens a private window.</summary>
@@ -813,8 +843,8 @@ namespace Kudubrowse.Views
                 WindowStyle = WindowStyle.SingleBorderWindow;
                 WindowState = _stateBeforeFullScreen;
             }
-            _chrome.RowDefinitions[0].Height = on || Settings.TabsOnSide ? new GridLength(0) : GridLength.Auto;
-            _sideBar.Visibility = !on && Settings.TabsOnSide ? Visibility.Visible : Visibility.Collapsed;
+            _chrome.RowDefinitions[0].Height = on || Settings.TabsOnSide || IsApp ? new GridLength(0) : GridLength.Auto;
+            _sideBar.Visibility = !on && Settings.TabsOnSide && !IsApp ? Visibility.Visible : Visibility.Collapsed;
             _chrome.RowDefinitions[1].Height = on ? new GridLength(0) : GridLength.Auto;
             _chrome.RowDefinitions[2].Height = on ? new GridLength(0) : GridLength.Auto;
             _chrome.RowDefinitions[3].Height = on ? new GridLength(0) : GridLength.Auto;
@@ -920,8 +950,9 @@ namespace Kudubrowse.Views
         /// <summary>Saves the tabs of every window (the window being closed last included) for next time.</summary>
         private static void SaveSession(MainWindow includeClosing = null)
         {
-            // Private windows are never kept.
-            var windows = Open.Where(w => !w.IsPrivate).ToList();
+            // Private windows and site apps are never kept, and last time's tabs aren't saved over before they're put back.
+            if (!_sessionLoaded) return;
+            var windows = Open.Where(w => !w.IsPrivate && !w.IsApp).ToList();
             if (includeClosing != null) windows.Add(includeClosing);
             if (windows.Count == 0) return;
             var tabs = new List<SavedTab>();

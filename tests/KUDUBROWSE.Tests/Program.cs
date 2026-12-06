@@ -34,6 +34,7 @@ namespace Kudubrowse.Tests
             SetsAndSafetyTests.Run(Test);
             SitePermissionTests.Run(Test);
             QrTests.Run(Test);
+            SiteAppsTests.Run(Test);
             Console.WriteLine();
             Console.WriteLine($"{_passed} passed, {_failed} failed");
             return _failed == 0 ? 0 : 1;
