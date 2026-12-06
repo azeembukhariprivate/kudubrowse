@@ -141,7 +141,8 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    folder; `AddKey` puts the store key into manifest.json so it keeps its id; `ExtensionList`: extensions.txt).
    `Views/ExtensionsUi.cs`: the engine runs with `AreBrowserExtensionsEnabled`; each add is asked first
    (`ExtensionAskWindow`) and copied into `Extensions\<key>-<8 hex>`; `Prepare` brings each room's profile in step once
-   per session (`InStep`: removes, adds, turns on/off); never in private windows. No toolbar buttons: pop-up and
+   per session (`InStep`: adds, turns on/off, and removes only ids it noted in extensions-removed.txt, as the engine has extensions
+   of its own); never in private windows. No toolbar buttons: pop-up and
    options open as chrome-extension:// pages in a tab. Store downloads come from Google's update address only when the
    person adds one. Menu › Extensions, Settings and About.
 

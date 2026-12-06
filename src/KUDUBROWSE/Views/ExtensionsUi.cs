@@ -58,10 +58,16 @@ namespace Kudubrowse.Views
             {
                 var present = (await profile.GetBrowserExtensionsAsync()).ToList();
                 var wanted = new HashSet<string>(All.All.Where(e => e.EngineId != null).Select(e => e.EngineId));
-                foreach (var p in present.Where(p => !wanted.Contains(p.Id)).ToList())
+                // Only extensions KUDUBROWSE added and then removed are taken out: the engine has some of its own.
+                var gone = Gone();
+                foreach (var p in present.Where(p => gone.Contains(p.Id) && !wanted.Contains(p.Id)).ToList())
                 {
-                    await p.RemoveAsync();
-                    present.Remove(p);
+                    try
+                    {
+                        await p.RemoveAsync();
+                        present.Remove(p);
+                    }
+                    catch (Exception ex) when (ex is System.Runtime.InteropServices.COMException || ex is InvalidOperationException) { }
                 }
                 foreach (var e in All.All.ToList())
                 {
@@ -92,6 +98,24 @@ namespace Kudubrowse.Views
                 // The engine can't do extensions here (too old, or it refused): every extension says why.
                 foreach (var e in All.All) Problems[e.Key] = Lang.T("It couldn't be started: {0}", ex.Message);
             }
+        }
+
+        /// <summary>The engine's ids of extensions removed (or replaced by a newer version), to take out of every room.</summary>
+        private static string GonePath => Path.Combine(BrowserLibrary.Folder, "extensions-removed.txt");
+
+        private static HashSet<string> Gone()
+        {
+            try { return new HashSet<string>(File.Exists(GonePath) ? File.ReadAllLines(GonePath).Where(ExtensionList.ValidKey) : Enumerable.Empty<string>()); }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException) { return new HashSet<string>(); }
+        }
+
+        private static void NoteGone(string engineId)
+        {
+            if (engineId == null) return;
+            var gone = Gone();
+            if (!gone.Add(engineId)) return;
+            try { File.WriteAllLines(GonePath, gone); }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException) { }
         }
 
         /// <summary>Puts every room in step now (after a change in the window).</summary>
@@ -187,6 +211,7 @@ namespace Kudubrowse.Views
         {
             var old = All.Find(e.Key);
             if (old != null) e.On = old.On;
+            if (old != null) NoteGone(old.EngineId);
             All.Put(e);
             await InStepEverywhere();
             if (old != null && old.Folder != e.Folder) DeleteFolder(old.Folder);
@@ -204,6 +229,7 @@ namespace Kudubrowse.Views
         public static async Task Remove(AddedExtension e)
         {
             All.Remove(e);
+            NoteGone(e.EngineId);
             Problems.Remove(e.Key);
             await InStepEverywhere();
             DeleteFolder(e.Folder);

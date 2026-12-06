@@ -1510,17 +1510,6 @@ namespace Kudubrowse.Views
                         Expect(await ExtensionsUi.AddFolder(main, source, ask: false) == null, "added from a folder");
                         var ext = ExtensionsUi.All.All.Single();
                         Note("engine " + Web.RuntimeVersion + ", rooms: " + string.Join(", ", BrowserRooms.All.All.Select(r => r.Id)));
-                        if (ext.EngineId == null)
-                        {
-                            // What the engine says, call by call, on the page shown now.
-                            var profile = main.Current.View.CoreWebView2.Profile;
-                            try { Note("list: " + (await profile.GetBrowserExtensionsAsync()).Count); } catch (Exception ex) { Note("list: " + ex.GetType().Name + " " + ex.Message); }
-                            var bare = Path.Combine(ExtensionsUi.Folder, "bare");
-                            Directory.CreateDirectory(bare);
-                            File.WriteAllText(Path.Combine(bare, "manifest.json"), "{\"manifest_version\": 3, \"name\": \"Bare\", \"version\": \"1\"}");
-                            foreach (var place in new[] { bare, ext.Folder, source })
-                                try { Note("add " + place + ": " + (await profile.AddBrowserExtensionAsync(place)).Id); } catch (Exception ex) { Note("add " + place + ": " + ex.GetType().Name + " " + ex.Message); }
-                        }
                         Expect(ext.EngineId != null && ExtensionsUi.ProblemWith(ext) == null, "running in the engine: " + ExtensionsUi.ProblemWith(ext));
                         Note("engine id: " + ext.EngineId);
                         var tab = main.NewTab(server.Url("page.html"), true);
@@ -1582,13 +1571,19 @@ namespace Kudubrowse.Views
                             var refused = await ExtensionsUi.AddFromStore(main, storeId, false, url => Task.FromResult(changed));
                             Expect(refused != null && refused.Contains("signature") && ExtensionsUi.All.Find(storeId).Version == "3.0", "a changed package refused: " + refused);
                             main.CloseTab(t2);
+                            var storeEngineId = fromStore.EngineId;
                             await ExtensionsUi.Remove(fromStore);
+                            var stillThere = await (await BrowserRooms.Hidden(Rooms.DefaultId)).Profile.GetBrowserExtensionsAsync();
+                            Expect(!stillThere.Any(x => x.Id == storeEngineId), "the store extension removed from the engine");
                         }
 
                         var folder = ext.Folder;
+                        var engineId = ext.EngineId;
                         await ExtensionsUi.Remove(ext);
+                        // The engine's own extensions stay; ours are gone.
                         var left = await (await BrowserRooms.Hidden(Rooms.DefaultId)).Profile.GetBrowserExtensionsAsync();
-                        Expect(ExtensionsUi.All.All.Count == 0 && left.Count == 0 && !Directory.Exists(folder), "removed from the list, the engine and the disk");
+                        Note("left in the engine: " + string.Join(", ", left.Select(x => x.Name)));
+                        Expect(ExtensionsUi.All.All.Count == 0 && !left.Any(x => x.Id == engineId) && !Directory.Exists(folder), "removed from the list, the engine and the disk");
                         main.CloseTab(tab);
                     }
                 });
