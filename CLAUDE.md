@@ -111,6 +111,11 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    room chips, each room's answers read from its hidden page's profile (`GetNonDefaultPermissionSettingsAsync`) and
    changed or forgotten with `SetPermissionStateAsync` (Allow/Deny/Default); its rows are added after the window is shown,
    so their texts call `Lang.T`). Opened from Settings and from the shield ("What {site} may use", not in private windows).
+1.12: open on your phone (`Core/QrCode.cs`: the app's own QR maker: UTF-8 bytes, level M, the smallest of the 40 sizes,
+   the mask with the lowest penalty; tested square for square against python-qrcode (every size and mask matched; three
+   kept as SHA-256); `AddressFor`: http/https only; `IsLocalAddress`: the "same Wi-Fi" note. `Views/PhoneCodeWindow.cs`:
+   the code drawn dark on white whatever the theme, copy the address, save it as a PNG (10 pixels a square); from the
+   menu, the tab menu and About). Nothing is sent: the phone reads the address from the screen.
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 

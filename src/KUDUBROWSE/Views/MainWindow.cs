@@ -479,6 +479,8 @@ namespace Kudubrowse.Views
             menu.Items.Add(Item(tab.Muted ? "Unmute tab" : "Mute tab", () => tab.SetMuted(!tab.Muted), "Ctrl+M"));
             if (!IsPrivate && ReadLater.IsWebAddress(tab.Url) && tab.View != null)
                 menu.Items.Add(Item("Save for reading later", async () => await SaveForLater(tab)));
+            if (QrCode.AddressFor(tab.Url) != null)
+                menu.Items.Add(Item("Open on your phone (QR code)...", () => PhoneCodeWindow.Show(this, tab)));
             var site = tab.PageHost.Length > 0 ? Core.Blocking.Domains.Registrable(tab.PageHost) : null;
             if (site != null && !IsPrivate)
             {
@@ -735,6 +737,9 @@ namespace Kudubrowse.Views
             }));
             menu.Items.Add(Item("Screenshot of the whole page...", async () => await SaveScreenshot(), "Ctrl+Shift+S"));
             menu.Items.Add(Item("Save the page as PDF...", async () => await SavePdf()));
+            var phone = Item("Open on your phone (QR code)...", () => PhoneCodeWindow.Show(this, Current));
+            phone.IsEnabled = QrCode.AddressFor(Current?.Url) != null;
+            menu.Items.Add(phone);
             if (!IsPrivate)
             {
                 var later = Item("Save for reading later", async () => await SaveForLater());

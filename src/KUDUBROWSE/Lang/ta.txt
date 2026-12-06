@@ -641,3 +641,16 @@ Forget the answer: the site asks again next time	பதிலை மற: அட�
 The answer couldn't be changed: {0}	பதிலை மாற்ற முடியவில்லை: {0}
 See what each site may use, such as your camera, microphone or location, and change or forget your answer.	உங்கள் கேமரா, மைக்ரோஃபோன் அல்லது இருப்பிடம் போன்றவற்றை ஒவ்வொரு தளமும் பயன்படுத்தலாமா எனப் பார்த்து, உங்கள் பதிலை மாற்றுங்கள் அல்லது மறந்துவிடுங்கள்.
 Settings › Site permissions, or the shield	அமைப்புகள் › தள அனுமதிகள், அல்லது கேடயம்
+Open a page on your phone	ஒரு பக்கத்தை உங்கள் தொலைபேசியில் திறக்கவும்
+Shows the page's address as a QR code: point your phone's camera at it to open the same page there. Nothing is sent anywhere.	பக்கத்தின் முகவரியை QR குறியீடாகக் காட்டும்: அதே பக்கத்தைத் தொலைபேசியில் திறக்க, தொலைபேசியின் கேமராவை அதை நோக்கிக் காட்டுங்கள். எதுவும் எங்கும் அனுப்பப்படுவதில்லை.
+Menu › Open on your phone	மெனு › தொலைபேசியில் திற
+Open on your phone (QR code)...	தொலைபேசியில் திற (QR குறியீடு)...
+Only web pages can be opened on a phone this way.	இந்த முறையில் வலைப் பக்கங்களை மட்டுமே தொலைபேசியில் திறக்க முடியும்.
+Open on your phone · {0}	தொலைபேசியில் திற · {0}
+Open this page on your phone	இந்தப் பக்கத்தை உங்கள் தொலைபேசியில் திறக்கவும்
+This address is too long for a QR code. Copy it and send it to your phone another way.	இந்த முகவரி QR குறியீட்டுக்கு மிக நீளமானது. அதை நகலெடுத்து வேறு வழியில் உங்கள் தொலைபேசிக்கு அனுப்புங்கள்.
+Point your phone's camera at the code, then tap the link it shows.	தொலைபேசியின் கேமராவைக் குறியீட்டை நோக்கிக் காட்டி, தெரியும் இணைப்பைத் தட்டுங்கள்.
+This page is on your own network: your phone can open it only when it's on the same Wi-Fi.	இந்தப் பக்கம் உங்கள் சொந்த நெட்வொர்க்கில் உள்ளது: உங்கள் தொலைபேசி அதே Wi-Fi-இல் இருந்தால் மட்டுமே இதைத் திறக்க முடியும்.
+Save the picture…	படத்தைச் சேமி…
+Save the QR code	QR குறியீட்டைச் சேமி
+The picture couldn't be saved: {0}	படத்தைச் சேமிக்க முடியவில்லை: {0}

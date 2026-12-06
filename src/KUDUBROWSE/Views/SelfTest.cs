@@ -8,6 +8,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using Kudubrowse.Core;
 using Kudubrowse.Core.Passwords;
@@ -1233,6 +1235,65 @@ namespace Kudubrowse.Views
                             w?.Close();
                             await ForgetAll();
                         }
+                    }
+                });
+                await Step("Open on your phone: the page's address as a QR code made on this PC, saved as a picture, in Tamil", async () =>
+                {
+                    using (var server = new TestServer())
+                    {
+                        server.Add("phone.html", "<!doctype html><title>For the phone</title><p>Hello</p>");
+                        var tab = main.NewTab(server.Url("phone.html"), true);
+                        await Wait(() => tab.Title == "For the phone" && !tab.IsLoading, 30, "the page");
+                        var w = PhoneCodeWindow.Show(main, tab);
+                        Pump();
+                        Expect(w != null && w.Code != null, "a code for the page");
+                        Expect(w.Address == QrCode.AddressFor(tab.Url), "the page's own address in it");
+                        Expect(w.ShowsHomeNote, "an address on this PC: the note about the same Wi-Fi");
+                        // The picture shown and the one saved have every square of the code, with the light edge.
+                        bool Same(BitmapSource picture, int scale)
+                        {
+                            var side = picture.PixelWidth;
+                            var pixels = new byte[side * side];
+                            new FormatConvertedBitmap(picture, PixelFormats.Gray8, null, 0).CopyPixels(pixels, side, 0);
+                            if (side != (w.Code.Size + 8) * scale) return false;
+                            for (var y = -4; y < w.Code.Size + 4; y++)
+                                for (var x = -4; x < w.Code.Size + 4; x++)
+                                {
+                                    var dark = x >= 0 && y >= 0 && x < w.Code.Size && y < w.Code.Size && w.Code[x, y];
+                                    var at = ((y + 4) * scale + scale / 2) * side + (x + 4) * scale + scale / 2;
+                                    if ((pixels[at] < 128) != dark) return false;
+                                }
+                            return true;
+                        }
+                        Expect(Same(w.Picture, 1), "the picture shown is the code");
+                        var png = Path.Combine(_temp, "phone.png");
+                        PhoneCodeWindow.SavePng(w.Code, png);
+                        using (var file = File.OpenRead(png))
+                            Expect(Same(BitmapDecoder.Create(file, BitmapCreateOptions.None, BitmapCacheOption.OnLoad).Frames[0], 10), "the saved picture is the code, 10 pixels a square");
+                        Screenshots.One(w, "Open on your phone");
+                        w.Close();
+                        main.CloseTab(tab);
+                    }
+                    var far = new PhoneCodeWindow(main, "Example", "https://example.com/" + new string('a', 2400));
+                    Expect(far.Code == null && far.Picture == null, "an address too long for a QR code");
+                    var online = new PhoneCodeWindow(main, "Example", "https://example.com/news");
+                    Expect(online.Code != null && !online.ShowsHomeNote, "a site on the internet: no note");
+                    LangUi.Use("ta");
+                    try
+                    {
+                        var ta = new PhoneCodeWindow(main, "Example", "https://example.com/news");
+                        OffScreen(ta);
+                        ta.Show();
+                        Pump();
+                        var texts = LangTexts(ta);
+                        Expect(!texts.Contains("Open this page on your phone") && !texts.Contains("Copy the address"), "in Tamil: " + string.Join(" | ", texts.Take(8)));
+                        Expect(texts.Contains("Example") && texts.Contains("https://example.com/news"), "the page's name and address as they are");
+                        Screenshots.One(ta, "Open on your phone in ta");
+                        ta.Close();
+                    }
+                    finally
+                    {
+                        LangUi.Use("en");
                     }
                 });
                 await Step("About KUDUBROWSE: who made it, updates, and everything it can do in one window", () =>

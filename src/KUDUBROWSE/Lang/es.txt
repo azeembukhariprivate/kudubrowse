@@ -641,3 +641,16 @@ Forget the answer: the site asks again next time	Olvidar la respuesta: el sitio 
 The answer couldn't be changed: {0}	No se pudo cambiar la respuesta: {0}
 See what each site may use, such as your camera, microphone or location, and change or forget your answer.	Mira qué puede usar cada sitio, como tu cámara, micrófono o ubicación, y cambia u olvida tu respuesta.
 Settings › Site permissions, or the shield	Ajustes › Permisos de sitios, o el escudo
+Open a page on your phone	Abrir una página en tu móvil
+Shows the page's address as a QR code: point your phone's camera at it to open the same page there. Nothing is sent anywhere.	Muestra la dirección de la página como un código QR: apunta la cámara del móvil hacia él para abrir allí la misma página. No se envía nada a ningún sitio.
+Menu › Open on your phone	Menú › Abrir en tu móvil
+Open on your phone (QR code)...	Abrir en tu móvil (código QR)...
+Only web pages can be opened on a phone this way.	Solo las páginas web se pueden abrir en un móvil de esta forma.
+Open on your phone · {0}	Abrir en tu móvil · {0}
+Open this page on your phone	Abre esta página en tu móvil
+This address is too long for a QR code. Copy it and send it to your phone another way.	Esta dirección es demasiado larga para un código QR. Cópiala y envíala a tu móvil de otra forma.
+Point your phone's camera at the code, then tap the link it shows.	Apunta la cámara del móvil hacia el código y toca el enlace que aparece.
+This page is on your own network: your phone can open it only when it's on the same Wi-Fi.	Esta página está en tu propia red: el móvil solo puede abrirla si está en la misma Wi-Fi.
+Save the picture…	Guardar la imagen…
+Save the QR code	Guardar el código QR
+The picture couldn't be saved: {0}	No se pudo guardar la imagen: {0}

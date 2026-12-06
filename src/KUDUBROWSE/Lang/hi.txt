@@ -641,3 +641,16 @@ Forget the answer: the site asks again next time	जवाब भूल जा�
 The answer couldn't be changed: {0}	जवाब बदला नहीं जा सका: {0}
 See what each site may use, such as your camera, microphone or location, and change or forget your answer.	देखें कि हर साइट क्या इस्तेमाल कर सकती है, जैसे आपका कैमरा, माइक्रोफ़ोन या जगह, और अपना जवाब बदलें या भूल जाएँ।
 Settings › Site permissions, or the shield	सेटिंग्स › साइट की अनुमतियाँ, या शील्ड
+Open a page on your phone	कोई पेज अपने फ़ोन पर खोलें
+Shows the page's address as a QR code: point your phone's camera at it to open the same page there. Nothing is sent anywhere.	पेज का पता QR कोड के रूप में दिखाता है: वही पेज फ़ोन पर खोलने के लिए फ़ोन का कैमरा उसकी ओर करें। कुछ भी कहीं नहीं भेजा जाता।
+Menu › Open on your phone	मेनू › फ़ोन पर खोलें
+Open on your phone (QR code)...	फ़ोन पर खोलें (QR कोड)...
+Only web pages can be opened on a phone this way.	इस तरह फ़ोन पर सिर्फ़ वेब पेज खोले जा सकते हैं।
+Open on your phone · {0}	फ़ोन पर खोलें · {0}
+Open this page on your phone	यह पेज अपने फ़ोन पर खोलें
+This address is too long for a QR code. Copy it and send it to your phone another way.	यह पता QR कोड के लिए बहुत लंबा है। इसे कॉपी करके किसी और तरीके से अपने फ़ोन पर भेजें।
+Point your phone's camera at the code, then tap the link it shows.	फ़ोन का कैमरा कोड की ओर करें, फिर दिखने वाले लिंक पर टैप करें।
+This page is on your own network: your phone can open it only when it's on the same Wi-Fi.	यह पेज आपके अपने नेटवर्क पर है: आपका फ़ोन इसे तभी खोल सकता है जब वह उसी Wi-Fi पर हो।
+Save the picture…	तस्वीर सेव करें…
+Save the QR code	QR कोड सेव करें
+The picture couldn't be saved: {0}	तस्वीर सेव नहीं हो सकी: {0}
