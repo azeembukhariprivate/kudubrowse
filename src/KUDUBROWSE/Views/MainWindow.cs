@@ -251,6 +251,8 @@ namespace Kudubrowse.Views
             Closed += async (s, e) =>
             {
                 if (Open.Count != 0 || SelfTest.Running) return;
+                // Bookmarks and passwords changed in the last few seconds go to the other PCs first.
+                await Syncing.Closing();
                 // Clear when closing: the sites' cookies and history are forgotten before the browser ends
                 // (anything left is finished at the next start).
                 if (Forgetting.IsOn) await Forgetting.Run(_closingAddresses);

@@ -226,6 +226,14 @@ namespace Kudubrowse.Core.Passwords
             if (_never.Remove(origin)) Save();
         }
 
+        /// <summary>Puts in the logins and sites synced from other PCs (Core/FolderSync.cs) in place of these.</summary>
+        public void ReplaceAll(IEnumerable<Login> logins, IEnumerable<string> never)
+        {
+            _logins = logins.ToList();
+            _never = never.ToList();
+            Save();
+        }
+
         /// <summary>Adds logins brought from elsewhere (a Chrome export). Same site and name: the password is updated. Returns how many were new or changed.</summary>
         public int Merge(IEnumerable<(string Url, string Username, string Password)> items)
         {

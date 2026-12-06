@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	Aún 
 In the {0} room	En la sala {0}
 Remove the app and its shortcuts (your logins on the site stay)	Quitar la aplicación y sus accesos directos (tus inicios de sesión en el sitio se mantienen)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	¿Quitar {0}? Su ventana y sus accesos directos desaparecen; tus inicios de sesión en el sitio se mantienen.
+The same bookmarks and passwords on your other PCs	Los mismos marcadores y contraseñas en tus otros PC
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	Una copia cifrada en una carpeta que comparten tus PC, como OneDrive, cerrada con una contraseña de sincronización que solo tú sabes. Sin cuenta.
+Settings › Your other PCs	Configuración › Tus otros PC
+Your other PCs	Tus otros PC
+Choose a folder that's there.	Elige una carpeta que exista.
+Choose a folder outside KUDUBROWSE's own.	Elige una carpeta fuera de la de KUDUBROWSE.
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	No se puede leer la copia de sincronización de esta carpeta. Puede que aún esté bajando de internet: inténtalo de nuevo en un minuto.
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	Esa no es la contraseña de sincronización con la que se cerró esta copia. Escribe la que elegiste en tu otro PC.
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	La copia de la carpeta de sincronización se cerró con otra contraseña de sincronización, así que se deja como está. Vuelve a configurar la sincronización con esa contraseña.
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	No se puede leer la copia de la carpeta de sincronización: no está completa. Se deja como está; se intentará sincronizar más tarde.
+The sync folder can't be reached right now. Syncing tries again later.	No se puede llegar a la carpeta de sincronización ahora. Se intentará sincronizar más tarde.
+Sync with your other PCs · {0}	Sincronizar con tus otros PC · {0}
+Same bookmarks and passwords on your other PCs	Los mismos marcadores y contraseñas en tus otros PC
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	Se guarda una copia cifrada en una carpeta que comparten tus PC, como OneDrive o Google Drive. Cada PC que use la misma carpeta y contraseña de sincronización tiene los mismos marcadores y contraseñas. No hay cuenta y el navegador no envía nada a ningún sitio: la propia app de la carpeta lleva la copia.
+Shared folder	Carpeta compartida
+Choose...	Elegir...
+Which folder do your PCs share?	¿Qué carpeta comparten tus PC?
+Sync password	Contraseña de sincronización
+The same again	La misma otra vez
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	No es tu contraseña de Windows y nunca se guarda: escribe la misma en cada PC. Si se olvida, la copia no se puede abrir, pero lo que hay en cada PC se queda. Unas cuantas palabras juntas, como "orange kite river 42", son fáciles de recordar y difíciles de adivinar.
+Start syncing	Empezar a sincronizar
+No folder chosen yet.	Aún no se ha elegido carpeta.
+Choose the folder your PCs share.	Elige la carpeta que comparten tus PC.
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	Aquí hay una copia de sincronización, pero aún no se puede leer. Puede que aún esté bajando de internet.
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	Aquí hay una copia de sincronización de otro PC. Escribe la contraseña de sincronización que elegiste allí; tus marcadores y contraseñas se añaden a ella.
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	Aún no hay copia de sincronización aquí: se hará una con lo que tiene este PC. Elige una contraseña de sincronización; la escribirás en cada PC.
+Use at least {0} letters for the sync password.	Usa al menos {0} letras para la contraseña de sincronización.
+That sync password is easy to guess. Try a few words together, with a number.	Esa contraseña de sincronización es fácil de adivinar. Prueba unas cuantas palabras juntas, con un número.
+The two sync passwords aren't the same.	Las dos contraseñas de sincronización no son iguales.
+Copy your saved passwords, encrypted, into the sync folder	Copiar tus contraseñas guardadas, cifradas, en la carpeta de sincronización
+Syncing wasn't started.	No se empezó a sincronizar.
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	Guarda una copia cifrada en una carpeta que comparten tus PC, como OneDrive o Google Drive, y tendrás los mismos marcadores y contraseñas en todos. Sin cuenta.
+Set up syncing...	Configurar la sincronización...
+Syncing through {0}	Sincronizando a través de {0}
+Not synced yet.	Aún no se ha sincronizado.
+Last synced {0}.	Última sincronización: {0}.
+Sync now	Sincronizar ahora
+Stop syncing	Dejar de sincronizar
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	¿Dejar de sincronizar en este PC? Sus marcadores y contraseñas se quedan, y también la copia de la carpeta para tus otros PC.

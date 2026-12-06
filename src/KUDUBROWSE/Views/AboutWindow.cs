@@ -102,6 +102,8 @@ namespace Kudubrowse.Views
             new Feature("IconFile", "Save a page as PDF", "Keeps a page as a PDF file, with its links.", "Menu › Save the page as PDF", async m => await m.SavePdf()),
             new Feature("IconLink", "Open a page on your phone", "Shows the page's address as a QR code: point your phone's camera at it to open the same page there. Nothing is sent anywhere.",
                 "Menu › Open on your phone", m => PhoneCodeWindow.Show(m, m.Current)),
+            new Feature("IconSync", "The same bookmarks and passwords on your other PCs", "An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.",
+                "Settings › Your other PCs", m => SyncWindow.Show(m)),
             new Feature("IconExternal", "Sites as apps", "Keep a site like WhatsApp or Gmail in a window of its own, with its own button on the taskbar and a shortcut in the Start menu.",
                 "Menu › Make this site an app", m => SiteAppsWindow.Show(m)),
             new Feature("IconSound", "Mute a tab", "A speaker shows on tabs playing sound: click it to mute that tab, or always mute a noisy site.", "Ctrl+M, or right-click a tab",

@@ -126,6 +126,15 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    also handed over to the running copy): no tab strip, a read-only address, its own menu; `NewTab` and pop-ups go to
    `ForBrowsing()`; never in the saved tabs or closed tabs; `_sessionLoaded` keeps last time's tabs from being saved over
    when the browser was started as an app (its first browser window brings them back).
+1.14: the same bookmarks and passwords on other PCs (`Core/FolderSync.cs`: one copy, "KUDUBROWSE sync.kbsync", in a folder
+   the PCs share; `SyncKey`: PBKDF2-SHA256 (600,000 rounds, kept in the header; fewer than 100,000 refused) gives an
+   AES-256 key and an HMAC-SHA256 key; `SyncFile.Open` checks every byte before decrypting; `SyncMerge`: three-way with
+   the data at the last sync (bookmarks keyed by address or folder path, logins by site and user name, both changed:
+   the later `Changed`; nothing removed when joining); `FolderSync.Run` also merges and removes the copies a cloud drive
+   makes when two PCs write at once, and never writes over a copy it can't open). `Views/Syncing.cs`: the keys and the
+   last sync's data kept with DPAPI (sync-keys.dat, sync-last.dat), never the sync password; syncs at start, 15 s after
+   a change, when the copy changes (FileSystemWatcher), every 5 minutes and at closing; a change made during a sync is
+   merged by the next one. `SyncWindow` sets it up (asks Windows first); Settings › Your other PCs.
 
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 

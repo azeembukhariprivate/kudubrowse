@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	अ�
 In the {0} room	{0} कमरे में
 Remove the app and its shortcuts (your logins on the site stay)	ऐप और उसके शॉर्टकट हटाएँ (साइट पर आपके लॉगिन बने रहेंगे)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	{0} हटाएँ? उसकी विंडो और शॉर्टकट हट जाएँगे; साइट पर आपके लॉगिन बने रहेंगे।
+The same bookmarks and passwords on your other PCs	आपके दूसरे पीसी पर भी वही बुकमार्क और पासवर्ड
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	आपके पीसी जिस फ़ोल्डर को साझा करते हैं (जैसे OneDrive), उसमें एक एन्क्रिप्ट की गई कॉपी, ऐसे सिंक पासवर्ड से बंद जिसे सिर्फ़ आप जानते हैं। कोई खाता नहीं।
+Settings › Your other PCs	सेटिंग्स › आपके दूसरे पीसी
+Your other PCs	आपके दूसरे पीसी
+Choose a folder that's there.	ऐसा फ़ोल्डर चुनें जो मौजूद हो।
+Choose a folder outside KUDUBROWSE's own.	KUDUBROWSE के अपने फ़ोल्डर के बाहर का फ़ोल्डर चुनें।
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	इस फ़ोल्डर की सिंक कॉपी पढ़ी नहीं जा सकती। हो सकता है वह अभी इंटरनेट से आ रही हो: एक मिनट बाद फिर कोशिश करें।
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	यह वह सिंक पासवर्ड नहीं है जिससे यह कॉपी बंद की गई थी। वही टाइप करें जो आपने दूसरे पीसी पर चुना था।
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	सिंक फ़ोल्डर की कॉपी किसी दूसरे सिंक पासवर्ड से बंद है, इसलिए उसे जैसा है वैसा छोड़ दिया गया। उस पासवर्ड से सिंक फिर से सेट करें।
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	सिंक फ़ोल्डर की कॉपी पढ़ी नहीं जा सकती: वह पूरी नहीं है। उसे जैसा है वैसा छोड़ दिया गया; सिंक बाद में फिर कोशिश करेगा।
+The sync folder can't be reached right now. Syncing tries again later.	सिंक फ़ोल्डर तक अभी पहुँचा नहीं जा सकता। सिंक बाद में फिर कोशिश करेगा।
+Sync with your other PCs · {0}	अपने दूसरे पीसी के साथ सिंक करें · {0}
+Same bookmarks and passwords on your other PCs	दूसरे पीसी पर भी वही बुकमार्क और पासवर्ड
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	आपके पीसी जिस फ़ोल्डर को साझा करते हैं (जैसे OneDrive या Google Drive), उसमें एक एन्क्रिप्ट की गई कॉपी रखी जाती है। जो भी पीसी वही फ़ोल्डर और सिंक पासवर्ड इस्तेमाल करता है, उसे वही बुकमार्क और पासवर्ड मिलते हैं। कोई खाता नहीं, और ब्राउज़र कहीं कुछ नहीं भेजता: फ़ोल्डर का अपना ऐप कॉपी ले जाता है।
+Shared folder	साझा फ़ोल्डर
+Choose...	चुनें...
+Which folder do your PCs share?	आपके पीसी कौन सा फ़ोल्डर साझा करते हैं?
+Sync password	सिंक पासवर्ड
+The same again	वही फिर से
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	यह आपका Windows पासवर्ड नहीं है, और इसे कभी रखा नहीं जाता: हर पीसी पर यही टाइप करें। भूल जाने पर कॉपी खुल नहीं सकती, पर हर पीसी पर जो है वह रहता है। "orange kite river 42" जैसे कुछ शब्द एक साथ याद रखने में आसान और अंदाज़ा लगाने में मुश्किल होते हैं।
+Start syncing	सिंक शुरू करें
+No folder chosen yet.	अभी कोई फ़ोल्डर नहीं चुना गया।
+Choose the folder your PCs share.	वह फ़ोल्डर चुनें जिसे आपके पीसी साझा करते हैं।
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	यहाँ एक सिंक कॉपी है पर अभी पढ़ी नहीं जा सकती। हो सकता है वह अभी इंटरनेट से आ रही हो।
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	यहाँ दूसरे पीसी की सिंक कॉपी है। वहाँ चुना गया सिंक पासवर्ड टाइप करें; आपके बुकमार्क और पासवर्ड उसमें जोड़ दिए जाएँगे।
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	यहाँ अभी कोई सिंक कॉपी नहीं: इस पीसी पर जो है उससे एक बनाई जाएगी। एक सिंक पासवर्ड चुनें; आप इसे हर पीसी पर टाइप करेंगे।
+Use at least {0} letters for the sync password.	सिंक पासवर्ड में कम से कम {0} अक्षर रखें।
+That sync password is easy to guess. Try a few words together, with a number.	उस सिंक पासवर्ड का अंदाज़ा लगाना आसान है। एक नंबर के साथ कुछ शब्द एक साथ आज़माएँ।
+The two sync passwords aren't the same.	दोनों सिंक पासवर्ड एक जैसे नहीं हैं।
+Copy your saved passwords, encrypted, into the sync folder	अपने सहेजे गए पासवर्ड एन्क्रिप्ट करके सिंक फ़ोल्डर में कॉपी करें
+Syncing wasn't started.	सिंक शुरू नहीं हुआ।
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	आपके पीसी जिस फ़ोल्डर को साझा करते हैं (जैसे OneDrive या Google Drive), उसमें एक एन्क्रिप्ट की गई कॉपी रखें, और हर पीसी पर वही बुकमार्क और पासवर्ड होंगे। खाते की ज़रूरत नहीं।
+Set up syncing...	सिंक सेट करें...
+Syncing through {0}	{0} के ज़रिए सिंक हो रहा है
+Not synced yet.	अभी सिंक नहीं हुआ।
+Last synced {0}.	आख़िरी सिंक {0}।
+Sync now	अभी सिंक करें
+Stop syncing	सिंक बंद करें
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	इस पीसी पर सिंक बंद करें? इसके बुकमार्क और पासवर्ड रहेंगे, और आपके दूसरे पीसी के लिए फ़ोल्डर की कॉपी भी।

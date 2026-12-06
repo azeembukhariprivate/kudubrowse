@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	Pas e
 In the {0} room	Dans la pièce {0}
 Remove the app and its shortcuts (your logins on the site stay)	Supprimer l'application et ses raccourcis (vos connexions au site restent)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	Supprimer {0} ? Sa fenêtre et ses raccourcis disparaissent ; vos connexions au site restent.
+The same bookmarks and passwords on your other PCs	Les mêmes favoris et mots de passe sur vos autres PC
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	Une copie chiffrée dans un dossier que vos PC partagent, comme OneDrive, verrouillée par un mot de passe de synchronisation que vous seul connaissez. Sans compte.
+Settings › Your other PCs	Paramètres › Vos autres PC
+Your other PCs	Vos autres PC
+Choose a folder that's there.	Choisissez un dossier qui existe.
+Choose a folder outside KUDUBROWSE's own.	Choisissez un dossier en dehors de celui de KUDUBROWSE.
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	La copie de synchronisation de ce dossier ne peut pas être lue. Elle est peut-être encore en train d'arriver d'internet : réessayez dans une minute.
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	Ce n'est pas le mot de passe de synchronisation qui a verrouillé cette copie. Tapez celui que vous avez choisi sur votre autre PC.
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	La copie du dossier de synchronisation a été verrouillée avec un autre mot de passe de synchronisation, elle est donc laissée telle quelle. Configurez à nouveau la synchronisation avec ce mot de passe.
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	La copie du dossier de synchronisation ne peut pas être lue : elle n'est pas complète. Elle est laissée telle quelle ; la synchronisation réessaiera plus tard.
+The sync folder can't be reached right now. Syncing tries again later.	Le dossier de synchronisation est inaccessible pour le moment. La synchronisation réessaiera plus tard.
+Sync with your other PCs · {0}	Synchroniser avec vos autres PC · {0}
+Same bookmarks and passwords on your other PCs	Les mêmes favoris et mots de passe sur vos autres PC
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	Une copie chiffrée est gardée dans un dossier que vos PC partagent, comme OneDrive ou Google Drive. Chaque PC qui utilise le même dossier et le même mot de passe de synchronisation a les mêmes favoris et mots de passe. Pas de compte, et le navigateur n'envoie rien nulle part : c'est l'application du dossier qui transporte la copie.
+Shared folder	Dossier partagé
+Choose...	Choisir...
+Which folder do your PCs share?	Quel dossier vos PC partagent-ils ?
+Sync password	Mot de passe de synchronisation
+The same again	Le même à nouveau
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	Ce n'est pas votre mot de passe Windows, et il n'est jamais gardé : tapez le même sur chaque PC. S'il est oublié, la copie ne peut pas être ouverte, mais ce qui est sur chaque PC reste. Quelques mots ensemble, comme « orange kite river 42 », sont faciles à retenir et difficiles à deviner.
+Start syncing	Commencer la synchronisation
+No folder chosen yet.	Aucun dossier choisi pour l'instant.
+Choose the folder your PCs share.	Choisissez le dossier que vos PC partagent.
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	Une copie de synchronisation est ici mais ne peut pas encore être lue. Elle est peut-être encore en train d'arriver d'internet.
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	Une copie de synchronisation d'un autre PC est ici. Tapez le mot de passe de synchronisation choisi là-bas ; vos favoris et mots de passe y sont ajoutés.
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	Pas encore de copie de synchronisation ici : une copie est faite avec ce que ce PC contient. Choisissez un mot de passe de synchronisation ; vous le taperez sur chaque PC.
+Use at least {0} letters for the sync password.	Utilisez au moins {0} lettres pour le mot de passe de synchronisation.
+That sync password is easy to guess. Try a few words together, with a number.	Ce mot de passe de synchronisation est facile à deviner. Essayez quelques mots ensemble, avec un nombre.
+The two sync passwords aren't the same.	Les deux mots de passe de synchronisation ne sont pas identiques.
+Copy your saved passwords, encrypted, into the sync folder	Copier vos mots de passe enregistrés, chiffrés, dans le dossier de synchronisation
+Syncing wasn't started.	La synchronisation n'a pas été lancée.
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	Gardez une copie chiffrée dans un dossier que vos PC partagent, comme OneDrive ou Google Drive, et chacun aura les mêmes favoris et mots de passe. Aucun compte nécessaire.
+Set up syncing...	Configurer la synchronisation...
+Syncing through {0}	Synchronisation via {0}
+Not synced yet.	Pas encore synchronisé.
+Last synced {0}.	Dernière synchronisation : {0}.
+Sync now	Synchroniser maintenant
+Stop syncing	Arrêter la synchronisation
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	Arrêter la synchronisation sur ce PC ? Ses favoris et mots de passe restent, ainsi que la copie dans le dossier pour vos autres PC.

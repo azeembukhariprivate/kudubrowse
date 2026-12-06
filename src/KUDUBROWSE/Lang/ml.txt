@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	ഇ�
 In the {0} room	{0} മുറിയിൽ
 Remove the app and its shortcuts (your logins on the site stay)	ആപ്പും അതിന്റെ ഷോർട്ട്കട്ടുകളും നീക്കം ചെയ്യുക (സൈറ്റിലെ നിങ്ങളുടെ ലോഗിനുകൾ നിലനിൽക്കും)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	{0} നീക്കം ചെയ്യണോ? അതിന്റെ വിൻഡോയും ഷോർട്ട്കട്ടുകളും പോകും; സൈറ്റിലെ നിങ്ങളുടെ ലോഗിനുകൾ നിലനിൽക്കും.
+The same bookmarks and passwords on your other PCs	നിങ്ങളുടെ മറ്റ് പിസികളിലും ഇതേ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	നിങ്ങളുടെ പിസികൾ പങ്കിടുന്ന ഒരു ഫോൾഡറിൽ (OneDrive പോലെ) എൻക്രിപ്റ്റ് ചെയ്ത ഒരു പകർപ്പ്, നിങ്ങൾക്ക് മാത്രം അറിയാവുന്ന സിങ്ക് പാസ്‌വേഡ് കൊണ്ട് പൂട്ടിയത്. അക്കൗണ്ട് വേണ്ട.
+Settings › Your other PCs	ക്രമീകരണങ്ങൾ › നിങ്ങളുടെ മറ്റ് പിസികൾ
+Your other PCs	നിങ്ങളുടെ മറ്റ് പിസികൾ
+Choose a folder that's there.	നിലവിലുള്ള ഒരു ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+Choose a folder outside KUDUBROWSE's own.	KUDUBROWSE-ന്റെ സ്വന്തം ഫോൾഡറിന് പുറത്തുള്ള ഒരു ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	ഈ ഫോൾഡറിലെ സിങ്ക് പകർപ്പ് വായിക്കാനാകുന്നില്ല. അത് ഇപ്പോഴും ഇന്റർനെറ്റിൽ നിന്ന് വരുന്നുണ്ടാകാം: ഒരു മിനിറ്റ് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	ഈ പകർപ്പ് പൂട്ടിയ സിങ്ക് പാസ്‌വേഡ് അതല്ല. മറ്റേ പിസിയിൽ നിങ്ങൾ തിരഞ്ഞെടുത്തത് ടൈപ്പ് ചെയ്യുക.
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	സിങ്ക് ഫോൾഡറിലെ പകർപ്പ് മറ്റൊരു സിങ്ക് പാസ്‌വേഡ് കൊണ്ട് പൂട്ടിയതാണ്, അതിനാൽ അത് അതേപടി വിട്ടു. ആ പാസ്‌വേഡ് ഉപയോഗിച്ച് സിങ്ക് വീണ്ടും സജ്ജമാക്കുക.
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	സിങ്ക് ഫോൾഡറിലെ പകർപ്പ് വായിക്കാനാകുന്നില്ല: അത് പൂർണ്ണമല്ല. അത് അതേപടി വിട്ടു; പിന്നീട് വീണ്ടും സിങ്ക് ചെയ്യാൻ ശ്രമിക്കും.
+The sync folder can't be reached right now. Syncing tries again later.	സിങ്ക് ഫോൾഡറിൽ ഇപ്പോൾ എത്താനാകുന്നില്ല. പിന്നീട് വീണ്ടും സിങ്ക് ചെയ്യാൻ ശ്രമിക്കും.
+Sync with your other PCs · {0}	നിങ്ങളുടെ മറ്റ് പിസികളുമായി സിങ്ക് ചെയ്യുക · {0}
+Same bookmarks and passwords on your other PCs	മറ്റ് പിസികളിലും ഇതേ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	നിങ്ങളുടെ പിസികൾ പങ്കിടുന്ന ഒരു ഫോൾഡറിൽ (OneDrive അല്ലെങ്കിൽ Google Drive പോലെ) എൻക്രിപ്റ്റ് ചെയ്ത ഒരു പകർപ്പ് സൂക്ഷിക്കുന്നു. ഒരേ ഫോൾഡറും സിങ്ക് പാസ്‌വേഡും ഉപയോഗിക്കുന്ന ഓരോ പിസിക്കും ഒരേ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും കിട്ടും. അക്കൗണ്ട് ഇല്ല, ബ്രൗസർ ഒന്നും എവിടേക്കും അയയ്ക്കുന്നില്ല: ഫോൾഡറിന്റെ സ്വന്തം ആപ്പാണ് പകർപ്പ് കൊണ്ടുപോകുന്നത്.
+Shared folder	പങ്കിട്ട ഫോൾഡർ
+Choose...	തിരഞ്ഞെടുക്കുക...
+Which folder do your PCs share?	നിങ്ങളുടെ പിസികൾ ഏത് ഫോൾഡറാണ് പങ്കിടുന്നത്?
+Sync password	സിങ്ക് പാസ്‌വേഡ്
+The same again	അതുതന്നെ വീണ്ടും
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	ഇത് നിങ്ങളുടെ Windows പാസ്‌വേഡ് അല്ല, ഇത് ഒരിക്കലും സൂക്ഷിക്കുന്നില്ല: ഓരോ പിസിയിലും ഇതുതന്നെ ടൈപ്പ് ചെയ്യുക. മറന്നുപോയാൽ പകർപ്പ് തുറക്കാനാകില്ല, പക്ഷേ ഓരോ പിസിയിലുള്ളതും അവിടെത്തന്നെ ഉണ്ടാകും. "orange kite river 42" പോലെ കുറച്ച് വാക്കുകൾ ഒരുമിച്ച് ഓർക്കാൻ എളുപ്പവും ഊഹിക്കാൻ പ്രയാസവുമാണ്.
+Start syncing	സിങ്ക് തുടങ്ങുക
+No folder chosen yet.	ഇതുവരെ ഫോൾഡർ തിരഞ്ഞെടുത്തിട്ടില്ല.
+Choose the folder your PCs share.	നിങ്ങളുടെ പിസികൾ പങ്കിടുന്ന ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	ഇവിടെ ഒരു സിങ്ക് പകർപ്പ് ഉണ്ട്, പക്ഷേ ഇതുവരെ വായിക്കാനാകുന്നില്ല. അത് ഇപ്പോഴും ഇന്റർനെറ്റിൽ നിന്ന് വരുന്നുണ്ടാകാം.
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	മറ്റൊരു പിസിയിൽ നിന്നുള്ള സിങ്ക് പകർപ്പ് ഇവിടെയുണ്ട്. അവിടെ നിങ്ങൾ തിരഞ്ഞെടുത്ത സിങ്ക് പാസ്‌വേഡ് ടൈപ്പ് ചെയ്യുക; നിങ്ങളുടെ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും അതിൽ ചേർക്കും.
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	ഇവിടെ ഇതുവരെ സിങ്ക് പകർപ്പ് ഇല്ല: ഈ പിസിയിലുള്ളത് കൊണ്ട് ഒന്ന് ഉണ്ടാക്കും. ഒരു സിങ്ക് പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക; ഓരോ പിസിയിലും നിങ്ങൾ അത് ടൈപ്പ് ചെയ്യും.
+Use at least {0} letters for the sync password.	സിങ്ക് പാസ്‌വേഡിന് കുറഞ്ഞത് {0} അക്ഷരങ്ങൾ ഉപയോഗിക്കുക.
+That sync password is easy to guess. Try a few words together, with a number.	ആ സിങ്ക് പാസ്‌വേഡ് ഊഹിക്കാൻ എളുപ്പമാണ്. ഒരു നമ്പറിനൊപ്പം കുറച്ച് വാക്കുകൾ ഒരുമിച്ച് ശ്രമിക്കുക.
+The two sync passwords aren't the same.	രണ്ട് സിങ്ക് പാസ്‌വേഡുകളും ഒന്നല്ല.
+Copy your saved passwords, encrypted, into the sync folder	സേവ് ചെയ്ത പാസ്‌വേഡുകൾ എൻക്രിപ്റ്റ് ചെയ്ത് സിങ്ക് ഫോൾഡറിലേക്ക് പകർത്തുക
+Syncing wasn't started.	സിങ്ക് തുടങ്ങിയില്ല.
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	നിങ്ങളുടെ പിസികൾ പങ്കിടുന്ന ഒരു ഫോൾഡറിൽ (OneDrive അല്ലെങ്കിൽ Google Drive പോലെ) എൻക്രിപ്റ്റ് ചെയ്ത ഒരു പകർപ്പ് സൂക്ഷിക്കുക, എല്ലാത്തിലും ഒരേ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും ഉണ്ടാകും. അക്കൗണ്ട് വേണ്ട.
+Set up syncing...	സിങ്ക് സജ്ജമാക്കുക...
+Syncing through {0}	{0} വഴി സിങ്ക് ചെയ്യുന്നു
+Not synced yet.	ഇതുവരെ സിങ്ക് ചെയ്തിട്ടില്ല.
+Last synced {0}.	അവസാനം സിങ്ക് ചെയ്തത് {0}.
+Sync now	ഇപ്പോൾ സിങ്ക് ചെയ്യുക
+Stop syncing	സിങ്ക് നിർത്തുക
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	ഈ പിസിയിൽ സിങ്ക് നിർത്തണോ? ഇതിലെ ബുക്ക്മാർക്കുകളും പാസ്‌വേഡുകളും നിലനിൽക്കും, നിങ്ങളുടെ മറ്റ് പിസികൾക്കായി ഫോൾഡറിലെ പകർപ്പും.

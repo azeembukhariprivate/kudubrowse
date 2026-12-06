@@ -188,6 +188,9 @@ namespace Kudubrowse.Views
             managePasswords.Click += (s, e) => PasswordsWindow.Show(Owner);
             root.Children.Add(managePasswords);
 
+            root.Children.Add(Ui.Heading("Your other PCs", 14).Margin(0, 16, 0, 4));
+            root.Children.Add(SyncSettings.Make(this));
+
             root.Children.Add(Ui.Heading("Downloads", 14).Margin(0, 16, 0, 4));
             var folderText = Ui.Text(Downloads.DefaultFolder, 12.5, wrap: true);
             var changeFolder = Ui.Small(Ui.Button("Change...", "IconFolder", "SecondaryButton"));

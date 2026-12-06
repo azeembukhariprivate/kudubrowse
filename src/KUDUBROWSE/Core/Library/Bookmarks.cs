@@ -106,6 +106,15 @@ namespace Kudubrowse.Core.Library
             Changed?.Invoke();
         }
 
+        /// <summary>Puts in the bookmarks synced from other PCs (Core/FolderSync.cs) in place of these.</summary>
+        public void ReplaceAll(Bookmark bar, Bookmark other)
+        {
+            if (bar?.Children == null || other?.Children == null) return;
+            Bar = bar;
+            Other = other;
+            Touch();
+        }
+
         /// <summary>Every bookmark (not folders).</summary>
         public IEnumerable<Bookmark> AllLinks() => Bar.AllLinks().Concat(Other.AllLinks());
 

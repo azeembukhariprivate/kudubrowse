@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	இ�
 In the {0} room	{0} அறையில்
 Remove the app and its shortcuts (your logins on the site stay)	பயன்பாட்டையும் அதன் குறுக்குவழிகளையும் நீக்கு (தளத்தில் உங்கள் உள்நுழைவுகள் அப்படியே இருக்கும்)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	{0} ஐ நீக்கவா? அதன் சாளரமும் குறுக்குவழிகளும் போகும்; தளத்தில் உங்கள் உள்நுழைவுகள் அப்படியே இருக்கும்.
+The same bookmarks and passwords on your other PCs	உங்கள் மற்ற கணினிகளிலும் அதே புக்மார்க்குகளும் கடவுச்சொற்களும்
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	உங்கள் கணினிகள் பகிரும் ஒரு கோப்புறையில் (OneDrive போல) மறையாக்கப்பட்ட ஒரு நகல், உங்களுக்கு மட்டும் தெரிந்த ஒத்திசைவுக் கடவுச்சொல்லால் பூட்டப்பட்டது. கணக்கு இல்லை.
+Settings › Your other PCs	அமைப்புகள் › உங்கள் மற்ற கணினிகள்
+Your other PCs	உங்கள் மற்ற கணினிகள்
+Choose a folder that's there.	இருக்கும் ஒரு கோப்புறையைத் தேர்ந்தெடுங்கள்.
+Choose a folder outside KUDUBROWSE's own.	KUDUBROWSE-இன் சொந்தக் கோப்புறைக்கு வெளியே உள்ள கோப்புறையைத் தேர்ந்தெடுங்கள்.
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	இந்தக் கோப்புறையில் உள்ள ஒத்திசைவு நகலைப் படிக்க முடியவில்லை. அது இன்னும் இணையத்திலிருந்து வந்துகொண்டிருக்கலாம்: ஒரு நிமிடம் கழித்து மீண்டும் முயலுங்கள்.
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	இந்த நகல் பூட்டப்பட்ட ஒத்திசைவுக் கடவுச்சொல் இது அல்ல. உங்கள் மற்ற கணினியில் தேர்ந்தெடுத்ததைத் தட்டச்சு செய்யுங்கள்.
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	ஒத்திசைவுக் கோப்புறையில் உள்ள நகல் வேறொரு ஒத்திசைவுக் கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, அதனால் அப்படியே விடப்பட்டது. அந்தக் கடவுச்சொல்லுடன் ஒத்திசைவை மீண்டும் அமையுங்கள்.
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	ஒத்திசைவுக் கோப்புறையில் உள்ள நகலைப் படிக்க முடியவில்லை: அது முழுமையாக இல்லை. அப்படியே விடப்பட்டது; பின்னர் மீண்டும் ஒத்திசைக்க முயலும்.
+The sync folder can't be reached right now. Syncing tries again later.	ஒத்திசைவுக் கோப்புறையை இப்போது அடைய முடியவில்லை. பின்னர் மீண்டும் ஒத்திசைக்க முயலும்.
+Sync with your other PCs · {0}	உங்கள் மற்ற கணினிகளுடன் ஒத்திசை · {0}
+Same bookmarks and passwords on your other PCs	மற்ற கணினிகளிலும் அதே புக்மார்க்குகளும் கடவுச்சொற்களும்
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	உங்கள் கணினிகள் பகிரும் ஒரு கோப்புறையில் (OneDrive அல்லது Google Drive போல) மறையாக்கப்பட்ட ஒரு நகல் வைக்கப்படுகிறது. அதே கோப்புறையையும் ஒத்திசைவுக் கடவுச்சொல்லையும் பயன்படுத்தும் ஒவ்வொரு கணினிக்கும் அதே புக்மார்க்குகளும் கடவுச்சொற்களும் கிடைக்கும். கணக்கு இல்லை, உலாவி எங்கும் எதையும் அனுப்புவதில்லை: கோப்புறையின் சொந்தச் செயலியே நகலைக் கொண்டு செல்கிறது.
+Shared folder	பகிர்ந்த கோப்புறை
+Choose...	தேர்ந்தெடு...
+Which folder do your PCs share?	உங்கள் கணினிகள் எந்தக் கோப்புறையைப் பகிர்கின்றன?
+Sync password	ஒத்திசைவுக் கடவுச்சொல்
+The same again	அதையே மீண்டும்
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	இது உங்கள் Windows கடவுச்சொல் அல்ல, இது ஒருபோதும் சேமிக்கப்படுவதில்லை: ஒவ்வொரு கணினியிலும் இதையே தட்டச்சு செய்யுங்கள். மறந்துவிட்டால் நகலைத் திறக்க முடியாது, ஆனால் ஒவ்வொரு கணினியிலும் உள்ளவை அப்படியே இருக்கும். "orange kite river 42" போன்ற சில சொற்கள் சேர்ந்து நினைவில் வைக்க எளிதானவை, ஊகிக்கக் கடினமானவை.
+Start syncing	ஒத்திசைவைத் தொடங்கு
+No folder chosen yet.	இன்னும் கோப்புறை தேர்ந்தெடுக்கப்படவில்லை.
+Choose the folder your PCs share.	உங்கள் கணினிகள் பகிரும் கோப்புறையைத் தேர்ந்தெடுங்கள்.
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	இங்கே ஒரு ஒத்திசைவு நகல் உள்ளது, ஆனால் இன்னும் படிக்க முடியவில்லை. அது இன்னும் இணையத்திலிருந்து வந்துகொண்டிருக்கலாம்.
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	மற்றொரு கணினியின் ஒத்திசைவு நகல் இங்கே உள்ளது. அங்கு நீங்கள் தேர்ந்தெடுத்த ஒத்திசைவுக் கடவுச்சொல்லைத் தட்டச்சு செய்யுங்கள்; உங்கள் புக்மார்க்குகளும் கடவுச்சொற்களும் அதில் சேர்க்கப்படும்.
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	இங்கே இன்னும் ஒத்திசைவு நகல் இல்லை: இந்தக் கணினியில் உள்ளவற்றைக் கொண்டு ஒன்று உருவாக்கப்படும். ஒரு ஒத்திசைவுக் கடவுச்சொல்லைத் தேர்ந்தெடுங்கள்; ஒவ்வொரு கணினியிலும் அதைத் தட்டச்சு செய்வீர்கள்.
+Use at least {0} letters for the sync password.	ஒத்திசைவுக் கடவுச்சொல்லுக்குக் குறைந்தது {0} எழுத்துகளைப் பயன்படுத்துங்கள்.
+That sync password is easy to guess. Try a few words together, with a number.	அந்த ஒத்திசைவுக் கடவுச்சொல் ஊகிக்க எளிதானது. ஒரு எண்ணுடன் சில சொற்களைச் சேர்த்து முயலுங்கள்.
+The two sync passwords aren't the same.	இரண்டு ஒத்திசைவுக் கடவுச்சொற்களும் ஒன்றாக இல்லை.
+Copy your saved passwords, encrypted, into the sync folder	சேமித்த கடவுச்சொற்களை மறையாக்கி ஒத்திசைவுக் கோப்புறைக்கு நகலெடு
+Syncing wasn't started.	ஒத்திசைவு தொடங்கப்படவில்லை.
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	உங்கள் கணினிகள் பகிரும் ஒரு கோப்புறையில் (OneDrive அல்லது Google Drive போல) மறையாக்கப்பட்ட ஒரு நகலை வையுங்கள், ஒவ்வொன்றிலும் அதே புக்மார்க்குகளும் கடவுச்சொற்களும் இருக்கும். கணக்கு தேவையில்லை.
+Set up syncing...	ஒத்திசைவை அமை...
+Syncing through {0}	{0} வழியாக ஒத்திசைக்கிறது
+Not synced yet.	இன்னும் ஒத்திசைக்கப்படவில்லை.
+Last synced {0}.	கடைசியாக ஒத்திசைத்தது {0}.
+Sync now	இப்போது ஒத்திசை
+Stop syncing	ஒத்திசைவை நிறுத்து
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	இந்தக் கணினியில் ஒத்திசைவை நிறுத்தவா? இதன் புக்மார்க்குகளும் கடவுச்சொற்களும் இருக்கும், உங்கள் மற்ற கணினிகளுக்காகக் கோப்புறையில் உள்ள நகலும் இருக்கும்.

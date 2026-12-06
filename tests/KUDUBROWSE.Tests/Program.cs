@@ -35,6 +35,7 @@ namespace Kudubrowse.Tests
             SitePermissionTests.Run(Test);
             QrTests.Run(Test);
             SiteAppsTests.Run(Test);
+            FolderSyncTests.Run(Test);
             Console.WriteLine();
             Console.WriteLine($"{_passed} passed, {_failed} failed");
             return _failed == 0 ? 0 : 1;

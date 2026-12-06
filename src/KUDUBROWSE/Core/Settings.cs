@@ -279,5 +279,19 @@ namespace Kudubrowse.Core
             get => GetBool("ForgetPending", false);
             set => SetBool("ForgetPending", value);
         }
+
+        /// <summary>The folder the PCs share for syncing bookmarks and passwords (empty: not syncing).</summary>
+        public static string SyncFolder
+        {
+            get => Get("SyncFolder", string.Empty);
+            set => Set("SyncFolder", value);
+        }
+
+        /// <summary>When the last sync finished (UTC, round-trip text), or empty.</summary>
+        public static string SyncLast
+        {
+            get => Get("SyncLast", string.Empty);
+            set => Set("SyncLast", value);
+        }
     }
 }

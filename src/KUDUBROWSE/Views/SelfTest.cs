@@ -1391,6 +1391,99 @@ namespace Kudubrowse.Views
                         Expect(SiteAppsUi.All.All.Count == 0 && !File.Exists(SiteAppsUi.IconPath(app)) && !Directory.Exists(SiteAppsUi.StartMenuFolder), "removed with its picture, and the empty Start menu folder");
                     }
                 });
+                await Step("Same bookmarks and passwords on other PCs: set up through a folder, another PC's changes come in, this PC's go out, a copy locked with another password left alone", async () =>
+                {
+                    var shared = Path.Combine(_temp, "shared folder");
+                    Directory.CreateDirectory(shared);
+                    var copy = Path.Combine(shared, SyncFile.FileName);
+                    var savedSync = (Settings.SyncFolder, Settings.SyncLast);
+                    try
+                    {
+                        BrowserLibrary.Bookmarks.Add("Sync check", "https://sync.example.com/");
+                        PasswordStore.Vault.Save("https://sync.example.com/login", "sam", "sync-pass-1");
+                        var w = new SyncWindow(main);
+                        OffScreen(w);
+                        w.Show();
+                        w.UseFolder(shared);
+                        Pump();
+                        Expect(!w.Joining && w.Again.IsVisible, "no copy yet: the password is asked twice");
+                        w.Password.Password = "short";
+                        Expect(await w.StartSyncing(true) != null && w.Error.IsVisible, "too short a sync password refused");
+                        w.Password.Password = "orange kite river 42";
+                        w.Again.Password = "orange kite river 43";
+                        Expect(await w.StartSyncing(true) != null, "two different passwords refused");
+                        w.Again.Password = "orange kite river 42";
+                        Pump();
+                        Screenshots.One(w, "Sync with your other PCs");
+                        Expect(await w.StartSyncing(true) == null, "started: " + w.Error.Text);
+                        w.Close();
+                        Expect(Syncing.IsOn && File.Exists(copy) && Syncing.LastSynced != null, "on, with the copy in the folder");
+
+                        // Another PC opens the copy with the same sync password.
+                        var bytes = File.ReadAllBytes(copy);
+                        Expect(Encoding.UTF8.GetString(bytes).IndexOf("sync-pass-1", StringComparison.Ordinal) < 0, "the password isn't readable in the copy");
+                        var header = SyncFile.Header(bytes).Value;
+                        Expect(header.Rounds == SyncKey.DefaultRounds, "made with the full rounds");
+                        var key = SyncKey.Make("orange kite river 42", header.Salt, header.Rounds);
+                        var theirs = SyncFile.Open(bytes, key, out _);
+                        Expect(theirs != null && theirs.Logins.Any(l => l.Password == "sync-pass-1") && theirs.Bar.AllLinks().Any(b => b.Url == "https://sync.example.com/"), "the other PC sees this one's bookmark and login");
+
+                        // ...adds a bookmark and removes the login; this PC gets both.
+                        theirs.Bar.Children.Add(Core.Library.Bookmark.Link("From the laptop", "https://laptop.example.com/"));
+                        theirs.Logins.RemoveAll(l => l.Origin == "https://sync.example.com");
+                        SyncFile.Write(shared, SyncFile.Seal(theirs, key));
+                        var outcome = await Syncing.Sync();
+                        Expect(outcome.Problem == SyncProblem.None && outcome.ChangesHere, "synced");
+                        Expect(BrowserLibrary.Bookmarks.Contains("https://laptop.example.com/"), "the other PC's bookmark is here");
+                        Expect(PasswordStore.Vault.Find("https://sync.example.com", "sam") == null, "the login removed there is gone here");
+
+                        // A bookmark added here goes to the copy.
+                        BrowserLibrary.Bookmarks.Add("From here", "https://here.example.com/");
+                        Expect(Syncing.Pending, "waiting to sync");
+                        await Syncing.Sync();
+                        Expect(!Syncing.Pending && SyncFile.Open(File.ReadAllBytes(copy), key, out _).Bar.AllLinks().Any(b => b.Url == "https://here.example.com/"), "this PC's bookmark is in the copy");
+
+                        var settings = new SettingsWindow(main);
+                        OffScreen(settings);
+                        settings.Show();
+                        Pump();
+                        Expect(LangTexts(settings).Any(t => t.Contains(shared)), "Settings says where it syncs");
+                        settings.Close();
+
+                        LangUi.Use("ta");
+                        try
+                        {
+                            var ta = new SyncWindow(main);
+                            OffScreen(ta);
+                            ta.Show();
+                            Pump();
+                            var texts = LangTexts(ta);
+                            Expect(!texts.Contains("Sync password") && !texts.Contains("Start syncing") && texts.Contains(shared), "in Tamil, the folder as it is: " + string.Join(" | ", texts.Take(8)));
+                            Expect(ta.Joining && !ta.Again.IsVisible, "a copy is there: the password once");
+                            Screenshots.One(ta, "Sync with your other PCs in ta");
+                            ta.Close();
+                        }
+                        finally
+                        {
+                            LangUi.Use("en");
+                        }
+
+                        // A copy locked with another password is never written over.
+                        SyncFile.Write(shared, SyncFile.Seal(new SyncData(), SyncKey.Make("a different sync password", rounds: SyncKey.LeastRounds)));
+                        var before = File.ReadAllBytes(copy);
+                        outcome = await Syncing.Sync();
+                        Expect(outcome.Problem == SyncProblem.OtherPassword && File.ReadAllBytes(copy).SequenceEqual(before), "left as it was");
+                        Expect(BrowserLibrary.Bookmarks.Contains("https://here.example.com/"), "and nothing removed here");
+
+                        Syncing.TurnOff();
+                        Expect(!Syncing.IsOn && File.Exists(copy) && BrowserLibrary.Bookmarks.Contains("https://laptop.example.com/"), "turned off: the bookmarks stay, and the copy for the other PCs");
+                    }
+                    finally
+                    {
+                        if (Syncing.IsOn) Syncing.TurnOff();
+                        (Settings.SyncFolder, Settings.SyncLast) = savedSync;
+                    }
+                });
                 await Step("About KUDUBROWSE: who made it, updates, and everything it can do in one window", () =>
                 {
                     var f = new AboutWindow(main);

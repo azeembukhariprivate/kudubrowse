@@ -676,3 +676,42 @@ No site apps yet. Open a site, then choose Menu › Make this site an app.	لا 
 In the {0} room	في غرفة {0}
 Remove the app and its shortcuts (your logins on the site stay)	أزل التطبيق واختصاراته (تبقى تسجيلات دخولك في الموقع)
 Remove {0}? Its window and shortcuts go; your logins on the site stay.	إزالة {0}؟ ستختفي نافذته واختصاراته؛ وتبقى تسجيلات دخولك في الموقع.
+The same bookmarks and passwords on your other PCs	نفس الإشارات المرجعية وكلمات المرور على أجهزتك الأخرى
+An encrypted copy in a folder your PCs share, such as OneDrive, locked with a sync password only you know. No account.	نسخة مشفرة في مجلد تتشاركه أجهزتك، مثل OneDrive، مقفلة بكلمة مرور مزامنة لا يعرفها غيرك. بلا حساب.
+Settings › Your other PCs	الإعدادات › أجهزتك الأخرى
+Your other PCs	أجهزتك الأخرى
+Choose a folder that's there.	اختر مجلدًا موجودًا.
+Choose a folder outside KUDUBROWSE's own.	اختر مجلدًا خارج مجلد KUDUBROWSE نفسه.
+The sync copy in this folder can't be read. It may still be coming down from the internet: try again in a minute.	لا يمكن قراءة نسخة المزامنة في هذا المجلد. ربما لا تزال تُنزَّل من الإنترنت: حاول مرة أخرى بعد دقيقة.
+That isn't the sync password this copy was locked with. Type the one you chose on your other PC.	ليست هذه كلمة مرور المزامنة التي قُفلت بها هذه النسخة. اكتب التي اخترتها على جهازك الآخر.
+The copy in the sync folder was locked with another sync password, so it's left as it is. Set up syncing again with that password.	النسخة في مجلد المزامنة مقفلة بكلمة مرور مزامنة أخرى، لذا تُركت كما هي. أعد إعداد المزامنة بكلمة المرور تلك.
+The copy in the sync folder can't be read: it isn't whole. It's left as it is; syncing tries again later.	لا يمكن قراءة النسخة في مجلد المزامنة: إنها غير كاملة. تُركت كما هي؛ ستُحاول المزامنة لاحقًا.
+The sync folder can't be reached right now. Syncing tries again later.	لا يمكن الوصول إلى مجلد المزامنة الآن. ستُحاول المزامنة لاحقًا.
+Sync with your other PCs · {0}	المزامنة مع أجهزتك الأخرى · {0}
+Same bookmarks and passwords on your other PCs	نفس الإشارات المرجعية وكلمات المرور على أجهزتك الأخرى
+An encrypted copy is kept in a folder your PCs share, such as OneDrive or Google Drive. Each PC that uses the same folder and sync password gets the same bookmarks and passwords. There's no account, and the browser sends nothing anywhere: the folder's own app carries the copy.	تُحفظ نسخة مشفرة في مجلد تتشاركه أجهزتك، مثل OneDrive أو Google Drive. كل جهاز يستخدم نفس المجلد وكلمة مرور المزامنة يحصل على نفس الإشارات المرجعية وكلمات المرور. لا يوجد حساب، والمتصفح لا يرسل شيئًا إلى أي مكان: تطبيق المجلد نفسه هو الذي ينقل النسخة.
+Shared folder	المجلد المشترك
+Choose...	اختيار...
+Which folder do your PCs share?	أي مجلد تتشاركه أجهزتك؟
+Sync password	كلمة مرور المزامنة
+The same again	نفسها مرة أخرى
+It's not your Windows password, and it's never kept: type the same one on each PC. If it's forgotten the copy can't be opened, but what's on each PC stays. A few words together, like "orange kite river 42", are easy to remember and hard to guess.	ليست كلمة مرور Windows، ولا تُحفظ أبدًا: اكتب نفسها على كل جهاز. إذا نُسيت فلا يمكن فتح النسخة، لكن ما على كل جهاز يبقى. بضع كلمات معًا، مثل "orange kite river 42"، سهلة التذكر وصعبة التخمين.
+Start syncing	بدء المزامنة
+No folder chosen yet.	لم يُختر مجلد بعد.
+Choose the folder your PCs share.	اختر المجلد الذي تتشاركه أجهزتك.
+A sync copy is here but can't be read yet. It may still be coming down from the internet.	توجد هنا نسخة مزامنة لكن لا يمكن قراءتها بعد. ربما لا تزال تُنزَّل من الإنترنت.
+A sync copy from another PC is here. Type the sync password you chose there; your bookmarks and passwords are added to it.	توجد هنا نسخة مزامنة من جهاز آخر. اكتب كلمة مرور المزامنة التي اخترتها هناك؛ ستُضاف إليها إشاراتك المرجعية وكلمات مرورك.
+No sync copy here yet: one is made with what this PC has. Choose a sync password; you'll type it on each PC.	لا توجد نسخة مزامنة هنا بعد: ستُنشأ واحدة مما على هذا الجهاز. اختر كلمة مرور مزامنة؛ ستكتبها على كل جهاز.
+Use at least {0} letters for the sync password.	استخدم {0} حرفًا على الأقل لكلمة مرور المزامنة.
+That sync password is easy to guess. Try a few words together, with a number.	كلمة مرور المزامنة هذه سهلة التخمين. جرّب بضع كلمات معًا مع رقم.
+The two sync passwords aren't the same.	كلمتا مرور المزامنة غير متطابقتين.
+Copy your saved passwords, encrypted, into the sync folder	نسخ كلمات مرورك المحفوظة، مشفرة، إلى مجلد المزامنة
+Syncing wasn't started.	لم تبدأ المزامنة.
+Keep an encrypted copy in a folder your PCs share, such as OneDrive or Google Drive, and the same bookmarks and passwords are on each of them. No account needed.	احفظ نسخة مشفرة في مجلد تتشاركه أجهزتك، مثل OneDrive أو Google Drive، فتكون نفس الإشارات المرجعية وكلمات المرور على كل منها. لا حاجة إلى حساب.
+Set up syncing...	إعداد المزامنة...
+Syncing through {0}	المزامنة عبر {0}
+Not synced yet.	لم تتم المزامنة بعد.
+Last synced {0}.	آخر مزامنة {0}.
+Sync now	المزامنة الآن
+Stop syncing	إيقاف المزامنة
+Stop syncing on this PC? Its bookmarks and passwords stay, and so does the copy in the folder for your other PCs.	إيقاف المزامنة على هذا الجهاز؟ تبقى إشاراته المرجعية وكلمات مروره، وتبقى أيضًا النسخة في المجلد لأجهزتك الأخرى.

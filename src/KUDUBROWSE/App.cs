@@ -98,6 +98,7 @@ namespace Kudubrowse
                     await FinishForgetting();
                     MainWindow = Views.MainWindow.OpenApp(siteApp);
                     Updater.Start();
+                    Syncing.Start();
                     return;
                 }
                 var main = new MainWindow();
@@ -112,6 +113,8 @@ namespace Kudubrowse
                 var updated = Updater.UpdatedTo();
                 if (updated != null) _ = main.Dispatcher.BeginInvoke(new Action(() => main.ShowUpdatedNote(updated)), DispatcherPriority.ApplicationIdle);
                 Updater.Start();
+                // Bookmarks and passwords synced with the other PCs (when set up).
+                Syncing.Start();
             };
             var code = Run();
             // A password or sign-in code copied a moment ago doesn't stay on the clipboard after the browser.
