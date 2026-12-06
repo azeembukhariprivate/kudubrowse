@@ -1509,6 +1509,7 @@ namespace Kudubrowse.Views
 
                         Expect(await ExtensionsUi.AddFolder(main, source, ask: false) == null, "added from a folder");
                         var ext = ExtensionsUi.All.All.Single();
+                        Note("engine " + Web.RuntimeVersion + ", rooms: " + string.Join(", ", BrowserRooms.All.All.Select(r => r.Id)));
                         Expect(ext.EngineId != null && ExtensionsUi.ProblemWith(ext) == null, "running in the engine: " + ExtensionsUi.ProblemWith(ext));
                         Note("engine id: " + ext.EngineId);
                         var tab = main.NewTab(server.Url("page.html"), true);

@@ -89,7 +89,8 @@ namespace Kudubrowse.Views
             }
             catch (Exception ex) when (ex is System.Runtime.InteropServices.COMException || ex is InvalidOperationException || ex is NotImplementedException)
             {
-                // An engine too old for extensions: nothing to do.
+                // The engine can't do extensions here (too old, or it refused): every extension says why.
+                foreach (var e in All.All) Problems[e.Key] = Lang.T("It couldn't be started: {0}", ex.Message);
             }
         }
 
@@ -100,7 +101,11 @@ namespace Kudubrowse.Views
             foreach (var room in BrowserRooms.All.All)
             {
                 var core = await BrowserRooms.Hidden(room.Id);
-                if (core == null) continue;
+                if (core == null)
+                {
+                    foreach (var e in All.All) Problems[e.Key] = Lang.T("It couldn't be started: {0}", room.Name);
+                    continue;
+                }
                 var work = InStep(core.Profile);
                 Ready[room.Id] = work;
                 await work;
