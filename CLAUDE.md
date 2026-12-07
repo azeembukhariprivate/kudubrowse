@@ -146,6 +146,15 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
    options open as chrome-extension:// pages in a tab. Store downloads come from Google's update address only when the
    person adds one. Menu › Extensions, Settings and About.
 
+1.16: commands for scripts (`Core/Commands.cs`: `--bookmarks` (`Flatten`: each with its folder path; `--search`, `--csv`,
+   `--html`: `BookmarksHtml`, the usual Netscape bookmarks file), `--history` (`--search`, `--after`/`--before`
+   yyyy-MM-dd, `--top`, `--csv`), `--read-later` (`--unread`, `--csv`), `--tab-sets`; read from `DataFolder` (the tests
+   use their own), never changed, nothing sent; CSV fields that look like formulas get a ' first (titles come from web
+   pages). Exit 0 listed, 1 none, 2 wrong command line, 3 couldn't. Built on the shared `ScriptArgs`/`ScriptOutput`
+   (kudu-common's `Core/Scripting.cs`); `Program.Main` runs it first (no window, nothing handed to a running copy).
+   `cli/` is kudu-common's console helper, built in the workflow as `KUDUBROWSE.com` and tried from PowerShell and a
+   batch file. Output stays in English.
+
 Versions below 1.0 are built and tested by CI but never released (see "Is this a new version?" in the workflow).
 
 ## How the app is built

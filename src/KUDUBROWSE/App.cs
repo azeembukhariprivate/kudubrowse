@@ -19,10 +19,13 @@ namespace Kudubrowse
         /// KUDUBROWSE.exe --register         tell Windows it's a web browser (used by the installer)
         /// KUDUBROWSE.exe --unregister       remove that (used when uninstalling)
         /// KUDUBROWSE.exe --self-test [--chrome folder]   automated checks for the build (with a made-up Chrome profile)
+        /// KUDUBROWSE.exe --bookmarks, --history, --read-later, --tab-sets, --help   commands for scripts (Core/Commands.cs)
         /// </summary>
         [STAThread]
         public static int Main(string[] args)
         {
+            // Commands for scripts (--bookmarks, --history, ...): no window, and nothing handed to a running copy.
+            if (Commands.IsScript(args)) return Commands.Run(args);
             var app = new App();
             bool Has(string name) => args.Any(a => string.Equals(a, name, StringComparison.OrdinalIgnoreCase));
             if (Has("--register"))

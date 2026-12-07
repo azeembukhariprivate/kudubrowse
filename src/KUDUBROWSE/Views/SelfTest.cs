@@ -1073,6 +1073,36 @@ namespace Kudubrowse.Views
                     BrowserLibrary.ReadLater.Remove(page);
                     Expect(!File.Exists(file) && BrowserLibrary.ReadLater.All.Count == 0, "removed with its copy");
                 });
+                await Step("Commands for scripts (kudubrowse --bookmarks, --history): read from the browser's own files", () =>
+                {
+                    var mark = BrowserLibrary.Bookmarks.Add("Self-test bookmark", "https://example.com/self-test");
+                    BrowserLibrary.SaveAll();
+                    (int Code, string Output) Script(params string[] args)
+                    {
+                        var output = new StringWriter();
+                        ScriptOutput.Capture = output;
+                        try { return (Commands.Run(args), output.ToString()); }
+                        finally { ScriptOutput.Capture = null; }
+                    }
+                    Commands.DataFolder = BrowserLibrary.Folder;
+                    try
+                    {
+                        var b = Script("--bookmarks", "--search", "self-test");
+                        Note(b.Output.Trim());
+                        Expect(b.Code == 0 && b.Output.Contains("https://example.com/self-test"), "the bookmark is listed: " + b.Output);
+                        var h = Script("--history", "--search", "story.html");
+                        Note(h.Output.Trim());
+                        Expect(h.Code == 0 && h.Output.Contains("story.html"), "the page visited is in the history: " + h.Output);
+                        var html = Path.Combine(_temp, "bookmarks.html");
+                        Expect(Script("--bookmarks", "--html", html).Code == 0 && File.ReadAllText(html).Contains("Self-test bookmark"), "saved as a bookmarks file");
+                    }
+                    finally
+                    {
+                        Commands.DataFolder = Session.DataFolder;
+                        BrowserLibrary.Bookmarks.Remove(mark);
+                    }
+                    return Task.CompletedTask;
+                });
                 await Step("Secure connections: a site without https is warned about; going back, or opening it anyway", async () =>
                 {
                     // Tabs left open by a failure here are closed, so the steps after it aren't thrown.

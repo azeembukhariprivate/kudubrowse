@@ -37,6 +37,7 @@ namespace Kudubrowse.Tests
             SiteAppsTests.Run(Test);
             FolderSyncTests.Run(Test);
             ExtensionTests.Run(Test);
+            CommandTests.Run(Test);
             Console.WriteLine();
             Console.WriteLine($"{_passed} passed, {_failed} failed");
             return _failed == 0 ? 0 : 1;

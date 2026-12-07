@@ -114,7 +114,7 @@ namespace Kudubrowse.Tests
         }
 
         /// <summary>A small saved page as the engine writes it.</summary>
-        private static string Mhtml(string text) =>
+        internal static string Mhtml(string text) =>
             "From: <Saved by Blink>\r\nSnapshot-Content-Location: https://example.com/\r\nSubject: Page\r\nMIME-Version: 1.0\r\n" +
             "Content-Type: multipart/related;\r\n\ttype=\"text/html\";\r\n\tboundary=\"----MultipartBoundary--x\"\r\n\r\n" +
             "------MultipartBoundary--x\r\nContent-Type: text/html\r\n\r\n<html><body>" + text + "</body></html>\r\n------MultipartBoundary--x--\r\n";

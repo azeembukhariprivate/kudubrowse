@@ -59,6 +59,7 @@
 - **Default browser**: can be chosen in Windows' Default apps, and links clicked in other apps open as a new tab in the browser that's already open.
 - **About KUDUBROWSE** (in the menu) has everything in one place: who made it, its version and updates, and all of the above with a "Try it" button for each.
 - **Updates itself**: once a day it looks for a new version, downloads it quietly, checks it against GitHub's checksum, and installs it when you close the browser; the next time you open it, it says what it was updated to. It can be switched off in Settings. (A copy run from the portable zip isn't changed; it just says when a new version is out.)
+- **For scripts**: `kudubrowse --bookmarks`, `--history`, `--read-later` and `--tab-sets` list what the browser keeps, without a window, and can save your bookmarks as a file other browsers bring in (see [Command line](#command-line-for-scripts)).
 - **In your language**: English, Malayalam (മലയാളം), Hindi (हिन्दी), Tamil (தமிழ்), Spanish, French, German and Arabic (with the windows mirrored for right-to-left). KUDUBROWSE starts in the same language as Windows when it has it; choose another in Settings. Web pages themselves are shown as the sites make them.
 - Zoom, print, full screen (F11), and light and dark looks that follow Windows.
 
@@ -70,6 +71,27 @@
 - `KUDUBROWSE-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUBROWSE.exe`.
 
 Requires Windows 10 or 11. Pages are shown by Microsoft Edge WebView2, the engine that is part of Windows 10 and 11 and is kept up to date by Windows (on older copies of Windows 10 it can be [installed for free from Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703); the installer tells you if it's missing). Uninstalling asks before removing your bookmarks, history, passwords and settings.
+
+## Command line, for scripts
+
+`KUDUBROWSE.com`, next to `KUDUBROWSE.exe`, runs commands without opening a window, prints what it finds and ends with
+an exit code, so it works in batch files, PowerShell scripts and scheduled tasks. In a console, typing `kudubrowse` in
+its folder finds it first (installed: `"%LOCALAPPDATA%\Programs\KUDUBROWSE\kudubrowse"`). The commands only read the
+browser's own files on your PC: they change nothing, and send nothing anywhere.
+
+```
+kudubrowse --bookmarks                                 every bookmark, with its folder
+kudubrowse --bookmarks --html bookmarks.html           saved as a bookmarks file other browsers can bring in
+kudubrowse --history --search recipes --top 0          every page visited with "recipes" in its title or address
+kudubrowse --history --after 2026-03-01 --csv h.csv    pages visited since 1 March, saved as a spreadsheet
+kudubrowse --read-later --unread                       pages kept to read later and not opened yet
+kudubrowse --tab-sets                                  the saved tab sets and their pages
+kudubrowse --help                                      every option
+```
+
+The exit code is 0 when something was listed, 1 when there was nothing, 2 when the command line was wrong and 3 when it
+couldn't be done. History is saved every half minute while the browser is open, so the newest pages can take a moment
+to show. What it prints is in English, whatever language KUDUBROWSE is in, so scripts can read it.
 
 ## Privacy
 
