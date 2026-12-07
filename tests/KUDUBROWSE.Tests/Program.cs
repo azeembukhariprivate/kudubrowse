@@ -25,6 +25,7 @@ namespace Kudubrowse.Tests
             Test("Closed tabs can be reopened newest first, up to a limit", ClosedTabsReopen);
             Test("Any tab can be found by a few words of its title or address", TabsAreFound);
             Test("Dark pages: the choice, and sites left light", DarkPagesChoices);
+            Test("Portable mode: settings and files next to the app", PortableTests.Run);
             BlockingTests.Run(Test);
             LibraryTests.Run(Test);
             PasswordTests.Run(Test);

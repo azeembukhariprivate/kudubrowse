@@ -24,6 +24,7 @@ namespace Kudubrowse
         [STAThread]
         public static int Main(string[] args)
         {
+            Portable.Start(); // a portable copy keeps everything next to itself
             // Commands for scripts (--bookmarks, --history, ...): no window, and nothing handed to a running copy.
             if (Commands.IsScript(args)) return Commands.Run(args);
             var app = new App();

@@ -68,7 +68,7 @@
 **[Download the installer](https://github.com/azeembukhariprivate/kudubrowse/releases/latest/download/KUDUBROWSE-setup.exe)** (`KUDUBROWSE-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kudubrowse/releases/latest):
 
 - `KUDUBROWSE-x.y.z-setup.exe` installs KUDUBROWSE for your Windows account (no administrator rights needed to install).
-- `KUDUBROWSE-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUBROWSE.exe`.
+- `KUDUBROWSE-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUBROWSE.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUBROWSE already has on that PC. Sign-ins to websites stay with the PC, and saved passwords are locked to your Windows account, so on another PC they're set aside, not lost (use "Your other PCs" in Settings to take them along). (Delete `KUDUBROWSE.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11. Pages are shown by Microsoft Edge WebView2, the engine that is part of Windows 10 and 11 and is kept up to date by Windows (on older copies of Windows 10 it can be [installed for free from Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703); the installer tells you if it's missing). Uninstalling asks before removing your bookmarks, history, passwords and settings.
 

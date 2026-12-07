@@ -169,8 +169,12 @@ Versions below 1.0 are built and tested by CI but never released (see "Is this a
 - `KUDUBROWSE.exe --self-test` drives the real browser on Windows with test pages it makes itself, using its own
   profile and session file (GitHub Actions runs it, keeping screenshots as a build download). Add a self-test step
   for new screens and features.
-- Settings live in `HKEY_CURRENT_USER\Software\KUDUBROWSE`. The Inno Setup installer (`installer/KUDUBROWSE.iss`)
-  installs per user, without administrator rights.
+- Settings live in `HKEY_CURRENT_USER\Software\KUDUBROWSE`; a portable copy (1.17: `KUDUBROWSE.portable` next to the
+  exe, put in the portable zip by the workflow) keeps them in `Data\settings.txt` and its files in `Data\` (shared
+  `Core/Portable.cs`: `SettingsStore`, `Portable.Place`; its first start brings this PC's settings and files, leaving
+  out `AppInfo.PortableLeaveOut`: the web pages' own data (sign-ins to sites, which stay with the PC), the block lists
+  and updates, which are fetched again). The Inno Setup installer (`installer/KUDUBROWSE.iss`) installs per user,
+  without administrator rights.
 - The browser itself collects nothing. Never add anything that sends data about the user.
 
 ```

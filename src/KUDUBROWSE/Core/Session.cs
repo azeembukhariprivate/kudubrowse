@@ -30,9 +30,8 @@ namespace Kudubrowse.Core
     /// </summary>
     public static class Session
     {
-        /// <summary>The browser's data folder.</summary>
-        public static string DataFolder =>
-            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), AppInfo.Name);
+        /// <summary>The browser's data folder (%LocalAppData%\KUDUBROWSE, or "Data" next to a portable copy).</summary>
+        public static string DataFolder => Portable.Folder; // "Data" next to the app when portable
 
         /// <summary>The session file (the self-test uses its own).</summary>
         public static string DefaultFile { get; set; } = Path.Combine(DataFolder, "session.txt");
