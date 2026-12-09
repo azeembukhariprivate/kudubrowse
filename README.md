@@ -133,3 +133,5 @@ they match.
 [MIT](LICENSE) · Made by Azeem, with Claude and ♥. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 KUDUBROWSE is not affiliated with Microsoft or Google. Edge, WebView2 and Windows are names of Microsoft Corporation; Chrome is a name of Google LLC.
+
+The names and logos aren't part of the licence: a changed copy needs a name and logo of its own. See [TRADEMARKS.md](TRADEMARKS.md).
